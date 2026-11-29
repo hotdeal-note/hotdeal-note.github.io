@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29 08:30",
+  "updated_at": "2026-11-29 11:10",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,271 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "airmade-amh4502-humidifier",
+      "title": "에어메이드 가열식 자동세척 더 위대한 가습기 2.0 4.5L, AMH-4502 (+구연산 증정)",
+      "brand": "에어메이드",
+      "category": "계절가전",
+      "mall": "롯데ON",
+      "badge": "겨울 가습기 · 에누리 최저가 대비 16%↓",
+      "shipping": "무료배송 · 12/1(화) 도착 예정",
+      "effective_price": 225340,
+      "effective_label": "KB국민카드 결제가 (쿠폰 적용)",
+      "list_price": 319740,
+      "discount_rate": 30,
+      "discount_ref": "에누리 최저가",
+      "discount_pct": 16,
+      "official_low": null,
+      "danawa_low": 268990,
+      "avg_30d": null,
+      "updated_at": "2026-11-29 11:10",
+      "source_note": "딜바다 11/28 10:49 · 조회 1,796 · 롯데ON 판매자 AIRMADE",
+      "affiliate_url": "https://www.lotteon.com/m/product/LO2568811435",
+      "affiliate_label": "롯데ON에서 보기",
+      "reasons": [
+        "11/29 에누리 최저가 268,990원보다 43,650원(16%) 저렴해요. 쿠폰만 적용해도 250,370원이라 최저가보다 낮아요.",
+        "가열식 4.5L 자동세척·자동건조 모델에 구연산 세척제까지 증정해요. 겨울 가습기 시즌이라 재고가 떨어지면 일찍 끝날 수 있어요.",
+        "KB국민카드 10% 결제할인까지 받아야 225,340원이에요. 다른 카드로 결제하면 250,370원이에요."
+      ],
+      "comparison_points": [
+        {
+          "label": "KB국민카드 결제가 (쿠폰 적용)",
+          "price": 225340,
+          "note": "쿠폰만 쓰면 250,370원"
+        },
+        {
+          "label": "에누리 최저가 (11/29 갱신)",
+          "price": 268990,
+          "note": "16.2% (43,650원) 저렴 · 무료배송"
+        },
+        {
+          "label": "롯데ON 정가",
+          "price": 319740,
+          "note": "29.5% 할인"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 225340,
+          "note": "쿠폰+KB국민카드 적용가"
+        }
+      ],
+      "posted_at": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "id": "ismart-t1-bt-earphone-1plus1",
+      "title": "1+1 아이스마트 iSMART T1 커널형 무선 블루투스 이어폰 (2개)",
+      "brand": "아이스마트",
+      "category": "디지털",
+      "mall": "G마켓",
+      "badge": "1+1 · 개당 7,450원",
+      "shipping": "무료배송 · 12/2(수)까지 도착 예정",
+      "effective_price": 14900,
+      "effective_label": "G마켓 쿠폰 적용가 (2개)",
+      "list_price": 16730,
+      "discount_rate": 11,
+      "discount_ref": "G마켓 기존가",
+      "discount_pct": null,
+      "official_low": null,
+      "danawa_low": null,
+      "avg_30d": null,
+      "updated_at": "2026-11-29 11:10",
+      "source_note": "뽐뿌 11/29 00:10 · 조회 12,471 · G마켓 판매자 보니버스",
+      "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=4530871084",
+      "affiliate_label": "G마켓에서 보기",
+      "reasons": [
+        "2개에 14,900원이라 개당 7,450원이에요. 헬스장이나 서브용으로 막 쓰기 좋은 가격이에요.",
+        "G마켓 쿠폰을 받아야 14,900원이 나와요. 쿠폰 없이 지금 뜨는 가격은 16,070원이에요.",
+        "오늘 올라온 핫딜 중 조회 1만 2천을 넘긴 최다 반응 상품이에요. 다만 댓글에 음질·통화 품질이 아쉽다는 평도 있어서 메인용보다는 서브용으로 보는 게 좋아요."
+      ],
+      "comparison_points": [
+        {
+          "label": "1+1 2개 (쿠폰 적용)",
+          "price": 14900,
+          "note": "개당 7,450원 · 무료배송"
+        },
+        {
+          "label": "G마켓 현재 할인가 (쿠폰 전)",
+          "price": 16070,
+          "note": "3% 할인 적용가"
+        },
+        {
+          "label": "G마켓 기존가",
+          "price": 16730,
+          "note": "11% 할인"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 14900,
+          "note": "G마켓 쿠폰 적용가 (2개)"
+        }
+      ],
+      "posted_at": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "id": "domestic-anchovy-1-5kg",
+      "title": "국내산 국물용 햇 다시멸치 1.5kg (어가찬 26년 수매)",
+      "brand": "어가찬",
+      "category": "식품",
+      "mall": "G마켓",
+      "badge": "kg당 7,273원 · 김장·국물 시즌",
+      "shipping": "무료배송(우체국택배) · 12/2(수) 도착 예정",
+      "effective_price": 10910,
+      "effective_label": "지마켓 할인가",
+      "list_price": 12820,
+      "discount_rate": 14,
+      "discount_ref": "지마켓 기존가",
+      "discount_pct": null,
+      "official_low": null,
+      "danawa_low": null,
+      "avg_30d": null,
+      "updated_at": "2026-11-29 11:10",
+      "source_note": "이토랜드 11/28 09:06 · 추천 36·댓글 49 · G마켓 판매자 (주)광천김",
+      "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=1963338829",
+      "affiliate_label": "G마켓에서 보기",
+      "reasons": [
+        "국산 햇멸치 1.5kg을 10,910원에 무료배송으로 받아요. kg당 7,273원이라 김장·겨울 국물 내기 좋아요.",
+        "11/29 상품 페이지에서도 10,910원으로 확인돼요(12/1 출발, 12/2 도착 예정).",
+        "같은 1.5kg 국산 멸치는 다른 판매처에서 11,730~12,820원대라 1만원 초반이면 저렴한 편이에요."
+      ],
+      "comparison_points": [
+        {
+          "label": "지마켓 할인가 (무료배송)",
+          "price": 10910,
+          "note": "kg당 7,273원"
+        },
+        {
+          "label": "지마켓 기존가",
+          "price": 12820,
+          "note": "14% 할인"
+        },
+        {
+          "label": "다른 판매처 1.5kg 국산 멸치",
+          "price": 11880,
+          "note": "11,730~12,820원대"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 10910,
+          "note": "지마켓 할인가 (무료배송)"
+        }
+      ],
+      "posted_at": "2026-11-28",
+      "status": "active"
+    },
+    {
+      "id": "meatfortable-bossam-pork-2kg",
+      "title": "보쌈 수육용 고기 캠핑 바베큐 2kg (미트포테이블)",
+      "brand": "미트포테이블",
+      "category": "식품",
+      "mall": "네이버",
+      "badge": "kg당 7,960원 · 김장철 수육용",
+      "shipping": "네이버 멤버십 무료배송",
+      "effective_price": 15920,
+      "effective_label": "김장대전 쿠폰 적용가",
+      "list_price": null,
+      "discount_rate": null,
+      "discount_ref": "쿠폰 전 판매가",
+      "discount_pct": 11,
+      "official_low": null,
+      "danawa_low": null,
+      "avg_30d": null,
+      "updated_at": "2026-11-29 11:10",
+      "source_note": "이토랜드 11/29 00:46 · 추천 22·댓글 33 · 네이버 브랜드스토어",
+      "affiliate_url": "https://m.brand.naver.com/meatfortable/products/5062796900",
+      "affiliate_label": "네이버 브랜드스토어에서 보기",
+      "reasons": [
+        "수육·보쌈용 냉동 삼겹 2kg을 15,920원에, kg당 7,960원이에요. 김장철 수육용으로 부담 없어요.",
+        "네이버 '김장대전' 10% 쿠폰을 받아 적용해야 이 가격이 나와요. 쿠폰이 끝나면 17,800원이에요.",
+        "네이버 멤버십이 있으면 배송비 무료, 없으면 배송비가 붙어요."
+      ],
+      "comparison_points": [
+        {
+          "label": "김장대전 쿠폰 적용가",
+          "price": 15920,
+          "note": "2kg · kg당 7,960원"
+        },
+        {
+          "label": "쿠폰 없을 때 판매가",
+          "price": 17800,
+          "note": "미트포테이블 판매가"
+        },
+        {
+          "label": "다른 판매처 같은 구성",
+          "price": 21900,
+          "note": "HS팜앤푸드 21,900원"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 15920,
+          "note": "김장대전 쿠폰 적용가"
+        }
+      ],
+      "posted_at": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "id": "dunkin-mini-glazed-30",
+      "title": "던킨 미니 글레이즈드 15g × 10개 × 3팩 (총 30개)",
+      "brand": "던킨",
+      "category": "식품",
+      "mall": "토스쇼핑",
+      "badge": "개당 297원 · 간식",
+      "shipping": "무료배송 · 내일 도착 예정",
+      "effective_price": 8900,
+      "effective_label": "토스쇼핑 선착순특가",
+      "list_price": null,
+      "discount_rate": null,
+      "discount_ref": null,
+      "discount_pct": null,
+      "official_low": null,
+      "danawa_low": null,
+      "avg_30d": null,
+      "updated_at": "2026-11-29 11:10",
+      "source_note": "뽐뿌 11/29 00:10 · 조회 4,835 · 토스쇼핑 판매자 비알코리아",
+      "affiliate_url": "https://toss.shopping/t/2174124499",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "reasons": [
+        "15g 10개입 3팩, 총 30개를 8,900원에 무료배송으로 받아요. 개당 297원이에요.",
+        "토스쇼핑 선착순특가라 수량이 차면 끝나요. 11/29 오전까지 8,900원으로 떠 있어요.",
+        "리뷰 4.8점(7,047건)으로 맛 평가는 좋아요. 해동해서 전자레인지에 살짝 돌려 먹으면 된다고 해요."
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 선착순특가 (30개)",
+          "price": 8900,
+          "note": "개당 297원 · 무료배송"
+        },
+        {
+          "label": "지난 딜 최저 (10/29)",
+          "price": 8720,
+          "note": "8,720원까지 내려간 적 있어요"
+        },
+        {
+          "label": "지난 딜 최고 (8월)",
+          "price": 9000,
+          "note": "9,000원"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 8900,
+          "note": "토스쇼핑 선착순특가"
+        }
+      ],
+      "posted_at": "2026-11-29",
+      "status": "active"
+    },
     {
       "id": "cuckoo-ecowhale-201dcgw",
       "title": "쿠쿠 에코웨일 건조분쇄 음식물처리기, CFD-ENC201DCGW, 그레이스 화이트",
