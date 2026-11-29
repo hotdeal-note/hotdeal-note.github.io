@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29 12:36",
+  "updated_at": "2026-11-29 17:35",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,99 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "pepebruno-olive-oil-2l",
+      "title": "페페브루노 피쿠알 엑스트라버진 올리브오일, 1L, 2개",
+      "category": "식품·오일",
+      "mall": "토스쇼핑",
+      "current_price": 26060,
+      "list_price": 39180,
+      "discount_rate": 33,
+      "unit_price": "1L당 13,030원 (10ml당 131원)",
+      "shipping": "무료배송 · 내일(월) 11/30 도착 예정",
+      "score": 90,
+      "affiliate_url": "https://toss.shopping/_m/ZV4VEOn5",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 30일 내 최저가 26,060원 (1L당 13,030원 · 무료배송)",
+        "오늘의집 동일 1L 단품 최저 19,590원(2개 39,180원) 대비 33.5%↓",
+        "토스 크리에이터 PICK 4위 · 리뷰 62건 평점 4.7 · 오늘 자정 마감"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 특가 (현재가)",
+          "price": 26060,
+          "note": "1L당 13,030원 · 무료배송"
+        },
+        {
+          "label": "오늘의집 2개 환산 (단품 19,590원)",
+          "price": 39180,
+          "note": "33.5% (13,120원) 저렴"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-29",
+          "price": 26060
+        }
+      ],
+      "posted_at": "2026-11-29 17:35",
+      "status": "active"
+    },
+    {
+      "id": "dongwon-minemine-40",
+      "title": "동원 미네마인 스파클링 고밀도 강탄산 탄산수, 500ml, 40개",
+      "category": "음료·생수",
+      "mall": "토스쇼핑",
+      "current_price": 14500,
+      "list_price": 19090,
+      "discount_rate": 24,
+      "unit_price": "개당 363원 (100ml당 73원)",
+      "shipping": "무료배송 · 내일출발",
+      "score": 87,
+      "affiliate_url": "https://toss.shopping/_m/FtDh5LKn",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 역대 최저가 14,500원 타이 (개당 363원 · 무료배송)",
+        "에누리 무료배송 최저가 19,090원 대비 24.0%↓ · 배송비 포함 최저 17,500원 대비 17.1%↓",
+        "쿠팡 현재가 15,900원 대비 저렴 · 리뷰 104건 평점 4.8"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 특가 (현재가)",
+          "price": 14500,
+          "note": "개당 363원 · 무료배송"
+        },
+        {
+          "label": "에누리 배송비 포함 최저가",
+          "price": 17500,
+          "note": "17.1% (3,000원) 저렴"
+        },
+        {
+          "label": "에누리 무료배송 최저가",
+          "price": 19090,
+          "note": "24.0% (4,590원) 저렴"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-10-20",
+          "price": 15800
+        },
+        {
+          "date": "2026-11-11",
+          "price": 16800
+        },
+        {
+          "date": "2026-11-29",
+          "price": 14500
+        }
+      ],
+      "posted_at": "2026-11-29 17:35",
+      "status": "active"
+    },
     {
       "id": "sugarlolo-acv-pear-24",
       "title": "슈가로로 애사비 스파클링 배, 달콤상콤 시원한맛, 350ml, 24개",
