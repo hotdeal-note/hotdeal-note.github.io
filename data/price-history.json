@@ -1317,10 +1317,10 @@
   "title": "에어메이드 가열식 자동세척 위대한 가습기 2.0 4.5L+구연산",
   "source": "dealbada",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
+  "last_seen": "2026-11-29",
   "lowest_price": 227930,
   "last_price": 227930,
-  "observations": 1
+  "observations": 2
  },
  "etoland-9615886": {
   "title": "국내산 국물용 햇 다시 멸치 1.5kg",
@@ -1455,6 +1455,51 @@
   "last_seen": "2026-11-29",
   "lowest_price": 8900,
   "last_price": 8900,
+  "observations": 1
+ },
+ "etoland-9617795": {
+  "title": "선착순특가) 뉴트리디데이 NEW 플러스 멀티비타민 앤 미네랄, 60정, 5개",
+  "source": "etoland",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "lowest_price": 13130,
+  "last_price": 13130,
+  "observations": 1
+ },
+ "ppomppu-752605": {
+  "title": "STCO 젠더리스 남여공용 니트 기모팬츠 다운점퍼",
+  "source": "ppomppu",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "lowest_price": 10320,
+  "last_price": 10320,
+  "observations": 1
+ },
+ "eomisae-213571521": {
+  "title": "무신사머니 5천원(3,500원), 1만원(8,500원) 상품권",
+  "source": "eomisae",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "lowest_price": 8500,
+  "last_price": 8500,
+  "observations": 1
+ },
+ "etoland-9617721": {
+  "title": "선착순특가) 산과들에 하루견과 마이포켓넛츠, 20g, 50봉",
+  "source": "etoland",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "lowest_price": 13470,
+  "last_price": 13470,
+  "observations": 1
+ },
+ "ppomppu-752597": {
+  "title": "통참깨 참기름 350ml 3개",
+  "source": "ppomppu",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "lowest_price": 14900,
+  "last_price": 14900,
   "observations": 1
  }
 }
