@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30 12:38",
+  "updated_at": "2026-11-30 17:34",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,110 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "kitchen-towel-9",
+      "title": "뽑아쓰는 키친타올 베이직, 100매, 9개",
+      "category": "생활용품",
+      "mall": "토스쇼핑",
+      "price": 7420,
+      "current_price": 7420,
+      "effective_price": 7420,
+      "effective_label": "선착순특가",
+      "list_price": 17000,
+      "discount_rate": 56,
+      "unit_price": "팩당 824원 · 1매당 8.2원 (무료배송)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "rating": "4.8 (122건)",
+      "badge": "지금 30일 내 최저가예요 · 인기 급상승 1위",
+      "score": 92,
+      "affiliate_url": "https://toss.shopping/_m/9Q20efZi",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 7,420원)",
+      "image": "downloads/kitchen-towel-9.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-11-30 17:34",
+      "reasons": [
+        "토스쇼핑 선착순특가 · 인기 급상승 1위 7,420원 (무료배송 · 내일도착 · 늦으면보상)",
+        "프라이스토리·코니허브 100일 추적 최저가 9,900원 대비 2,480원(25.1%) 더 저렴",
+        "30일 평균가 11,264원 대비 34.1% 하락 · 리뷰 122건 4.8점 · 베스트판매자"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 7420,
+          "note": "무료배송 · 내일도착 · 역대 최저"
+        },
+        {
+          "label": "네이버·오픈마켓 최저",
+          "price": 9900,
+          "note": "100일 추적 최저가 대비 25.1%↓"
+        },
+        {
+          "label": "최근 30일 평균가",
+          "price": 11264,
+          "note": "평균가 대비 34.1%↓"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 7420,
+          "note": "토스쇼핑 선착순특가 인기 급상승 1위"
+        }
+      ]
+    },
+    {
+      "id": "johnsonville-budae-2",
+      "title": "쟌슨빌 오리지널 부대찌개 플러스, 965g, 2팩 + 라면사리, 2팩, 1세트",
+      "category": "식품·간편식",
+      "mall": "토스쇼핑",
+      "price": 14007,
+      "current_price": 14007,
+      "effective_price": 14007,
+      "effective_label": "선착순특가",
+      "list_price": 19900,
+      "discount_rate": 29,
+      "unit_price": "팩당 7,004원 · 100g당 726원 (무료배송)",
+      "shipping": "무료배송 · 내일출발",
+      "rating": "4.7 (171건)",
+      "badge": "지금 30일 내 최저가예요 · BEST 14위",
+      "score": 88,
+      "affiliate_url": "https://toss.shopping/_m/VOCIgauq",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 14,007원)",
+      "image": "downloads/johnsonville-budae-2.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-11-30 17:34",
+      "reasons": [
+        "토스쇼핑 선착순특가 · BEST 14위 14,007원 (965g 2팩 + 라면사리 2팩 · 무료배송)",
+        "폴센트 동일 965g 2팩 현재가 19,650원 대비 28.7% 저렴 · 기존 최저 17,350원 경신",
+        "리뷰 171건 4.7점 · 내일출발"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 14007,
+          "note": "라면사리 2팩 포함 · 무료배송"
+        },
+        {
+          "label": "폴센트 역대 최저",
+          "price": 17350,
+          "note": "라면사리 미포함 대비 19.3%↓"
+        },
+        {
+          "label": "폴센트 현재가",
+          "price": 19650,
+          "note": "현재가 대비 28.7%↓"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 14007,
+          "note": "토스쇼핑 선착순특가 역대 최저 경신"
+        }
+      ]
+    },
     {
       "id": "samjin-eomuk-3",
       "title": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
@@ -62,12 +166,12 @@
     },
     {
       "id": "br-almondbonbon-10",
-      "title": "배스킨라빈스 밀키 드링크 아몬드봉봉, 300ml, 10개",
+      "title": "(가격상승) 배스킨라빈스 밀키 드링크 아몬드봉봉, 300ml, 10개",
       "category": "식품·음료",
       "mall": "토스쇼핑",
-      "price": 9500,
-      "current_price": 9500,
-      "effective_price": 9500,
+      "price": 25245,
+      "current_price": 25245,
+      "effective_price": 25245,
       "effective_label": "선착순특가",
       "list_price": 16900,
       "discount_rate": 44,
@@ -80,8 +184,8 @@
       "affiliate_label": "토스쇼핑에서 보기 (선착순특가 9,500원)",
       "image": "downloads/br-almondbonbon-10.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-11-30 12:36",
+      "status": "ended",
+      "updated_at": "2026-11-30 17:34",
       "reasons": [
         "토스쇼핑 선착순특가 · 크리에이터 PICK 1위 9,500원 (개당 950원 · 무료배송)",
         "쿠팡 로켓프레시 현재가 16,900원(역대 최저 13,500원) 대비 43.8% 저렴",
@@ -109,6 +213,11 @@
           "date": "2026-11-30",
           "price": 9500,
           "note": "토스쇼핑 선착순특가 역대 최저"
+        },
+        {
+          "date": "2026-11-30",
+          "price": 25245,
+          "note": "가격 상승 (9,500원 → 25,245원)"
         }
       ]
     },
