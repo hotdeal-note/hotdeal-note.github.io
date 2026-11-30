@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30 17:34",
+  "updated_at": "2026-11-30 19:34",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,48 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "goodiefoodie-hidden-drawer",
+      "title": "구디푸디 부착식 투명 히든 서랍, 블랙, 소",
+      "category": "문구·데스크",
+      "mall": "쿠팡",
+      "price": 5910,
+      "current_price": 5910,
+      "effective_price": 5910,
+      "effective_label": "일반판매가",
+      "list_price": 5910,
+      "discount_rate": 0,
+      "unit_price": "1개 5,910원 (19,800원 이상 무료배송)",
+      "shipping": "로켓배송 · 내일(화) 12/1 도착",
+      "rating": "4.5 (3,440건)",
+      "badge": "오늘의 꿀템 · 3,000명 이상 만족",
+      "score": 86,
+      "affiliate_url": "https://link.coupang.com/a/i6c5MgGBc4",
+      "affiliate_label": "쿠팡에서 보기 (5,910원)",
+      "image": "downloads/goodiefoodie-hidden-drawer.png",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-11-30 19:34",
+      "reasons": [
+        "타공 없이 스티커로 책상 밑에 붙이는 슬라이딩 히든 서랍 (17×21.2×6.2cm)",
+        "상품평 3,440건 · 최고 78%·좋음 13%(3,000명 이상 만족) · 반투명이라 내용물 확인 편리",
+        "유의사항: 접착식이라 무거운 물건 수납은 피하고 부착 후 위치 이동·서랍 분리 세척은 번거로울 수 있음"
+      ],
+      "comparison_points": [
+        {
+          "label": "쿠팡 로켓배송 (현재)",
+          "price": 5910,
+          "note": "내일(화) 도착 · 19,800원 이상 무배"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 5910,
+          "note": "저녁 데스크 꿀템 등록"
+        }
+      ]
+    },
     {
       "id": "kitchen-towel-9",
       "title": "뽑아쓰는 키친타올 베이직, 100매, 9개",
