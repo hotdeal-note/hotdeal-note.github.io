@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30 05:50",
+  "updated_at": "2026-11-30 12:38",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,162 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "samjin-eomuk-3",
+      "title": "삼진어묵 7가지 모듬어묵, 냉동, 416g, 3개",
+      "category": "식품·간편식",
+      "mall": "토스쇼핑",
+      "price": 11900,
+      "current_price": 11900,
+      "effective_price": 11900,
+      "effective_label": "선착순특가",
+      "list_price": 23940,
+      "discount_rate": 50,
+      "unit_price": "100g당 954원 · 개당 3,967원 (무료배송)",
+      "shipping": "무료배송 · 내일(화) 12/1 도착 · 늦으면보상",
+      "rating": "4.7 (409건)",
+      "badge": "지금 30일 내 최저가예요 · BEST 2위",
+      "score": 94,
+      "affiliate_url": "https://toss.shopping/_m/9e4UeGJC",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 11,900원)",
+      "image": "downloads/samjin-eomuk-3.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-11-30 12:36",
+      "reasons": [
+        "토스쇼핑 선착순특가 · BEST 2위 11,900원 (무료배송 · 내일도착 · 늦으면보상)",
+        "직전가 23,940원(G마켓 쿠폰가 22,270원) 대비 50.3% 하락 · 토스 역대 최저가 타이",
+        "쿠팡 로켓프레시 현재가 19,100원(역대 최저 18,440원) 대비 37.7% 저렴 · 리뷰 409건 4.7점"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 11900,
+          "note": "무료배송 · 내일도착 · 역대 최저"
+        },
+        {
+          "label": "쿠팡 로켓프레시",
+          "price": 19100,
+          "note": "현재가 (역대 최저 18,440원)"
+        },
+        {
+          "label": "G마켓·직전가",
+          "price": 23940,
+          "note": "직전가 대비 50.3%↓ (쿠폰가 22,270원)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 11900,
+          "note": "토스쇼핑 선착순특가 30일 내 최저가"
+        }
+      ]
+    },
+    {
+      "id": "br-almondbonbon-10",
+      "title": "배스킨라빈스 밀키 드링크 아몬드봉봉, 300ml, 10개",
+      "category": "식품·음료",
+      "mall": "토스쇼핑",
+      "price": 9500,
+      "current_price": 9500,
+      "effective_price": 9500,
+      "effective_label": "선착순특가",
+      "list_price": 16900,
+      "discount_rate": 44,
+      "unit_price": "개당 950원 · 100ml당 317원 (무료배송)",
+      "shipping": "무료배송 · 내일(화) 12/1 도착 · 늦으면보상",
+      "rating": "4.6 (432건)",
+      "badge": "지금 30일 내 최저가예요 · 크리에이터 PICK 1위",
+      "score": 91,
+      "affiliate_url": "https://toss.shopping/_m/TpSZJaP8",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 9,500원)",
+      "image": "downloads/br-almondbonbon-10.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-11-30 12:36",
+      "reasons": [
+        "토스쇼핑 선착순특가 · 크리에이터 PICK 1위 9,500원 (개당 950원 · 무료배송)",
+        "쿠팡 로켓프레시 현재가 16,900원(역대 최저 13,500원) 대비 43.8% 저렴",
+        "직전 토스 특가(10,900원) 대비 1,400원 추가 하락한 역대 최저 · 리뷰 432건 4.6점"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 9500,
+          "note": "무료배송 · 내일도착 · 역대 최저"
+        },
+        {
+          "label": "폴센트 최저가",
+          "price": 13800,
+          "note": "오픈마켓 최저 대비 31.2%↓"
+        },
+        {
+          "label": "쿠팡 로켓프레시",
+          "price": 16900,
+          "note": "현재가 (역대 최저 13,500원)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 9500,
+          "note": "토스쇼핑 선착순특가 역대 최저"
+        }
+      ]
+    },
+    {
+      "id": "labric-towel-10",
+      "title": "라브릭 프리미엄 극세사 수건, 모카 브라운, 10개",
+      "category": "생활용품",
+      "mall": "토스쇼핑",
+      "price": 19090,
+      "current_price": 19090,
+      "effective_price": 19090,
+      "effective_label": "선착순특가",
+      "list_price": 29800,
+      "discount_rate": 36,
+      "unit_price": "장당 1,909원 (무료배송)",
+      "shipping": "무료배송 · 내일(화) 12/1 도착 · 늦으면보상",
+      "rating": "4.4 (59건)",
+      "badge": "지금 30일 내 최저가예요 · BEST 8위",
+      "score": 86,
+      "affiliate_url": "https://toss.shopping/_m/TNF9Bi1a",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 19,090원)",
+      "image": "downloads/labric-towel-10.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-11-30 12:36",
+      "reasons": [
+        "토스쇼핑 선착순특가 · BEST 8위 19,090원 (장당 1,909원 · 무료배송)",
+        "오늘의집·쿠팡 일반가 29,800원 대비 35.9% 저렴",
+        "기존 토스 최저가(21,410원)·쿠팡 골드박스 최저(24,800원) 경신 역대 최저"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 19090,
+          "note": "무료배송 · 내일도착 · 역대 최저"
+        },
+        {
+          "label": "직전 토스 최저",
+          "price": 21410,
+          "note": "11/16 특가 대비 2,320원↓"
+        },
+        {
+          "label": "쿠팡·오늘의집",
+          "price": 29800,
+          "note": "일반 판매가 대비 35.9%↓"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 19090,
+          "note": "토스쇼핑 선착순특가 역대 최저"
+        }
+      ]
+    },
     {
       "id": "ponbox-mini-iron",
       "title": "폰박스 무선 미니 다리미 HG-Y01, 블랙&화이트, 1개",
@@ -102,10 +258,10 @@
     },
     {
       "id": "pepebruno-olive-oil-2l",
-      "title": "페페브루노 피쿠알 엑스트라버진 올리브오일, 1L, 2개",
+      "title": "(가격상승) 페페브루노 피쿠알 엑스트라버진 올리브오일, 1L, 2개",
       "category": "식품·오일",
       "mall": "토스쇼핑",
-      "current_price": 26060,
+      "current_price": 29900,
       "list_price": 39180,
       "discount_rate": 33,
       "unit_price": "1L당 13,030원 (10ml당 131원)",
@@ -135,19 +291,26 @@
         {
           "date": "2026-11-29",
           "price": 26060
+        },
+        {
+          "date": "2026-11-30",
+          "price": 29900,
+          "note": "가격 상승 (26,060원 → 29,900원)"
         }
       ],
       "posted_at": "2026-11-29 17:35",
-      "status": "active",
-      "effective_price": 26060,
-      "effective_label": "현재 판매가"
+      "status": "ended",
+      "effective_price": 29900,
+      "effective_label": "현재 판매가",
+      "price": 29900,
+      "updated_at": "2026-11-30 12:38"
     },
     {
       "id": "dongwon-minemine-40",
-      "title": "동원 미네마인 스파클링 고밀도 강탄산 탄산수, 500ml, 40개",
+      "title": "(가격상승) 동원 미네마인 스파클링 고밀도 강탄산 탄산수, 500ml, 40개",
       "category": "음료·생수",
       "mall": "토스쇼핑",
-      "current_price": 14500,
+      "current_price": 15800,
       "list_price": 19090,
       "discount_rate": 24,
       "unit_price": "개당 363원 (100ml당 73원)",
@@ -190,19 +353,26 @@
         {
           "date": "2026-11-29",
           "price": 14500
+        },
+        {
+          "date": "2026-11-30",
+          "price": 15800,
+          "note": "가격 상승 (14,500원 → 15,800원)"
         }
       ],
       "posted_at": "2026-11-29 17:35",
-      "status": "active",
-      "effective_price": 14500,
-      "effective_label": "현재 판매가"
+      "status": "ended",
+      "effective_price": 15800,
+      "effective_label": "현재 판매가",
+      "price": 15800,
+      "updated_at": "2026-11-30 12:38"
     },
     {
       "id": "sugarlolo-acv-pear-24",
-      "title": "슈가로로 애사비 스파클링 배, 달콤상콤 시원한맛, 350ml, 24개",
+      "title": "(가격상승) 슈가로로 애사비 스파클링 배, 달콤상콤 시원한맛, 350ml, 24개",
       "category": "음료·건강",
       "mall": "토스쇼핑",
-      "current_price": 14500,
+      "current_price": 16900,
       "list_price": 28167,
       "discount_rate": 49,
       "unit_price": "캔당 604원",
@@ -245,19 +415,26 @@
         {
           "date": "2026-11-29",
           "price": 14500
+        },
+        {
+          "date": "2026-11-30",
+          "price": 16900,
+          "note": "가격 상승 (14,500원 → 16,900원)"
         }
       ],
       "posted_at": "2026-11-29 12:36",
-      "status": "active",
-      "effective_price": 14500,
-      "effective_label": "현재 판매가"
+      "status": "ended",
+      "effective_price": 16900,
+      "effective_label": "현재 판매가",
+      "price": 16900,
+      "updated_at": "2026-11-30 12:38"
     },
     {
       "id": "livingwork-tissue-6",
-      "title": "생활공작소 페이셜티슈 에센셜, 250매, 6팩",
+      "title": "(가격상승) 생활공작소 페이셜티슈 에센셜, 250매, 6팩",
       "category": "생활용품",
       "mall": "토스쇼핑",
-      "current_price": 7990,
+      "current_price": 9900,
       "list_price": 11900,
       "discount_rate": 33,
       "unit_price": "1매당 6원 (팩당 1,332원)",
@@ -300,19 +477,26 @@
         {
           "date": "2026-11-29",
           "price": 7990
+        },
+        {
+          "date": "2026-11-30",
+          "price": 9900,
+          "note": "가격 상승 (7,990원 → 9,900원)"
         }
       ],
       "posted_at": "2026-11-29 12:36",
-      "status": "active",
-      "effective_price": 7990,
-      "effective_label": "현재 판매가"
+      "status": "ended",
+      "effective_price": 9900,
+      "effective_label": "현재 판매가",
+      "price": 9900,
+      "updated_at": "2026-11-30 12:38"
     },
     {
       "id": "binggrae-acapella-20",
-      "title": "빙그레 아카페라 심플리 아메리카노, 400ml, 20개",
+      "title": "(가격상승) 빙그레 아카페라 심플리 아메리카노, 400ml, 20개",
       "category": "음료·커피",
       "mall": "토스쇼핑",
-      "current_price": 17640,
+      "current_price": 23900,
       "list_price": 24900,
       "discount_rate": 29,
       "unit_price": "개당 882원 (100ml당 221원)",
@@ -355,12 +539,19 @@
         {
           "date": "2026-11-29",
           "price": 17640
+        },
+        {
+          "date": "2026-11-30",
+          "price": 23900,
+          "note": "가격 상승 (17,640원 → 23,900원)"
         }
       ],
       "posted_at": "2026-11-29 12:36",
-      "status": "active",
-      "effective_price": 17640,
-      "effective_label": "현재 판매가"
+      "status": "ended",
+      "effective_price": 23900,
+      "effective_label": "현재 판매가",
+      "price": 23900,
+      "updated_at": "2026-11-30 12:38"
     },
     {
       "id": "airmade-amh4502-humidifier",
