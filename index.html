@@ -296,7 +296,8 @@
 
   function renderList(notice) {
     destroyChart();
-    var deals = (state.data && state.data.deals) || [];
+    /* 종료(status=ended) 처리된 딜은 목록에 노출하지 않습니다 */
+    var deals = ((state.data && state.data.deals) || []).filter(function (d) { return !d || d.status !== 'ended'; });
     var latest = deals.reduce(function (acc, d) {
       var u = d.updated_at || '';
       return u > acc ? u : acc;
@@ -771,6 +772,13 @@
     var id = currentId();
     if (id) {
       var deal = findByParam(id);
+      if (deal && deal.status === 'ended') {
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState({}, '', window.location.pathname);
+        }
+        renderList('종료된 딜이에요. 지금 올라와 있는 핫딜을 보여드릴게요.');
+        return;
+      }
       if (deal) { renderDetail(deal); return; }
       if (window.history && window.history.replaceState) {
         window.history.replaceState({}, '', window.location.pathname);
