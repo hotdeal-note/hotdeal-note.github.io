@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30 20:35",
+  "updated_at": "2026-12-01 11:36",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,53 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "airbona-partition-heater",
+      "title": "에어보나 판넬식 접이식 파티션 히터, AB-992PH, 혼합색상",
+      "category": "계절·난방가전",
+      "mall": "쿠팡",
+      "price": 39720,
+      "current_price": 39720,
+      "effective_price": 39720,
+      "effective_label": "일반판매가",
+      "list_price": 140000,
+      "discount_rate": 71,
+      "unit_price": "1개 39,720원 (무료배송)",
+      "shipping": "로켓배송 무료배송 · 내일(수) 12/2 도착",
+      "rating": "5.0 (2,217건)",
+      "badge": "한 달 4,000명+ 구매 · 전용 무릎담요 포함",
+      "score": 88,
+      "affiliate_url": "https://link.coupang.com/a/i7jKHfOiM8",
+      "affiliate_label": "쿠팡에서 보기 (39,720원)",
+      "image": "downloads/airbona-partition-heater.png",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-01 11:36",
+      "reasons": [
+        "165W 저전력 · 무풍·무소음 복사열 방식으로 건조함 없이 책상 밑 보온",
+        "전용 무릎담요 포함 · 3단 온도 조절·타이머·45도 전도 자동 전원 차단",
+        "상품평 2,217건 (최고 84%·좋음 9%, 2,000명 이상 만족) · 한 달 4,000명+ 구매"
+      ],
+      "comparison_points": [
+        {
+          "label": "쿠팡 일반판매가 (현재)",
+          "price": 39720,
+          "note": "정가 140,000원 대비 71%↓ · 무료배송"
+        },
+        {
+          "label": "정가",
+          "price": 140000,
+          "note": "상품 페이지 표기 정가"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 39720,
+          "note": "쿠팡 일반판매가 39,720원 (무료배송)"
+        }
+      ]
+    },
     {
       "id": "wireless-comb-iron-hg118",
       "title": "무선 빗고데기 플립형, HG-118, 화이트, 1개",
