@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01 12:38",
+  "updated_at": "2026-12-01 17:37",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,177 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "ozland-potato-stick-18",
+      "title": "오즈랜드 리얼 생감자스틱, 20g, 18봉, 1박스",
+      "category": "식품·간식",
+      "mall": "토스쇼핑",
+      "price": 6900,
+      "current_price": 6900,
+      "effective_price": 6900,
+      "effective_label": "선착순특가",
+      "list_price": 15900,
+      "discount_rate": 57,
+      "unit_price": "봉당 383원 · 100g 1,917원 (360g 6,900원 · 무료배송)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "rating": "4.7 (1,769건)",
+      "badge": "선착순특가 · 지금 30일 내 최저가예요 · BEST 1위",
+      "score": 89,
+      "affiliate_url": "https://toss.shopping/_m/XrdRTOco",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 6,900원)",
+      "image": "downloads/ozland-potato-stick-18.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-01 17:37",
+      "reasons": [
+        "토스쇼핑 선착순특가 · BEST 1위 · 지금 30일 내 최저가 6,900원 (무료배송 · 내일도착 · 봉당 383원)",
+        "딜바고 19회 관측 역대 최저가 6,900원 · 직전가(8,500원) 대비 18.8%↓ · 최고가(11,900원) 대비 42.0%↓",
+        "두더지 평소 시세(2,361원/100g·약 8,500원) 대비 19%↓ · 리뷰 1,769건 4.7점 베스트판매자"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 6900,
+          "note": "무료배송 · 내일도착 · 30일 내 최저가"
+        },
+        {
+          "label": "직전가 / 평소 시세",
+          "price": 8500,
+          "note": "평소 시세 대비 18.8%↓"
+        },
+        {
+          "label": "직전 특가 (11/27)",
+          "price": 8900,
+          "note": "직전 특가 대비 22.5%↓"
+        },
+        {
+          "label": "역대 최고가",
+          "price": 11900,
+          "note": "최고가 대비 42.0%↓"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 6900,
+          "note": "토스쇼핑 선착순특가 6,900원 (무료배송 · BEST 1위)"
+        }
+      ]
+    },
+    {
+      "id": "kkuldwaeji-samgyeopsal-3kg",
+      "title": "꿀돼지 삼겹살, 1kg, 3팩",
+      "category": "식품·정육",
+      "mall": "토스쇼핑",
+      "price": 23900,
+      "current_price": 23900,
+      "effective_price": 23900,
+      "effective_label": "하루특가",
+      "list_price": 52900,
+      "discount_rate": 55,
+      "unit_price": "100g 797원 · 팩당 7,967원 (총 3kg 23,900원 · 무료배송)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "rating": "4.4 (2,061건)",
+      "badge": "선착순특가 · 지금 30일 내 최저가예요 · BEST 2위",
+      "score": 89,
+      "affiliate_url": "https://toss.shopping/_m/1ZSAQbTc",
+      "affiliate_label": "토스쇼핑에서 보기 (하루특가 23,900원)",
+      "image": "downloads/kkuldwaeji-samgyeopsal-3kg.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-01 17:37",
+      "reasons": [
+        "토스쇼핑 하루특가 · BEST 2위 · 지금 30일 내 최저가 23,900원 (무료배송 · 100g당 797원)",
+        "딜바고 17회·랭킹박스 19일 관측 역대 최저가 23,900원 (직전가 27,454원 대비 12.9%↓)",
+        "평소 시세(29,999원) 대비 20.3%↓ · 평균(28,862원) 대비 17.2%↓ · 리뷰 2,061건 4.4점"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 23900,
+          "note": "무료배송 · 내일도착 · 추적 역대 최저"
+        },
+        {
+          "label": "직전가 (11/30)",
+          "price": 27454,
+          "note": "직전가 대비 12.9%↓"
+        },
+        {
+          "label": "추적 평균가",
+          "price": 28862,
+          "note": "평균가 대비 17.2%↓"
+        },
+        {
+          "label": "평소 판매가",
+          "price": 29999,
+          "note": "평소 대비 20.3%↓"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 23900,
+          "note": "토스쇼핑 하루특가 23,900원 (무료배송 · 역대 최저)"
+        }
+      ]
+    },
+    {
+      "id": "sosorak-tonkatsu-5",
+      "title": "소소락 시대 순살 돈까스, 130g, 5개",
+      "category": "식품·간편식",
+      "mall": "토스쇼핑",
+      "price": 7900,
+      "current_price": 7900,
+      "effective_price": 7900,
+      "effective_label": "선착순특가",
+      "list_price": 17900,
+      "discount_rate": 56,
+      "unit_price": "개당 1,580원 · 100g 1,215원 (650g 7,900원 · 무료배송)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "rating": "4.5 (387건)",
+      "badge": "선착순특가 · 지금 30일 내 최저가예요 · BEST 7위",
+      "score": 86,
+      "affiliate_url": "https://toss.shopping/_m/h9nCnTlf",
+      "affiliate_label": "토스쇼핑에서 보기 (선착순특가 7,900원)",
+      "image": "downloads/sosorak-tonkatsu-5.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-01 17:37",
+      "reasons": [
+        "토스쇼핑 선착순특가 · BEST 7위 · 지금 30일 내 최저가 7,900원 (무료배송 · 내일도착 · 개당 1,580원)",
+        "골드박스투데이·랭킹박스 49일 추적 역대 최저가 7,900원 (직전가 8,900원 대비 11.2%↓)",
+        "평소(9,500원) 대비 16.8%↓ · 최고(11,900원) 대비 33.6%↓ · 리뷰 387건 4.5점 베스트판매자"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 (현재)",
+          "price": 7900,
+          "note": "무료배송 · 내일도착 · 49일 역대 최저"
+        },
+        {
+          "label": "직전가 (11/30)",
+          "price": 8900,
+          "note": "직전가 대비 11.2%↓"
+        },
+        {
+          "label": "평소 판매가 (9,500원)",
+          "price": 9500,
+          "note": "평소 대비 16.8%↓"
+        },
+        {
+          "label": "역대 최고가",
+          "price": 11900,
+          "note": "최고가 대비 33.6%↓"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 7900,
+          "note": "토스쇼핑 선착순특가 7,900원 (무료배송 · 49일 역대 최저)"
+        }
+      ]
+    },
     {
       "id": "sparkle-water-1l-36",
       "title": "스파클 생수 무라벨, 1L, 36개",
