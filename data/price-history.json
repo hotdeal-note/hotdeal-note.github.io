@@ -1515,10 +1515,10 @@
   "title": "앤커 파워뱅크 20000mAh 87와트 A1118",
   "source": "clien",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-02",
   "lowest_price": 43610,
   "last_price": 43610,
-  "observations": 1
+  "observations": 2
  },
  "ppomppu-752694": {
   "title": "26년 햅쌀 고시히카리 상등급 10kg",
@@ -1770,6 +1770,51 @@
   "last_seen": "2026-12-01",
   "lowest_price": 11700,
   "last_price": 11700,
+  "observations": 1
+ },
+ "etoland-9625905": {
+  "title": "선착순특가) 보양옥 올갱이해장국, 600g, 10팩",
+  "source": "etoland",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "lowest_price": 37340,
+  "last_price": 37340,
+  "observations": 1
+ },
+ "ppomppu-753304": {
+  "title": "2PACK / 2TYPE 베이직 반목 긴목 폴라 긴팔 티셔츠_4color",
+  "source": "ppomppu",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "lowest_price": 1000,
+  "last_price": 1000,
+  "observations": 1
+ },
+ "dealbada-573099": {
+  "title": "루글리오 DOP 엑스트라버진 올리브오일 1L 산도 0.19% 단일품종",
+  "source": "dealbada",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "lowest_price": 30900,
+  "last_price": 30900,
+  "observations": 1
+ },
+ "eomisae-214011318": {
+  "title": "프링글스 오리지날 110g 외 10종 3개+3개+3개 골라담기",
+  "source": "eomisae",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "lowest_price": 12720,
+  "last_price": 12720,
+  "observations": 1
+ },
+ "etoland-9625904": {
+  "title": "선착순특가) 딥루트 방한 기모 바라클라바, 남녀공용, FREE, 블랙+블랙, 2개",
+  "source": "etoland",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "lowest_price": 14580,
+  "last_price": 14580,
   "observations": 1
  }
 }
