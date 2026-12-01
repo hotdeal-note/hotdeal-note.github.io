@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01 17:37",
+  "updated_at": "2026-12-01 19:35",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,58 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "ecowide-window-seal-m4",
+      "title": "에코와이드 끼우는 문풍지 창문 틈새막이 외풍 창틀 바람막이 M, 4개",
+      "category": "생활·방한",
+      "mall": "쿠팡",
+      "price": 14600,
+      "current_price": 14600,
+      "effective_price": 14600,
+      "effective_label": "일반할인가",
+      "list_price": 40500,
+      "discount_rate": 63,
+      "unit_price": "개당 3,650원 (4개 14,600원)",
+      "shipping": "로켓배송 19,800원 이상 무료배송 · 내일(수) 12/2 도착",
+      "rating": "4.5 (1,827건)",
+      "badge": "한 달간 2,000명 이상 구매 · 무접착 끼움식",
+      "score": 85,
+      "affiliate_url": "https://link.coupang.com/a/i7R3NXWUMK",
+      "affiliate_label": "쿠팡에서 보기 (14,600원)",
+      "image": "downloads/ecowide-window-seal.png",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-01 19:35",
+      "reasons": [
+        "접착식 테이프 없이 창틀 레일에 끼우기만 해 자국·끈끈이 걱정 없는 무접착 문풍지",
+        "끼운 상태에서도 창문을 그대로 여닫을 수 있고 고탄성 EVA 소재로 외풍·소음 차단에 활용",
+        "상품평 1,827건(최고 77%·좋음 12%) · 한 달간 2,000명 이상 구매 (개당 3,650원)"
+      ],
+      "comparison_points": [
+        {
+          "label": "쿠팡 일반할인가 (4개)",
+          "price": 14600,
+          "note": "개당 3,650원 · 로켓배송 내일 도착"
+        },
+        {
+          "label": "정가 (표시가)",
+          "price": 40500,
+          "note": "표시가 대비 63% 할인"
+        },
+        {
+          "label": "2개 옵션 (단품 비교)",
+          "price": 11000,
+          "note": "개당 5,500원 (4개 대비 단가 높음)"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 14600,
+          "note": "쿠팡 로켓배송 일반할인가 14,600원 (63% 할인 · 4개입)"
+        }
+      ]
+    },
     {
       "id": "ozland-potato-stick-18",
       "title": "오즈랜드 리얼 생감자스틱, 20g, 18봉, 1박스",
