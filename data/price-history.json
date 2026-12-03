@@ -1870,5 +1870,59 @@
   "lowest_price": 15900,
   "last_price": 15900,
   "observations": 1
+ },
+ "ppomppu-pmarket-304663": {
+  "title": "멜라토닌 역대급 최저가 9,900원!!",
+  "source": "ppomppu_pmarket",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "lowest_price": 9900,
+  "last_price": 9900,
+  "observations": 1
+ },
+ "ppomppu-753922": {
+  "title": "꿈꾸는 신발인들의 첫번째 작품 _ 꿈신",
+  "source": "ppomppu",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "lowest_price": 47000,
+  "last_price": 47000,
+  "observations": 1
+ },
+ "etoland-9631279": {
+  "title": "스너글 드라이시트 40매 2개+5매 증정",
+  "source": "etoland",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "lowest_price": 9936,
+  "last_price": 9936,
+  "observations": 1
+ },
+ "dealbada-573139": {
+  "title": "라비킷 세제류 외 다양",
+  "source": "dealbada",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "lowest_price": 8500,
+  "last_price": 8500,
+  "observations": 1
+ },
+ "eomisae-214343093": {
+  "title": "백설 돈까스 소스 255g 2개",
+  "source": "eomisae",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "lowest_price": 2980,
+  "last_price": 2980,
+  "observations": 1
+ },
+ "ppomppu-753920": {
+  "title": "한돈 냉장 족발 2.5kg 2팩",
+  "source": "ppomppu",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "lowest_price": 23960,
+  "last_price": 23960,
+  "observations": 1
  }
 }
