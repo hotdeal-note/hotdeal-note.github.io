@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03 19:36",
+  "updated_at": "2026-12-03 20:40",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,108 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "donggubat-shampoo-bar-4",
+      "title": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 1세트",
+      "category": "뷰티",
+      "mall": "토스쇼핑",
+      "price": 11900,
+      "current_price": 11900,
+      "effective_price": 11900,
+      "effective_label": "선착순특가",
+      "list_price": 18890,
+      "discount_rate": 37,
+      "unit_price": "1개당 2,975원",
+      "shipping": "무료배송 · 내일도착(늦으면보상)",
+      "rating": "4.7 (2,494)",
+      "badge": "역대최저가급",
+      "score": 89,
+      "affiliate_url": "https://toss.shopping/_m/vKURNB45",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "downloads/donggubat-shampoo-bar-4.jpg",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-03 20:40",
+      "reasons": [
+        "쿠팡 현재가 18,890원 · 폴센트 역대 최저가 17,010원 대비 30.0% 저렴(개당 2,975원)",
+        "직전 토스 특가(15,900~16,900원) 대비 25% 이상 추가 하락한 선착순특가",
+        "베스트판매자 · 샴푸바/헤어비누 1위 · 리뷰 2,494건 평점 4.7점"
+      ],
+      "comparison_points": [
+        {
+          "label": "쿠팡 현재가",
+          "value": "18,890원"
+        },
+        {
+          "label": "폴센트 역대 최저",
+          "value": "17,010원"
+        },
+        {
+          "label": "직전 토스 특가",
+          "value": "15,900~16,900원"
+        },
+        {
+          "label": "현재 토스 특가",
+          "value": "11,900원"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 11900,
+          "note": "토스쇼핑 선착순특가 · 4개 세트 역대 최저가급"
+        }
+      ]
+    },
+    {
+      "id": "jeju-pork-bulgogi-2400g",
+      "title": "제주 흑돼지 고추장불고기, 2.4kg, 1개",
+      "category": "식품",
+      "mall": "토스쇼핑",
+      "price": 15060,
+      "current_price": 15060,
+      "effective_price": 15060,
+      "effective_label": "선착순특가",
+      "list_price": 18990,
+      "discount_rate": 21,
+      "unit_price": "100g당 약 628원",
+      "shipping": "무료배송 · 내일도착(늦으면보상)",
+      "rating": "4.2 (309)",
+      "badge": "역대최저가",
+      "score": 86,
+      "affiliate_url": "https://toss.shopping/_m/pF6bUoRx",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "downloads/jeju-pork-bulgogi-2400g.png",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-03 20:40",
+      "reasons": [
+        "딜바고 6회 관측 역대 최저가 15,060원 경신(직전 17,000원 · 최고 18,900원)",
+        "11번가 등 타몰 동일 구성(18,990원) 대비 20.7% 저렴한 100g당 628원",
+        "토스쇼핑 30일 내 최저가 · BEST 9위 · 리뷰 309건 평점 4.2점"
+      ],
+      "comparison_points": [
+        {
+          "label": "11번가 동일 구성",
+          "value": "18,990원"
+        },
+        {
+          "label": "직전 특가",
+          "value": "17,000원"
+        },
+        {
+          "label": "현재 토스 특가",
+          "value": "15,060원"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 15060,
+          "note": "토스쇼핑 선착순특가 · 역대 최저가 경신"
+        }
+      ]
+    },
     {
       "id": "priom-food-warmer-gray",
       "title": "프리옴 푸드워머 접이식 보온 패드, 그레이, BK-059Gray",
