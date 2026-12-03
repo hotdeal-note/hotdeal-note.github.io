@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03 17:42",
+  "updated_at": "2026-12-03 19:36",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,53 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "priom-food-warmer-gray",
+      "title": "프리옴 푸드워머 접이식 보온 패드, 그레이, BK-059Gray",
+      "category": "주방·겨울꿀템",
+      "mall": "쿠팡",
+      "price": 29900,
+      "current_price": 29900,
+      "effective_price": 29900,
+      "effective_label": "쿠폰할인가",
+      "list_price": 59000,
+      "discount_rate": 49,
+      "unit_price": "473×324mm · 접이식 실리콘 보온 패드",
+      "shipping": "로켓배송 · 무료배송 · 주문 시 다음 날 도착",
+      "rating": "5.0 (1,606건)",
+      "badge": "겨울 꿀템 · 별점 5.0 (리뷰 1,606건)",
+      "score": 88,
+      "affiliate_url": "https://link.coupang.com/a/jbb279ioNM",
+      "affiliate_label": "쿠팡에서 보기 (29,900원)",
+      "image": "downloads/priom-food-warmer-gray.jpg",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-03 19:36",
+      "reasons": [
+        "정가 59,000원 대비 49% 할인된 29,900원 · 무료배송",
+        "상품평 1,606건 평점 5.0 · 250W · KC인증(XU070494-24004) · 저온/고온 2단 + 잠금 기능",
+        "접이식 방수 실리콘 + 8mm 바닥 열차단 설계로 배달음식·찌개 보온 후 물티슈 세척"
+      ],
+      "comparison_points": [
+        {
+          "label": "쿠팡 쿠폰할인가 (BK-059Gray)",
+          "price": 29900,
+          "note": "무료배송 · 별점 5.0 (1,606건)"
+        },
+        {
+          "label": "쿠팡 표기 정가",
+          "price": 59000,
+          "note": "정가 대비 49% 할인"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 29900,
+          "note": "쿠팡 29,900원 (별점 5.0 · 리뷰 1,606건)"
+        }
+      ]
+    },
     {
       "id": "haengundream-tissue-30",
       "title": "행운드림 순수 데코 화장지, 3겹, 18m, 30롤, 1개",
