@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04 12:40",
+  "updated_at": "2026-12-04 17:40",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,130 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "g7-pure-black-200",
+      "title": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
+      "category": "식품",
+      "mall": "토스쇼핑",
+      "price": 26900,
+      "current_price": 26900,
+      "effective_price": 26900,
+      "effective_label": "선착순특가",
+      "list_price": 35050,
+      "discount_rate": 23,
+      "unit_price": "개당 135원",
+      "shipping": "무료배송 · 내일도착(늦으면보상)",
+      "rating": "4.7 (1,379)",
+      "badge": "30일최저가",
+      "score": 91,
+      "affiliate_url": "https://toss.shopping/_m/Tdzkoif4",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "./downloads/g7-pure-black-200.jpg",
+      "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-04 17:40",
+      "reasons": [
+        "쿠팡 동일 상품 35,050원 대비 8,150원(23.3%) 저렴",
+        "90일 평균 33,874원·90일 최저 28,940원 하회 · 30일 내 최저가",
+        "무료배송 · 내일도착(늦으면보상) · 리뷰 1,379건(4.7점)"
+      ],
+      "comparison_points": [
+        {
+          "mall": "토스쇼핑 (이번 딜)",
+          "price": 26900,
+          "note": "무료배송 · 선착순특가"
+        },
+        {
+          "mall": "90일 최저가",
+          "price": 28940,
+          "note": "2,040원↑"
+        },
+        {
+          "mall": "쿠팡 현재가",
+          "price": 35050,
+          "note": "8,150원↑"
+        }
+      ],
+      "history": [
+        {
+          "date": "90일 평균",
+          "price": 33874,
+          "note": "타 오픈마켓 평균"
+        },
+        {
+          "date": "90일 최저",
+          "price": 28940,
+          "note": "직전 최저가"
+        },
+        {
+          "date": "12-04",
+          "price": 26900,
+          "note": "토스 선착순특가 30일 최저"
+        }
+      ]
+    },
+    {
+      "id": "sparkle-water-500ml-40",
+      "title": "스파클 생수 무라벨, 500ml, 40병",
+      "category": "식품",
+      "mall": "토스쇼핑",
+      "price": 6360,
+      "current_price": 6360,
+      "effective_price": 6360,
+      "effective_label": "선착순특가",
+      "list_price": 9790,
+      "discount_rate": 35,
+      "unit_price": "병당 159원 (1L당 318원)",
+      "shipping": "무료배송 · 오늘출발",
+      "rating": "4.8 (15,399)",
+      "badge": "역대급특가",
+      "score": 90,
+      "affiliate_url": "https://toss.shopping/_m/7ev2RLlf",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "./downloads/sparkle-water-500ml-40.jpg",
+      "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-04 17:40",
+      "reasons": [
+        "직전 특가 6,890원 대비 530원 추가 하락(11월 이후 근 한 달 최저가)",
+        "에누리 최저(배송비 포함 9,790원) 대비 35.0%↓ · 살림시세 21일 평균 7,883원 대비 19.3%↓",
+        "토스쇼핑 BEST 1위 · 무료배송 · 오늘출발 · 리뷰 15,399건(4.8점)"
+      ],
+      "comparison_points": [
+        {
+          "mall": "토스쇼핑 (이번 딜)",
+          "price": 6360,
+          "note": "무료배송 · 선착순특가"
+        },
+        {
+          "mall": "살림시세 21일 평균",
+          "price": 7883,
+          "note": "1,523원↑"
+        },
+        {
+          "mall": "에누리 최저(배송포함)",
+          "price": 9790,
+          "note": "3,430원↑"
+        }
+      ],
+      "history": [
+        {
+          "date": "21일 평균",
+          "price": 7883,
+          "note": "살림시세 추적 평균"
+        },
+        {
+          "date": "직전",
+          "price": 6890,
+          "note": "직전 특가"
+        },
+        {
+          "date": "12-04",
+          "price": 6360,
+          "note": "토스 선착순특가"
+        }
+      ]
+    },
     {
       "id": "pepebruno-olive-oil-2l",
       "title": "페페브루노 엑스트라버진 올리브 오일, 1L, 2개",
