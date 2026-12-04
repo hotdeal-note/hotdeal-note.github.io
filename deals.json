@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03 20:40",
+  "updated_at": "2026-12-04 12:40",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9,12 +9,198 @@
   },
   "deals": [
     {
+      "id": "pepebruno-olive-oil-2l",
+      "title": "페페브루노 엑스트라버진 올리브 오일, 1L, 2개",
+      "category": "식품",
+      "mall": "토스쇼핑",
+      "price": 22900,
+      "current_price": 22900,
+      "effective_price": 22900,
+      "effective_label": "선착순특가",
+      "list_price": 33580,
+      "discount_rate": 32,
+      "unit_price": "100ml당 1,145원",
+      "shipping": "무료배송 · 내일도착(늦으면보상)",
+      "rating": "4.8 (2,629)",
+      "badge": "역대최저가",
+      "score": 93,
+      "affiliate_url": "https://toss.shopping/_m/bMMaIy1e",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "./downloads/pepebruno-olive-oil-2l.jpg",
+      "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-04 12:40",
+      "reasons": [
+        "쿠팡 동일 상품 33,580원 대비 10,680원(31.8%) 저렴",
+        "딜바고 11회·골드박스 투데이 23일·랭킹박스 64일 추적 역대 최저가(기존 최저 23,860~25,500원) 경신",
+        "토스쇼핑 BEST 5위 · 무료배송 · 리뷰 2,629건(4.8점)"
+      ],
+      "comparison_points": [
+        {
+          "mall": "토스쇼핑 (이번 딜)",
+          "price": 22900,
+          "note": "무료배송 · 선착순특가"
+        },
+        {
+          "mall": "직전 토스 특가",
+          "price": 25500,
+          "note": "2,600원↑"
+        },
+        {
+          "mall": "쿠팡 현재가",
+          "price": 33580,
+          "note": "10,680원↑"
+        }
+      ],
+      "history": [
+        {
+          "date": "11-29",
+          "price": 26060,
+          "note": "피쿠알 1L 2개 특가"
+        },
+        {
+          "date": "직전",
+          "price": 25500,
+          "note": "토스 직전 특가"
+        },
+        {
+          "date": "12-04",
+          "price": 22900,
+          "note": "토스 선착순특가 역대 최저"
+        }
+      ]
+    },
+    {
+      "id": "baskin-cottoncandy-milk-24",
+      "title": "배스킨라빈스 이상한나라의 솜사탕 우유 190ml, 24개",
+      "category": "식품",
+      "mall": "토스쇼핑",
+      "price": 9500,
+      "current_price": 9500,
+      "effective_price": 9500,
+      "effective_label": "선착순특가",
+      "list_price": 12636,
+      "discount_rate": 25,
+      "unit_price": "100ml당 208원 (팩당 396원)",
+      "shipping": "무료배송 · 내일도착(늦으면보상)",
+      "rating": "4.7 (370)",
+      "badge": "역대최저가",
+      "score": 90,
+      "affiliate_url": "https://toss.shopping/_m/ZLtzc76e",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "./downloads/baskin-cottoncandy-milk-24.png",
+      "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-04 12:40",
+      "reasons": [
+        "딜바고 8회·랭킹박스 27일·두더지 평균 12,636원 대비 24.8%↓",
+        "직전 특가 10,900원 대비 1,400원 추가 하락한 역대 최저가",
+        "토스쇼핑 BEST 11위 · 무료배송 · 베스트판매자 · 리뷰 370건(4.7점)"
+      ],
+      "comparison_points": [
+        {
+          "mall": "토스쇼핑 (이번 딜)",
+          "price": 9500,
+          "note": "무료배송 · 선착순특가"
+        },
+        {
+          "mall": "직전 특가",
+          "price": 10900,
+          "note": "1,400원↑"
+        },
+        {
+          "mall": "시세 평균",
+          "price": 12636,
+          "note": "3,136원↑"
+        }
+      ],
+      "history": [
+        {
+          "date": "평균",
+          "price": 12636,
+          "note": "랭킹박스 27일 평균"
+        },
+        {
+          "date": "직전",
+          "price": 10900,
+          "note": "직전 특가"
+        },
+        {
+          "date": "12-04",
+          "price": 9500,
+          "note": "토스 선착순특가 역대 최저"
+        }
+      ]
+    },
+    {
+      "id": "clear-facial-tissue-6",
+      "title": "클리어 미용티슈, 2겹, 300매, 6개",
+      "category": "생필품",
+      "mall": "토스쇼핑",
+      "price": 6900,
+      "current_price": 6900,
+      "effective_price": 6900,
+      "effective_label": "선착순특가",
+      "list_price": 8336,
+      "discount_rate": 17,
+      "unit_price": "100매당 383원 (통당 1,150원)",
+      "shipping": "무료배송 · 내일도착(늦으면보상)",
+      "rating": "4.6 (6,297)",
+      "badge": "역대최저가",
+      "score": 89,
+      "affiliate_url": "https://toss.shopping/_m/VDF56kku",
+      "affiliate_label": "토스쇼핑에서 보기",
+      "image": "./downloads/clear-facial-tissue-6.jpg",
+      "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-04 12:40",
+      "reasons": [
+        "살림시세 15일 평균 8,336원 대비 17.2%↓ · 직전 7,500원 대비 600원↓",
+        "300매 대용량 6개입 기준 역대 최저가 경신",
+        "토스쇼핑 BEST 11위 · 무료배송 · 베스트판매자 · 리뷰 6,297건(4.6점)"
+      ],
+      "comparison_points": [
+        {
+          "mall": "토스쇼핑 (이번 딜)",
+          "price": 6900,
+          "note": "무료배송 · 선착순특가"
+        },
+        {
+          "mall": "직전 특가",
+          "price": 7500,
+          "note": "600원↑"
+        },
+        {
+          "mall": "살림시세 평균",
+          "price": 8336,
+          "note": "1,436원↑"
+        }
+      ],
+      "history": [
+        {
+          "date": "평균",
+          "price": 8336,
+          "note": "살림시세 15일 평균"
+        },
+        {
+          "date": "직전",
+          "price": 7500,
+          "note": "직전 특가"
+        },
+        {
+          "date": "12-04",
+          "price": 6900,
+          "note": "토스 선착순특가 역대 최저"
+        }
+      ]
+    },
+    {
       "id": "donggubat-shampoo-bar-4",
       "title": "동구밭 샴푸 앤 트리트먼트바 세트, 로즈마리향 100g 2개 + 네롤리향 100g 2개, 1세트",
       "category": "뷰티",
       "mall": "토스쇼핑",
       "price": 11900,
-      "current_price": 11900,
+      "current_price": 13900,
       "effective_price": 11900,
       "effective_label": "선착순특가",
       "list_price": 18890,
@@ -22,14 +208,14 @@
       "unit_price": "1개당 2,975원",
       "shipping": "무료배송 · 내일도착(늦으면보상)",
       "rating": "4.7 (2,494)",
-      "badge": "역대최저가급",
+      "badge": "(가격상승)",
       "score": 89,
       "affiliate_url": "https://toss.shopping/_m/vKURNB45",
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "downloads/donggubat-shampoo-bar-4.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 20:40",
+      "status": "ended",
+      "updated_at": "2026-12-04 12:40",
       "reasons": [
         "쿠팡 현재가 18,890원 · 폴센트 역대 최저가 17,010원 대비 30.0% 저렴(개당 2,975원)",
         "직전 토스 특가(15,900~16,900원) 대비 25% 이상 추가 하락한 선착순특가",
@@ -58,6 +244,11 @@
           "date": "2026-12-03",
           "price": 11900,
           "note": "토스쇼핑 선착순특가 · 4개 세트 역대 최저가급"
+        },
+        {
+          "date": "12-04",
+          "price": 13900,
+          "note": "가격상승 종료"
         }
       ]
     },
@@ -67,7 +258,7 @@
       "category": "식품",
       "mall": "토스쇼핑",
       "price": 15060,
-      "current_price": 15060,
+      "current_price": 17000,
       "effective_price": 15060,
       "effective_label": "선착순특가",
       "list_price": 18990,
@@ -75,14 +266,14 @@
       "unit_price": "100g당 약 628원",
       "shipping": "무료배송 · 내일도착(늦으면보상)",
       "rating": "4.2 (309)",
-      "badge": "역대최저가",
+      "badge": "(가격상승)",
       "score": 86,
       "affiliate_url": "https://toss.shopping/_m/pF6bUoRx",
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "downloads/jeju-pork-bulgogi-2400g.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 20:40",
+      "status": "ended",
+      "updated_at": "2026-12-04 12:40",
       "reasons": [
         "딜바고 6회 관측 역대 최저가 15,060원 경신(직전 17,000원 · 최고 18,900원)",
         "11번가 등 타몰 동일 구성(18,990원) 대비 20.7% 저렴한 100g당 628원",
@@ -107,6 +298,11 @@
           "date": "2026-12-03",
           "price": 15060,
           "note": "토스쇼핑 선착순특가 · 역대 최저가 경신"
+        },
+        {
+          "date": "12-04",
+          "price": 17000,
+          "note": "가격상승 종료"
         }
       ]
     },
@@ -163,7 +359,7 @@
       "category": "생활·위생",
       "mall": "토스쇼핑",
       "price": 7540,
-      "current_price": 7540,
+      "current_price": 8190,
       "effective_price": 7540,
       "effective_label": "토스 선착순특가",
       "list_price": 9900,
@@ -171,14 +367,14 @@
       "unit_price": "롤당 251원 · 10m당 140원 (총 540m)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "rating": "4.3 (2,320건)",
-      "badge": "선착순특가 · 지금 30일 내 최저가",
+      "badge": "(가격상승)",
       "score": 90,
       "affiliate_url": "https://toss.shopping/_m/fTnFgCUn",
       "affiliate_label": "토스쇼핑에서 보기 (7,540원)",
       "image": "downloads/haengundream-tissue-30.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 17:42",
+      "status": "ended",
+      "updated_at": "2026-12-04 12:40",
       "reasons": [
         "타몰(숨 공식판매처 9,900원 등 5곳) 최저가 대비 23.8%(2,360원) 저렴한 7,540원",
         "랭킹박스 41일·딜바고 11회 관측 역대 최저가 7,540원 경신 (직전 8,900원대 대비 하락)",
@@ -201,6 +397,11 @@
           "date": "2026-12-03",
           "price": 7540,
           "note": "토스쇼핑 선착순특가 7,540원 (역대 최저가 경신)"
+        },
+        {
+          "date": "12-04",
+          "price": 8190,
+          "note": "가격상승 종료"
         }
       ]
     },
@@ -371,7 +572,7 @@
       "category": "식품·음료",
       "mall": "토스쇼핑",
       "price": 14900,
-      "current_price": 14900,
+      "current_price": 16400,
       "effective_price": 14900,
       "effective_label": "토스 선착순특가",
       "list_price": 23800,
@@ -379,14 +580,14 @@
       "unit_price": "병당 373원 (500ml × 40개)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "rating": "4.9 (897건)",
-      "badge": "지금 30일 내 최저가 · 베스트판매자",
+      "badge": "(가격상승)",
       "score": 89,
       "affiliate_url": "https://toss.shopping/_m/3ofFNK25",
       "affiliate_label": "토스쇼핑에서 보기 (14,900원)",
       "image": "downloads/woongjin-victoria-40.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 12:40",
+      "status": "ended",
+      "updated_at": "2026-12-04 12:40",
       "reasons": [
         "에누리 동일 40개 최저가 19,000원 대비 4,100원(21.6%) 저렴한 14,900원 (병당 373원)",
         "딜바고 관측 역대 최저가 14,900원 타이 (직전 16,400원 대비 9.1%↓)",
@@ -414,6 +615,11 @@
           "date": "2026-12-03",
           "price": 14900,
           "note": "토스쇼핑 선착순특가 14,900원 (역대 최저가)"
+        },
+        {
+          "date": "12-04",
+          "price": 16400,
+          "note": "가격상승 종료"
         }
       ]
     },
@@ -423,7 +629,7 @@
       "category": "생활·위생",
       "mall": "토스쇼핑",
       "price": 10900,
-      "current_price": 10900,
+      "current_price": 12390,
       "effective_price": 10900,
       "effective_label": "토스 선착순특가",
       "list_price": 24900,
@@ -431,14 +637,14 @@
       "unit_price": "팩당 606원 (100매 × 18팩)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "rating": "4.8 (2,046건)",
-      "badge": "BEST 2위 · 지금 30일 내 최저가",
+      "badge": "(가격상승)",
       "score": 88,
       "affiliate_url": "https://toss.shopping/_m/3AgT6Ghb",
       "affiliate_label": "토스쇼핑에서 보기 (10,900원)",
       "image": "downloads/bera-kitchen-towel-18.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 12:40",
+      "status": "ended",
+      "updated_at": "2026-12-04 12:40",
       "reasons": [
         "살림시세 평균가 14,071원 대비 3,171원(22.5%) 저렴한 10,900원 (팩당 606원)",
         "토스 직전 판매가 12,390원 대비 1,490원(12.0%) 추가 하락 (역대 최저 9,690원 근접)",
@@ -466,6 +672,11 @@
           "date": "2026-12-03",
           "price": 10900,
           "note": "토스쇼핑 선착순특가 10,900원 (BEST 2위 · 30일 내 최저가)"
+        },
+        {
+          "date": "12-04",
+          "price": 12390,
+          "note": "가격상승 종료"
         }
       ]
     },
