@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04 17:40",
+  "updated_at": "2026-12-04 19:38",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,68 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "oa-dualmist-hm048",
+      "title": "오아 듀얼미스트 미니 휴대용 초음파 탁상용 무선가습기, oa-hm048, 화이트",
+      "category": "계절가전",
+      "mall": "쿠팡",
+      "price": 25740,
+      "current_price": 25740,
+      "effective_price": 25740,
+      "effective_label": "와우쿠폰할인가",
+      "list_price": 43800,
+      "discount_rate": 41,
+      "unit_price": "500ml · 3,600mAh 무선",
+      "shipping": "무료배송 · 내일(토) 12/5 도착",
+      "rating": "4.5 (13,099)",
+      "badge": "계절꿀템",
+      "score": 88,
+      "affiliate_url": "https://link.coupang.com/a/jcQ1QDcomG",
+      "affiliate_label": "쿠팡에서 보기",
+      "image": "./downloads/oa-dualmist-hm048.jpg",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "status": "active",
+      "updated_at": "2026-12-04 19:38",
+      "reasons": [
+        "누적 상품평 13,099건(4.5점) 검증된 6년 롱셀러 무선 탁상 가습기",
+        "3,600mAh 배터리(싱글 10시간·듀얼 5시간)로 선 없이 침대·책상·차량 이동 가능",
+        "수위 감지 자동 전원 차단 + 500ml 컵형 물통으로 세척 간편 (롯데ON 29,900원·오아시스 27,900원 대비 25,740원)"
+      ],
+      "comparison_points": [
+        {
+          "mall": "쿠팡 (이번 딜)",
+          "price": 25740,
+          "note": "무료배송 · 내일(토) 도착"
+        },
+        {
+          "mall": "오아시스마켓",
+          "price": 27900,
+          "note": "2,160원↑"
+        },
+        {
+          "mall": "롯데ON 공식브랜드",
+          "price": 29900,
+          "note": "4,160원↑"
+        }
+      ],
+      "history": [
+        {
+          "date": "정가",
+          "price": 43800,
+          "note": "쿠팡 기준 정가"
+        },
+        {
+          "date": "공식몰가",
+          "price": 29900,
+          "note": "오아 공식 판매가"
+        },
+        {
+          "date": "12-04",
+          "price": 25740,
+          "note": "쿠팡 41% 할인"
+        }
+      ]
+    },
     {
       "id": "g7-pure-black-200",
       "title": "G7 퓨어블랙 커피, 2g, 200개입, 1개",
