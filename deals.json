@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:40:00+09:00",
+  "updated_at": "2026-12-05T19:37:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,43 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "laserre-fleece-balaclava",
+      "title": "라세르 겨울 방한 기모 바라클라바, 블랙, FREE, 1개",
+      "category": "패션/방한",
+      "mall": "쿠팡",
+      "price": 9800,
+      "original_price": 65000,
+      "discount_rate": 84,
+      "unit_price": "개당 9,800원",
+      "score": 90,
+      "status": "active",
+      "shipping": "판매자로켓 무료배송",
+      "rating": 4.7,
+      "review_count": 2081,
+      "image": "downloads/laserre-balaclava.png",
+      "affiliate_url": "https://link.coupang.com/a/jevLjmIMX6",
+      "reason": "평균가 12,844원 대비 24% 저렴(역대 최저 8,900원 근접 · 굿Buy 지수 90점). 머리·귀·목·얼굴을 기모 안감으로 한 번에 감싸 출퇴근·자전거·야외활동 방한용으로 리뷰 2,081건 검증.",
+      "comparisons": [
+        {
+          "mall": "쿠팡(현재)",
+          "price": 9800,
+          "note": "판매자로켓 · 평균가 대비 24%↓"
+        },
+        {
+          "mall": "쿠팡 57일 평균",
+          "price": 12844,
+          "note": "최고가 18,900원"
+        },
+        {
+          "mall": "역대 최저가",
+          "price": 8900,
+          "note": "2026-11-06 관측"
+        }
+      ],
+      "published_at": "2026-12-05T19:37:00+09:00",
+      "updated_at": "2026-12-05T19:37:00+09:00"
+    },
     {
       "id": "kkuliguma-mini-yakgwa-1kg",
       "title": "꿀이구마 한입 미니 약과, 1kg, 1개",
