@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T20:40:00+09:00",
+  "updated_at": "2026-12-05T12:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,111 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "cheonyeon-cider-zero-30",
+      "title": "천연사이다 제로, 250ml, 30개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 9600,
+      "original_price": 14310,
+      "discount_rate": 33,
+      "unit_price": "100ml당 128원 (캔당 320원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 92,
+      "status": "active",
+      "published_at": "2026-12-05T12:40:00+09:00",
+      "image": "downloads/cheonyeon-cider-zero-30.jpg",
+      "affiliate_url": "https://toss.shopping/_m/V8brFVay",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "에누리 동일 250ml 30개 무배 최저가 14,310원 대비 32.9%↓ · 4,710원 저렴",
+        "딜바고 15회 관측 역대 최저가 9,600원 경신 (직전 최저 9,740원 대비 추가 할인)",
+        "무설탕·0kcal 탄산 · 토스 리뷰 651건 4.8점 베스트판매자 · 선착순특가(지금 30일 내 최저가)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 9,600원 (무료배송)",
+        "에누리 최저가: 14,310원 (무료배송)",
+        "딜바고 역대 최저가: 9,600원 (직전 최저 9,740원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "price": 9600,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
+    {
+      "id": "ijangne-sesame-oil-2",
+      "title": "이장네푸드 전통압착 통참깨 참기름, 350ml, 2개",
+      "mall": "토스쇼핑",
+      "category": "식품/조미료",
+      "price": 9900,
+      "original_price": 13573,
+      "discount_rate": 27,
+      "unit_price": "100ml당 1,414원 (병당 4,950원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-05T12:40:00+09:00",
+      "image": "downloads/ijangne-sesame-oil-2.jpg",
+      "affiliate_url": "https://toss.shopping/_m/z0aXOqft",
+      "affiliate_label": "토스쇼핑 하루특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "또비 29일 평균가 13,573원 대비 27.1%↓ · 역대 최저가 9,900원 경신",
+        "11번가 12,950원·쿠팡 14,900원 대비 3,050~5,000원 저렴 (병당 4,950원)",
+        "통참깨 100% 전통압착 · 토스 리뷰 2,941건 4.6점 베스트판매자 · 오늘 24:00 하루특가 마감"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(선착순): 9,900원 (무료배송)",
+        "11번가 / 쿠팡: 12,950원 / 14,900원",
+        "또비 29일 평균가: 13,573원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "price": 9900,
+          "note": "토스쇼핑 하루특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
+    {
+      "id": "gwangcheon-kim-10",
+      "title": "광천김 3대째 달인 재래 전장김, 두번구워바삭한, 20g, 10개",
+      "mall": "토스쇼핑",
+      "category": "식품/반찬",
+      "price": 9910,
+      "original_price": 13710,
+      "discount_rate": 28,
+      "unit_price": "10g당 496원 (봉당 991원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-05T12:40:00+09:00",
+      "image": "downloads/gwangcheon-kim-10.jpg",
+      "affiliate_url": "https://toss.shopping/_m/TDzfVESh",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "쿠팡(로우차트) 13,710원 대비 27.7%↓ · 3,800원 저렴 (역대 최저가 9,910원 경신)",
+        "전장김 20g 10봉 대용량(봉당 991원) · 두 번 구워 바삭한 재래김",
+        "토스 리뷰 410건 4.6점 베스트판매자 · 선착순특가(지금 30일 내 최저가)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 9,910원 (무료배송)",
+        "쿠팡 판매가(로우차트): 13,710원",
+        "토스 역대 최저가: 9,910원 (신규 경신)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "price": 9910,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
     {
       "id": "sangwadeure-daily-nuts-50",
       "title": "산과들에 하루견과 브런치오리지널, 20g, 50봉, 1세트",
@@ -19,7 +124,7 @@
       "unit_price": "100g당 1,790원 (봉당 358원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-04T20:40:00+09:00",
       "image": "downloads/sangwadeure-daily-nuts-50.jpg",
       "affiliate_url": "https://toss.shopping/_m/v2MPjyzb",
@@ -50,6 +155,11 @@
           "date": "2026-12-04",
           "price": 17900,
           "note": "토스쇼핑 하루특가 (지금 30일 내 최저가)"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 19790,
+          "note": "특가 종료·가격 상승 (19,790원)"
         }
       ]
     },
@@ -135,7 +245,7 @@
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "./downloads/g7-pure-black-200.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-12-04 17:40",
       "reasons": [
         "쿠팡 동일 상품 35,050원 대비 8,150원(23.3%) 저렴",
@@ -174,6 +284,11 @@
           "date": "12-04",
           "price": 26900,
           "note": "토스 선착순특가 30일 최저"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 29900,
+          "note": "특가 종료·가격 상승 (29,900원)"
         }
       ]
     },
@@ -197,7 +312,7 @@
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "./downloads/sparkle-water-500ml-40.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-12-04 17:40",
       "reasons": [
         "직전 특가 6,890원 대비 530원 추가 하락(11월 이후 근 한 달 최저가)",
@@ -236,6 +351,11 @@
           "date": "12-04",
           "price": 6360,
           "note": "토스 선착순특가"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 6890,
+          "note": "특가 종료·가격 상승 (6,890원)"
         }
       ]
     },
@@ -259,7 +379,7 @@
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "./downloads/pepebruno-olive-oil-2l.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-12-04 12:40",
       "reasons": [
         "쿠팡 동일 상품 33,580원 대비 10,680원(31.8%) 저렴",
@@ -298,6 +418,11 @@
           "date": "12-04",
           "price": 22900,
           "note": "토스 선착순특가 역대 최저"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 25500,
+          "note": "특가 종료·가격 상승 (25,500원)"
         }
       ]
     },
@@ -321,7 +446,7 @@
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "./downloads/baskin-cottoncandy-milk-24.png",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-12-04 12:40",
       "reasons": [
         "딜바고 8회·랭킹박스 27일·두더지 평균 12,636원 대비 24.8%↓",
@@ -360,6 +485,11 @@
           "date": "12-04",
           "price": 9500,
           "note": "토스 선착순특가 역대 최저"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 10900,
+          "note": "특가 종료·가격 상승 (10,900원)"
         }
       ]
     },
@@ -383,7 +513,7 @@
       "affiliate_label": "토스쇼핑에서 보기",
       "image": "./downloads/clear-facial-tissue-6.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-12-04 12:40",
       "reasons": [
         "살림시세 15일 평균 8,336원 대비 17.2%↓ · 직전 7,500원 대비 600원↓",
@@ -422,6 +552,11 @@
           "date": "12-04",
           "price": 6900,
           "note": "토스 선착순특가 역대 최저"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 7500,
+          "note": "특가 종료·가격 상승 (7,500원)"
         }
       ]
     },
