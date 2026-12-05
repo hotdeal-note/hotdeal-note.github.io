@@ -2086,5 +2086,59 @@
   "lowest_price": 22860,
   "last_price": 22860,
   "observations": 1
+ },
+ "ppomppu-pmarket-304681": {
+  "title": "전차종 하이브리드 와이퍼",
+  "source": "ppomppu_pmarket",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "lowest_price": 2200,
+  "last_price": 2200,
+  "observations": 1
+ },
+ "etoland-9633911": {
+  "title": "선착순특가) 헬로모닝 클래식 버스터 블렌드 커피원두, 홀빈(분쇄안함), 1kg, 1개",
+  "source": "etoland",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "lowest_price": 13960,
+  "last_price": 13960,
+  "observations": 1
+ },
+ "ppomppu-754286": {
+  "title": "투뿔 1++등급 국내산 한우 갈비본살(살치) 200g",
+  "source": "ppomppu",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "lowest_price": 26540,
+  "last_price": 26540,
+  "observations": 1
+ },
+ "dealbada-573167": {
+  "title": "시그니앙 블루라벨 66매 20팩 캡형 물티슈 85평량",
+  "source": "dealbada",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "lowest_price": 22610,
+  "last_price": 22610,
+  "observations": 1
+ },
+ "eomisae-214573536": {
+  "title": "마니커 바사삭닭다리 420g 3봉",
+  "source": "eomisae",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "lowest_price": 19800,
+  "last_price": 19800,
+  "observations": 1
+ },
+ "etoland-9634892": {
+  "title": "국내산 가득찬 뼈다귀해장국 600g x 5팩 감자탕 뼈해장국 국내산 고기와 우거지 듬뿍 1팩 1-2인분",
+  "source": "etoland",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "lowest_price": 17550,
+  "last_price": 17550,
+  "observations": 1
  }
 }
