@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T12:40:00+09:00",
+  "updated_at": "2026-12-05T17:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,113 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "kkuliguma-mini-yakgwa-1kg",
+      "title": "꿀이구마 한입 미니 약과, 1kg, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품/간식",
+      "price": 7900,
+      "original_price": 10120,
+      "discount_rate": 22,
+      "unit_price": "100g당 790원",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-05T17:40:00+09:00",
+      "image": "downloads/kkuliguma-mini-yakgwa-1kg.jpg",
+      "affiliate_url": "https://toss.shopping/_m/lLs3lgJs",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 14회 관측 역대 최저가 7,900원 경신 (직전 최저 9,300원 대비 15.1%↓)",
+        "쿠팡 10,120~10,700원·11번가 16,150원·다나와 최저 18,040원 대비 최저 수준",
+        "개별포장 1kg 대용량 · 토스 리뷰 1,013건 4.7점 베스트판매자 · 선착순특가(지금 30일 내 최저가)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 7,900원 (무료배송)",
+        "쿠팡 최저가: 10,120원 (일반 10,700원)",
+        "11번가: 16,150원 · 다나와 최저: 18,040원",
+        "딜바고 역대 최저가: 7,900원 (직전 9,300원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "price": 7900,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
+    {
+      "id": "sohaim-lambswool-topper-s",
+      "title": "소하임 10cm 램스울 매트리스 토퍼, 소프트, 그레이, S, 1개",
+      "mall": "토스쇼핑",
+      "category": "홈/침구",
+      "price": 18990,
+      "original_price": 28800,
+      "discount_rate": 34,
+      "unit_price": "싱글(S) 1개 18,990원",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-05T17:40:00+09:00",
+      "image": "downloads/sohaim-lambswool-topper-s.jpg",
+      "affiliate_url": "https://toss.shopping/_m/XBhmHYj9",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "소하임 공식몰 28,800원 대비 34.1%↓ · 에누리 최저가 43,700원 대비 56.5%↓",
+        "랭킹박스 27일 추적 최저가 18,990원 (평균 24,155원 대비 21.4%↓)",
+        "겨울 보온 10cm 램스울 토퍼 · 토스 리뷰 236건 4.3점 베스트판매자 · 선착순특가"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 18,990원 (무료배송)",
+        "소하임 공식몰: 28,800원",
+        "에누리 최저가: 43,700원",
+        "랭킹박스 27일 평균가: 24,155원 (최저 18,990원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "price": 18990,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 27일 최저)"
+        }
+      ]
+    },
+    {
+      "id": "maxandmax-easymeal-tableware-set",
+      "title": "맥스앤맥스 이지밀 데일리 혼합 식기세트, 다이닝볼 4개 + 원형 핸들 플레이트 2개 + 사각 핸들 플레이트 2개, 1세트",
+      "mall": "토스쇼핑",
+      "category": "주방/식기",
+      "price": 8390,
+      "original_price": 10570,
+      "discount_rate": 21,
+      "unit_price": "8P 세트 · 개당 약 1,049원",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-05T17:40:00+09:00",
+      "image": "downloads/maxandmax-easymeal-tableware-set.jpg",
+      "affiliate_url": "https://toss.shopping/_m/B2Ef",
+      "affiliate_label": "토스쇼핑 하루특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "랭킹박스 57일 추적 최저가 8,390원 (평균 10,570원 대비 20.6%↓ · 일반 특가 9,900~22,900원)",
+        "다이닝볼 4P + 원형 핸들 2P + 사각 핸들 2P 총 8P 구성 개당 약 1,049원",
+        "전자레인지·식기세척기 겸용 · 토스 리뷰 819건 4.5점 베스트판매자 · 선착순특가"
+      ],
+      "comparison_points": [
+        "토스쇼핑 특가: 8,390원 (무료배송)",
+        "랭킹박스 57일 평균가: 10,570원 (최저 8,390원)",
+        "타 오픈마켓 일반 특가: 9,900~22,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-05",
+          "price": 8390,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 57일 최저)"
+        }
+      ]
+    },
     {
       "id": "cheonyeon-cider-zero-30",
       "title": "천연사이다 제로, 250ml, 30개",
