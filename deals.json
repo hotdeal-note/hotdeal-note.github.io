@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T12:38:00+09:00",
+  "updated_at": "2026-12-06T17:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,111 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "aspasia-pdrn-mist-2",
+      "title": "아스파시아 PDRN 수분재생 미스트, 150ml, 2개",
+      "mall": "토스쇼핑",
+      "category": "뷰티/스킨케어",
+      "price": 7010,
+      "original_price": 12390,
+      "discount_rate": 43,
+      "unit_price": "개당 3,505원 (100ml당 2,337원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-06T17:38:00+09:00",
+      "image": "downloads/aspasia-pdrn-mist-2.png",
+      "affiliate_url": "https://toss.shopping/_m/b9B8U0KC",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "살림시세 역대 최저 8,410원 대비 16.6% 저렴 · 타몰(12,390~15,960원) 대비 43~56%↓",
+        "토스쇼핑 미스트 1위 · BEST 8위 · 리뷰 2,088건 4.4점",
+        "선착순특가 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 7,010원 (개당 3,505원)",
+        "살림시세 역대 최저: 8,410원 (16.6%↓)",
+        "타몰 판매가: 12,390~15,960원 (43~56%↓)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 7010,
+          "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "rayday-vitac-ampoule-5",
+      "title": "레이데이 비타민C 에너지 앰플, 13ml, 5개",
+      "mall": "토스쇼핑",
+      "category": "뷰티/스킨케어",
+      "price": 7050,
+      "original_price": 9500,
+      "discount_rate": 26,
+      "unit_price": "병당 1,410원",
+      "shipping": "무료배송 · 내일출발",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-06T17:38:00+09:00",
+      "image": "downloads/rayday-vitac-ampoule-5.png",
+      "affiliate_url": "https://toss.shopping/_m/Nk10LPwr",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "평소 9,500원 대비 25.8%↓ (병당 1,410원)",
+        "토스쇼핑 앰플 1위 · BEST 2위 · 리뷰 5,213건 4.6점",
+        "선착순특가 · 무료배송 내일출발"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 7,050원 (병당 1,410원)",
+        "평소 시세: 9,500원 (25.8%↓)",
+        "리뷰 5,213건 4.6점 · 앰플 1위"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 7050,
+          "note": "토스쇼핑 선착순특가 (앰플 1위)"
+        }
+      ]
+    },
+    {
+      "id": "romana-sweet-potato-chip-6",
+      "title": "로마나 달콤바삭 황금 고구마칩, 320g, 6개",
+      "mall": "토스쇼핑",
+      "category": "식품/간식",
+      "price": 15900,
+      "original_price": 16690,
+      "discount_rate": 5,
+      "unit_price": "봉당 2,650원 (100g당 828원)",
+      "shipping": "무료배송 · 내일출발",
+      "score": 87,
+      "status": "active",
+      "published_at": "2026-12-06T17:38:00+09:00",
+      "image": "downloads/romana-sweet-potato-chip-6.png",
+      "affiliate_url": "https://toss.shopping/_m/HYI8GQ2f",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 4회 관측 역대 최저가 15,900원 경신 (에누리 최저 16,690원 대비 최저)",
+        "토스쇼핑 BEST 11위 · 리뷰 522건 4.7점 (봉당 2,650원)",
+        "선착순특가 · 무료배송 내일출발"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 15,900원 (봉당 2,650원)",
+        "에누리 최저가: 16,690원",
+        "딜바고 역대 최저가: 15,900원 (신규 경신)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 15900,
+          "note": "토스쇼핑 선착순특가 (역대 최저가)"
+        }
+      ]
+    },
     {
       "id": "sahmyook-soymilk-sweet-b-45",
       "title": "삼육두유 달콤한 B, 190ml, 15개입, 3박스",
