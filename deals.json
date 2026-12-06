@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T17:38:00+09:00",
+  "updated_at": "2026-12-06T19:35:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,48 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "sothing-zero-shoe-dryer",
+      "title": "소싱 제로 신발 건조기 DSHJ-S-1904 265g, 애쉬",
+      "category": "생활/계절",
+      "mall": "쿠팡",
+      "status": "active",
+      "current_price": 22370,
+      "original_price": 35900,
+      "discount_rate": 37,
+      "score": 88,
+      "image": "downloads/sothing-zero-shoe-dryer.png",
+      "affiliate_url": "https://link.coupang.com/a/jgayjQUHIW",
+      "affiliate_label": "쿠팡 파트너스",
+      "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "delivery": "무료배송 · 내일(월) 도착",
+      "reasons": [
+        "비·눈 오는 겨울철 젖은 운동화·부츠·털실내화 눅눅함을 조용히 말려주는 265g 스틱형 건조기",
+        "정가 35,900원 대비 37% 할인된 일반할인가 22,370원(로켓배송 무료배송)",
+        "쿠팡 리뷰 3,489건(평점 4.5점) 검증 · 소음이 거의 없고 KC인증(SU072397-19001) 완료"
+      ],
+      "comparison_points": [
+        {
+          "label": "쿠팡 일반할인가",
+          "price": 22370,
+          "note": "정가 35,900원 대비 37%↓ · 무료배송"
+        },
+        {
+          "label": "아쉬운 점",
+          "price": 0,
+          "note": "송풍 없이 발열체로 천천히 말리는 방식 · 타이머 미내장"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 22370,
+          "note": "쿠팡 일반할인가 (37%↓)"
+        }
+      ],
+      "published_at": "2026-12-06T19:35:00+09:00",
+      "source_url": "https://www.coupang.com/vp/products/1662710143?itemId=2832979884&vendorItemId=83713255515"
+    },
     {
       "id": "aspasia-pdrn-mist-2",
       "title": "아스파시아 PDRN 수분재생 미스트, 150ml, 2개",
