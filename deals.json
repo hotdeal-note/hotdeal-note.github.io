@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T19:37:00+09:00",
+  "updated_at": "2026-12-06T12:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,111 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "sahmyook-soymilk-sweet-b-45",
+      "title": "삼육두유 달콤한 B, 190ml, 15개입, 3박스",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 17800,
+      "original_price": 25800,
+      "discount_rate": 31,
+      "unit_price": "100ml당 208원 (팩당 396원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-06T12:38:00+09:00",
+      "image": "downloads/sahmyook-soymilk-sweet-b-45.png",
+      "affiliate_url": "https://toss.shopping/_m/BYiuHFNb",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 5회 관측 역대 최저가 17,800원 경신 (100ml당 208원 · 팩당 396원)",
+        "11번가(100ml당 302원) 대비 31% 저렴 · 토스 리뷰 654건 4.8점 베스트판매자",
+        "선착순특가(지금 30일 내 최저가) · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 17,800원 (100ml당 208원)",
+        "11번가 기준가: 100ml당 302원 (31%↓)",
+        "딜바고 역대 최저가: 17,800원 (신규 경신)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 17800,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
+    {
+      "id": "easyandfree-kim-container-2",
+      "title": "이지앤프리 에어클립 김보관용기, 1L, 2개",
+      "mall": "토스쇼핑",
+      "category": "주방/수납",
+      "price": 6590,
+      "original_price": 9900,
+      "discount_rate": 33,
+      "unit_price": "개당 3,295원",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-06T12:38:00+09:00",
+      "image": "downloads/easyandfree-kim-container-2.png",
+      "affiliate_url": "https://toss.shopping/_m/JTBLm3ij",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "살림시세 역대 최저 7,900원 및 네이버 9,900원 대비 역대 최저 6,590원 경신",
+        "실리콘 패킹 4면 결착 김·건어물 밀폐 보관용기 1L 2개 구성 (개당 3,295원)",
+        "토스 리뷰 586건 4.5점 베스트판매자 · 선착순특가(지금 30일 내 최저가)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 6,590원 (무료배송)",
+        "살림시세 직전 최저가: 7,900원",
+        "네이버 일반 판매가: 9,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 6590,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
+    {
+      "id": "banhal-dangmyeon-mandu-4",
+      "title": "반할만떡 당면만두, 420g, 4개",
+      "mall": "토스쇼핑",
+      "category": "식품/냉동",
+      "price": 10900,
+      "original_price": 13900,
+      "discount_rate": 22,
+      "unit_price": "100g당 649원 (봉당 2,725원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-06T12:38:00+09:00",
+      "image": "downloads/banhal-dangmyeon-mandu-4.png",
+      "affiliate_url": "https://toss.shopping/_m/hhKf5Iw",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 14회 관측 역대 최저가 10,900원 경신 (봉당 2,725원 · 100g당 649원)",
+        "분식·에어프라이어 간식 인기 제품 · 토스 리뷰 10,386건 4.6점 베스트판매자",
+        "선착순특가(지금 30일 내 최저가) · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 10,900원 (무료배송)",
+        "딜바고 역대 최저가: 10,900원 (신규 경신)",
+        "리뷰 10,386건 · 평점 4.6점"
+      ],
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 10900,
+          "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        }
+      ]
+    },
     {
       "id": "laserre-fleece-balaclava",
       "title": "라세르 겨울 방한 기모 바라클라바, 블랙, FREE, 1개",
@@ -56,7 +161,7 @@
       "unit_price": "100g당 790원",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-05T17:40:00+09:00",
       "image": "downloads/kkuliguma-mini-yakgwa-1kg.jpg",
       "affiliate_url": "https://toss.shopping/_m/lLs3lgJs",
@@ -78,6 +183,11 @@
           "date": "2026-12-05",
           "price": 7900,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 9300,
+          "note": "특가 종료·가격 상승 (9,300원)"
         }
       ]
     },
@@ -92,7 +202,7 @@
       "unit_price": "싱글(S) 1개 18,990원",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-05T17:40:00+09:00",
       "image": "downloads/sohaim-lambswool-topper-s.jpg",
       "affiliate_url": "https://toss.shopping/_m/XBhmHYj9",
@@ -114,6 +224,11 @@
           "date": "2026-12-05",
           "price": 18990,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 27일 최저)"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 21930,
+          "note": "특가 종료·가격 상승 (21,930원)"
         }
       ]
     },
@@ -128,7 +243,7 @@
       "unit_price": "8P 세트 · 개당 약 1,049원",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-05T17:40:00+09:00",
       "image": "downloads/maxandmax-easymeal-tableware-set.jpg",
       "affiliate_url": "https://toss.shopping/_m/B2Ef",
@@ -149,6 +264,11 @@
           "date": "2026-12-05",
           "price": 8390,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 57일 최저)"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 9900,
+          "note": "특가 종료·가격 상승 (9,900원)"
         }
       ]
     },
@@ -163,7 +283,7 @@
       "unit_price": "100ml당 128원 (캔당 320원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-05T12:40:00+09:00",
       "image": "downloads/cheonyeon-cider-zero-30.jpg",
       "affiliate_url": "https://toss.shopping/_m/V8brFVay",
@@ -184,6 +304,11 @@
           "date": "2026-12-05",
           "price": 9600,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 11900,
+          "note": "특가 종료·가격 상승 (11,900원)"
         }
       ]
     },
@@ -198,7 +323,7 @@
       "unit_price": "100ml당 1,414원 (병당 4,950원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-05T12:40:00+09:00",
       "image": "downloads/ijangne-sesame-oil-2.jpg",
       "affiliate_url": "https://toss.shopping/_m/z0aXOqft",
@@ -219,6 +344,11 @@
           "date": "2026-12-05",
           "price": 9900,
           "note": "토스쇼핑 하루특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 11500,
+          "note": "특가 종료·가격 상승 (11,500원)"
         }
       ]
     },
@@ -233,7 +363,7 @@
       "unit_price": "10g당 496원 (봉당 991원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-05T12:40:00+09:00",
       "image": "downloads/gwangcheon-kim-10.jpg",
       "affiliate_url": "https://toss.shopping/_m/TDzfVESh",
@@ -254,6 +384,11 @@
           "date": "2026-12-05",
           "price": 9910,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 10800,
+          "note": "특가 종료·가격 상승 (10,800원)"
         }
       ]
     },
