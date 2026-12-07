@@ -2356,5 +2356,59 @@
   "lowest_price": 9375,
   "last_price": 9375,
   "observations": 1
+ },
+ "ppomppu-754490": {
+  "title": "진라면20개+열라면20개 18,900원, 스낵면 40개 17,890원, 오뚜기 누룽지 3kg 14,300원 (다양/무료)",
+  "source": "ppomppu",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "lowest_price": 14300,
+  "last_price": 14300,
+  "observations": 1
+ },
+ "etoland-9639820": {
+  "title": "오뚜기 컵밥 6개+6개 골라담기 (총 12개)",
+  "source": "etoland",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "lowest_price": 28350,
+  "last_price": 28350,
+  "observations": 1
+ },
+ "dealbada-573188": {
+  "title": "맛있는 오뚜기밥 작은밥 130gx30개",
+  "source": "dealbada",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "lowest_price": 23580,
+  "last_price": 23580,
+  "observations": 1
+ },
+ "ppomppu-754491": {
+  "title": "본죽 단팥죽 20% 할인",
+  "source": "ppomppu",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "lowest_price": 8400,
+  "last_price": 8400,
+  "observations": 1
+ },
+ "etoland-9639806": {
+  "title": "오뚜기 영양닭죽 285G 3개 + 새송이쇠고기죽 285G 3개 + 전복죽 285G 3개",
+  "source": "etoland",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "lowest_price": 16410,
+  "last_price": 16410,
+  "observations": 1
+ },
+ "dealbada-573180": {
+  "title": "하이퍼아이스 하이퍼볼트3 마사지건",
+  "source": "dealbada",
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07",
+  "lowest_price": 318810,
+  "last_price": 318810,
+  "observations": 1
  }
 }
