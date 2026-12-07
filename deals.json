@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T12:40:00+09:00",
+  "updated_at": "2026-12-07T17:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,76 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "ijangne-oil-set-2",
+      "title": "이장네 전통압착 참기름 + 들기름 세트, 350ml 1병 + 350ml 1병, 1세트",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 11060,
+      "original_price": 14900,
+      "discount_rate": 26,
+      "unit_price": "100ml당 1,580원 (총 700ml · 병당 5,530원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "image": "downloads/ijangne-oil-set-2.png",
+      "affiliate_url": "https://toss.shopping/_m/RB7BPpvg",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 19회 추적 역대 최저가 11,060원 경신 (직전 14,900원 대비 3,840원/25.8%↓)",
+        "쿠팡 로켓배송 최저가 14,100원 대비 3,040원(21.6%↓) 저렴",
+        "리뷰 739건 4.5점 · 베스트판매자 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 11,060원 (100ml당 1,580원)",
+        "직전 토스 판매가: 14,900원 (25.8%↓)",
+        "쿠팡 로켓배송 현재가: 14,100원 (21.6%↓)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 11060,
+          "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "olchallenge-kitchen-towel-9",
+      "title": "올챌린지 뽑아쓰는 3겹 키친타월 그레이, 100매, 9개",
+      "mall": "토스쇼핑",
+      "category": "생활/주방",
+      "price": 6900,
+      "original_price": 8900,
+      "discount_rate": 22,
+      "unit_price": "100매당 767원 (총 900매 · 매당 7.7원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-07T17:40:00+09:00",
+      "image": "downloads/olchallenge-kitchen-towel-9.png",
+      "affiliate_url": "https://toss.shopping/_m/9iBKXgok",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "살림시세 17일(평균 8,841원)·딜바고 14회·랭킹박스 46일 추적 역대 최저가 6,900원",
+        "직전가 8,900원 대비 2,000원(22.5%↓) · 최고가 9,900원 대비 30.3%↓",
+        "토스쇼핑 BEST 5위 · 리뷰 1,497건 4.7점 · 베스트판매자 · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 6,900원 (100매당 767원)",
+        "직전 판매가: 8,900원 (22.5%↓)",
+        "살림시세 17일 평균가: 8,841원 (22.0%↓)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 6900,
+          "note": "토스쇼핑 선착순특가 (역대 최저가)"
+        }
+      ]
+    },
     {
       "id": "tefal-chef-de-france-wok-28",
       "title": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
@@ -45,7 +115,7 @@
     },
     {
       "id": "yonsei-lowfat-milk-48",
-      "title": "연세우유 저지방 우유, 190ml, 48개",
+      "title": "(품절) 연세우유 저지방 우유, 190ml, 48개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 22900,
@@ -54,7 +124,7 @@
       "unit_price": "100ml당 251원 (팩당 477원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-07T12:40:00+09:00",
       "image": "downloads/yonsei-lowfat-milk-48.png",
       "affiliate_url": "https://toss.shopping/_m/ZMiK2JLx",
@@ -75,6 +145,11 @@
           "date": "2026-12-07",
           "price": 22900,
           "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 22900,
+          "note": "토스쇼핑 품절 확인 (17:37)"
         }
       ]
     },
