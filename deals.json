@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T17:40:00+09:00",
+  "updated_at": "2026-12-07T20:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,41 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "kkuliguma-pumpkin-yakgwa-20",
+      "title": "꿀이구마 호박 찹쌀 약과, 30g, 20개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 5900,
+      "original_price": 10900,
+      "discount_rate": 46,
+      "unit_price": "100g당 983원 (총 600g · 개당 295원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-07T20:40:00+09:00",
+      "image": "downloads/kkuliguma-pumpkin-yakgwa-20.png",
+      "affiliate_url": "https://toss.shopping/_m/d7eOIOv6",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 5회 관측 역대 최저가 5,900원 경신 (직전 7,110원 대비 1,210원/17.0%↓)",
+        "쿠팡 타이밍 역대 최저가 6,320원(평균 7,959원) 대비 420원↓ · 다나와 13,367원 대비 55.9%↓",
+        "리뷰 396건 4.6점 · 베스트판매자 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 5,900원 (100g당 983원 · 개당 295원)",
+        "직전 토스 판매가: 7,110원 (17.0%↓)",
+        "쿠팡 평균가: 7,959원 (역대 최저 6,320원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 5900,
+          "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        }
+      ]
+    },
     {
       "id": "ijangne-oil-set-2",
       "title": "이장네 전통압착 참기름 + 들기름 세트, 350ml 1병 + 350ml 1병, 1세트",
@@ -45,16 +80,16 @@
     },
     {
       "id": "olchallenge-kitchen-towel-9",
-      "title": "올챌린지 뽑아쓰는 3겹 키친타월 그레이, 100매, 9개",
+      "title": "(가격상승) 올챌린지 뽑아쓰는 3겹 키친타월 그레이, 100매, 9개",
       "mall": "토스쇼핑",
       "category": "생활/주방",
-      "price": 6900,
+      "price": 11900,
       "original_price": 8900,
       "discount_rate": 22,
       "unit_price": "100매당 767원 (총 900매 · 매당 7.7원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-07T17:40:00+09:00",
       "image": "downloads/olchallenge-kitchen-towel-9.png",
       "affiliate_url": "https://toss.shopping/_m/9iBKXgok",
@@ -75,6 +110,11 @@
           "date": "2026-12-07",
           "price": 6900,
           "note": "토스쇼핑 선착순특가 (역대 최저가)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 11900,
+          "note": "저녁 가격 상승 마감 (6,900원 -> 11,900원)"
         }
       ]
     },
