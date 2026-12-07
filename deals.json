@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T19:35:00+09:00",
+  "updated_at": "2026-12-07T12:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,111 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "tefal-chef-de-france-wok-28",
+      "title": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
+      "mall": "토스쇼핑",
+      "category": "주방/생활",
+      "price": 19990,
+      "original_price": 29900,
+      "discount_rate": 33,
+      "unit_price": "개당 19,990원 (28cm)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 92,
+      "status": "active",
+      "published_at": "2026-12-07T12:40:00+09:00",
+      "image": "downloads/tefal-chef-de-france-wok-28.png",
+      "affiliate_url": "https://toss.shopping/_m/fIkvvkjA",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "109일 추적 최저가 19,990원 경신 (평균 24,114원 · 직전 29,900원 대비 9,910원/33.1%↓)",
+        "리뷰 2,099건 4.6점 · 가정용 실용 28cm 궁중팬",
+        "선착순특가 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 19,990원 (무료배송)",
+        "직전 판매가: 29,900원 (9,910원↓)",
+        "109일 평균가: 24,114원 (17.1%↓)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 19990,
+          "note": "토스쇼핑 선착순특가 (109일 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "yonsei-lowfat-milk-48",
+      "title": "연세우유 저지방 우유, 190ml, 48개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 22900,
+      "original_price": 32800,
+      "discount_rate": 30,
+      "unit_price": "100ml당 251원 (팩당 477원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-07T12:40:00+09:00",
+      "image": "downloads/yonsei-lowfat-milk-48.png",
+      "affiliate_url": "https://toss.shopping/_m/ZMiK2JLx",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 16회·랭킹박스 38일 추적 역대 최저가 22,900원 경신 (직전 29,900원 대비 23.4%↓)",
+        "쿠팡 현재가 32,800원(100ml당 360원) 대비 9,900원(30.2%↓) 저렴",
+        "리뷰 4,346건 4.8점 · 베스트판매자 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 22,900원 (100ml당 251원)",
+        "직전 토스 판매가: 29,900원 (7,000원↓)",
+        "쿠팡 로켓배송 현재가: 32,800원 (30.2%↓)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 22900,
+          "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "touch-light-capsule-120",
+      "title": "터치 라이트 실내건조 아토캡 라벤더 캡슐세제, 8g, 120개입, 1개",
+      "mall": "토스쇼핑",
+      "category": "생활/세제",
+      "price": 6500,
+      "original_price": 8776,
+      "discount_rate": 26,
+      "unit_price": "개당 54원 (총 120캡슐)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-07T12:40:00+09:00",
+      "image": "downloads/touch-light-capsule-120.png",
+      "affiliate_url": "https://toss.shopping/_m/TZqVAizw",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "랭킹박스 58일 추적 역대 최저가 6,500원 경신 (평균 8,776원 대비 25.9%↓ · 최고 12,900원)",
+        "토스쇼핑 BEST 3위 · 리뷰 13,814건 4.7점 · 캡슐당 54원 극가성비",
+        "선착순특가 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 6,500원 (개당 54원)",
+        "58일 평균가: 8,776원 (25.9%↓)",
+        "58일 최고가: 12,900원 (49.6%↓)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-07",
+          "price": 6500,
+          "note": "토스쇼핑 선착순특가 (58일 최저가 경신)"
+        }
+      ]
+    },
     {
       "id": "sothing-zero-shoe-dryer",
       "title": "소싱 제로 신발 건조기 DSHJ-S-1904 265g, 애쉬",
@@ -52,7 +157,7 @@
     },
     {
       "id": "aspasia-pdrn-mist-2",
-      "title": "아스파시아 PDRN 수분재생 미스트, 150ml, 2개",
+      "title": "(가격상승) 아스파시아 PDRN 수분재생 미스트, 150ml, 2개",
       "mall": "토스쇼핑",
       "category": "뷰티/스킨케어",
       "price": 7010,
@@ -61,7 +166,7 @@
       "unit_price": "개당 3,505원 (100ml당 2,337원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-06T17:38:00+09:00",
       "image": "downloads/aspasia-pdrn-mist-2.png",
       "affiliate_url": "https://toss.shopping/_m/b9B8U0KC",
@@ -82,12 +187,17 @@
           "date": "2026-12-06",
           "price": 7010,
           "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9880,
+          "note": "2026-12-07 토스 가격 상승 확인 (7,010→9,880원)"
         }
       ]
     },
     {
       "id": "rayday-vitac-ampoule-5",
-      "title": "레이데이 비타민C 에너지 앰플, 13ml, 5개",
+      "title": "(가격상승) 레이데이 비타민C 에너지 앰플, 13ml, 5개",
       "mall": "토스쇼핑",
       "category": "뷰티/스킨케어",
       "price": 7050,
@@ -96,7 +206,7 @@
       "unit_price": "병당 1,410원",
       "shipping": "무료배송 · 내일출발",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-06T17:38:00+09:00",
       "image": "downloads/rayday-vitac-ampoule-5.png",
       "affiliate_url": "https://toss.shopping/_m/Nk10LPwr",
@@ -117,12 +227,17 @@
           "date": "2026-12-06",
           "price": 7050,
           "note": "토스쇼핑 선착순특가 (앰플 1위)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 9500,
+          "note": "2026-12-07 토스 가격 상승 확인 (7,050→9,500원)"
         }
       ]
     },
     {
       "id": "romana-sweet-potato-chip-6",
-      "title": "로마나 달콤바삭 황금 고구마칩, 320g, 6개",
+      "title": "(가격상승) 로마나 달콤바삭 황금 고구마칩, 320g, 6개",
       "mall": "토스쇼핑",
       "category": "식품/간식",
       "price": 15900,
@@ -131,7 +246,7 @@
       "unit_price": "봉당 2,650원 (100g당 828원)",
       "shipping": "무료배송 · 내일출발",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-06T17:38:00+09:00",
       "image": "downloads/romana-sweet-potato-chip-6.png",
       "affiliate_url": "https://toss.shopping/_m/HYI8GQ2f",
@@ -152,12 +267,17 @@
           "date": "2026-12-06",
           "price": 15900,
           "note": "토스쇼핑 선착순특가 (역대 최저가)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 22900,
+          "note": "2026-12-07 토스 가격 상승 확인 (15,900→22,900원)"
         }
       ]
     },
     {
       "id": "sahmyook-soymilk-sweet-b-45",
-      "title": "삼육두유 달콤한 B, 190ml, 15개입, 3박스",
+      "title": "(가격상승) 삼육두유 달콤한 B, 190ml, 15개입, 3박스",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 17800,
@@ -166,7 +286,7 @@
       "unit_price": "100ml당 208원 (팩당 396원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-06T12:38:00+09:00",
       "image": "downloads/sahmyook-soymilk-sweet-b-45.png",
       "affiliate_url": "https://toss.shopping/_m/BYiuHFNb",
@@ -187,12 +307,17 @@
           "date": "2026-12-06",
           "price": 17800,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 25500,
+          "note": "2026-12-07 토스 가격 상승 확인 (17,800→25,500원)"
         }
       ]
     },
     {
       "id": "easyandfree-kim-container-2",
-      "title": "이지앤프리 에어클립 김보관용기, 1L, 2개",
+      "title": "(가격상승) 이지앤프리 에어클립 김보관용기, 1L, 2개",
       "mall": "토스쇼핑",
       "category": "주방/수납",
       "price": 6590,
@@ -201,7 +326,7 @@
       "unit_price": "개당 3,295원",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-06T12:38:00+09:00",
       "image": "downloads/easyandfree-kim-container-2.png",
       "affiliate_url": "https://toss.shopping/_m/JTBLm3ij",
@@ -222,12 +347,17 @@
           "date": "2026-12-06",
           "price": 6590,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10900,
+          "note": "2026-12-07 토스 가격 상승 확인 (6,590→10,900원)"
         }
       ]
     },
     {
       "id": "banhal-dangmyeon-mandu-4",
-      "title": "반할만떡 당면만두, 420g, 4개",
+      "title": "(가격상승) 반할만떡 당면만두, 420g, 4개",
       "mall": "토스쇼핑",
       "category": "식품/냉동",
       "price": 10900,
@@ -236,7 +366,7 @@
       "unit_price": "100g당 649원 (봉당 2,725원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-06T12:38:00+09:00",
       "image": "downloads/banhal-dangmyeon-mandu-4.png",
       "affiliate_url": "https://toss.shopping/_m/hhKf5Iw",
@@ -257,6 +387,11 @@
           "date": "2026-12-06",
           "price": 10900,
           "note": "토스쇼핑 선착순특가 (지금 30일 내 최저가 · 역대 최저)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 12900,
+          "note": "2026-12-07 토스 가격 상승 확인 (10,900→12,900원)"
         }
       ]
     },
