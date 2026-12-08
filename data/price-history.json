@@ -2572,5 +2572,59 @@
   "lowest_price": 7270,
   "last_price": 7270,
   "observations": 1
+ },
+ "ppomppu-pmarket-304713": {
+  "title": "전차종 3중 관절 와이퍼",
+  "source": "ppomppu_pmarket",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "lowest_price": 2200,
+  "last_price": 2200,
+  "observations": 1
+ },
+ "etoland-9644873": {
+  "title": "빙그레 더단백 18+18 총 36팩",
+  "source": "etoland",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "lowest_price": 42267,
+  "last_price": 42267,
+  "observations": 1
+ },
+ "ppomppu-755055": {
+  "title": "느린마을 증류쥬 6병 13,910원 무배, 역대가)",
+  "source": "ppomppu",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "lowest_price": 13910,
+  "last_price": 13910,
+  "observations": 1
+ },
+ "dealbada-573229": {
+  "title": "얼라이브 원스데일리 포 맨 멀티비타민, 80정, 1개",
+  "source": "dealbada",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "lowest_price": 22130,
+  "last_price": 22130,
+  "observations": 1
+ },
+ "eomisae-215124191": {
+  "title": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+  "source": "eomisae",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "lowest_price": 9900,
+  "last_price": 9900,
+  "observations": 1
+ },
+ "etoland-9644864": {
+  "title": "[톡딜] 레토 크리스마스 무드등 스노우볼 오르골 13종",
+  "source": "etoland",
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09",
+  "lowest_price": 7900,
+  "last_price": 7900,
+  "observations": 1
  }
 }
