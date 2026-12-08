@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T20:40:00+09:00",
+  "updated_at": "2026-12-08T12:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9,8 +9,113 @@
   },
   "deals": [
     {
+      "id": "soonchang-water-1l-24",
+      "title": "순창샘물 무라벨 생수, 1L, 24병",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 6748,
+      "original_price": 12000,
+      "discount_rate": 43,
+      "unit_price": "1L당 281원 (총 24L · 100ml당 28원)",
+      "shipping": "무료배송 · 내일출발 · 베스트판매자",
+      "score": 94,
+      "status": "active",
+      "published_at": "2026-12-08T12:38:00+09:00",
+      "image": "downloads/soonchang-water-1l-24.png",
+      "affiliate_url": "https://toss.shopping/_m/pepGaoJw",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 7회·살림시세 18일 관측 역대 최저가 6,748원 경신 (직전 8,108원 대비 16.8%↓·평균 8,443원 대비 20.1%↓)",
+        "쿠팡 로켓배송 최저가 9,460원(평균 9,541원) 대비 2,712원(28.7%) 저렴",
+        "리뷰 291건 4.6점 · 베스트판매자 · BEST 3위 · 무료배송 내일출발"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 6,748원 (1L당 281원 · 병당 281원)",
+        "직전 토스 판매가: 8,108원 (평균 8,443원 대비 20.1%↓)",
+        "쿠팡 로켓배송: 9,460원 (28.7% 저렴)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "price": 6748,
+          "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "narangd-greenapple-24",
+      "title": "동아오츠카 나랑드사이다 제로, 그린애플, 345ml, 24개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 10320,
+      "original_price": 25000,
+      "discount_rate": 58,
+      "unit_price": "100ml당 125원 (총 8.28L · 캔당 430원)",
+      "shipping": "무료배송 · 최저가보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-08T12:38:00+09:00",
+      "image": "downloads/narangd-greenapple-24.png",
+      "affiliate_url": "https://toss.shopping/_m/1ApVby7y",
+      "affiliate_label": "토스쇼핑 최저가보상 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 3회·랭킹박스 관측 역대 최저가 10,320원 경신 (직전 12,690원 대비 18.7%↓·평균 11,503원)",
+        "쿠팡 로켓배송 11,610원(평균 12,216원) 대비 1,290원(11.1%) 저렴",
+        "리뷰 1,161건 4.8점 · BEST 15위 · 무료배송 · 최저가보상"
+      ],
+      "comparison_points": [
+        "토스쇼핑 최저가보상: 10,320원 (100ml당 125원 · 캔당 430원)",
+        "직전 토스 판매가: 12,690원 (18.7%↓)",
+        "쿠팡 로켓배송: 11,610원 (평균 12,216원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "price": 10320,
+          "note": "토스쇼핑 최저가보상 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "yonsei-blackbean-soymilk-48",
+      "title": "연세두유 무가당 고칼슘 두유, 검은콩, 190ml, 48개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 17900,
+      "original_price": 60000,
+      "discount_rate": 70,
+      "unit_price": "100ml당 196원 (총 9.12L · 팩당 373원)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-08T12:38:00+09:00",
+      "image": "downloads/yonsei-blackbean-soymilk-48.png",
+      "affiliate_url": "https://toss.shopping/_m/D0nhA2bD",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "쿠팡 로켓배송 26,700원(역대 최저 24,010원) 대비 8,800원(33.0%) 저렴",
+        "딜바고 6회·랭킹박스 16일 관측 직전 19,900원 대비 2,000원(10.1%↓)·평균 19,381원",
+        "리뷰 1,961건 4.7점 · 베스트판매자 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 17,900원 (100ml당 196원 · 팩당 373원)",
+        "직전 토스 판매가: 19,900원 (역대 최저 16,800원)",
+        "쿠팡 로켓배송: 26,700원 (33.0% 저렴)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-08",
+          "price": 17900,
+          "note": "토스쇼핑 선착순특가"
+        }
+      ]
+    },
+    {
       "id": "kkuliguma-pumpkin-yakgwa-20",
-      "title": "꿀이구마 호박 찹쌀 약과, 30g, 20개",
+      "title": "(가격상승) 꿀이구마 호박 찹쌀 약과, 30g, 20개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 5900,
@@ -19,7 +124,7 @@
       "unit_price": "100g당 983원 (총 600g · 개당 295원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-07T20:40:00+09:00",
       "image": "downloads/kkuliguma-pumpkin-yakgwa-20.png",
       "affiliate_url": "https://toss.shopping/_m/d7eOIOv6",
@@ -40,12 +145,17 @@
           "date": "2026-12-07",
           "price": 5900,
           "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 7110,
+          "note": "토스쇼핑 선착순특가 종료·가격 상승(5,900→7,110원)"
         }
       ]
     },
     {
       "id": "ijangne-oil-set-2",
-      "title": "이장네 전통압착 참기름 + 들기름 세트, 350ml 1병 + 350ml 1병, 1세트",
+      "title": "(가격상승) 이장네 전통압착 참기름 + 들기름 세트, 350ml 1병 + 350ml 1병, 1세트",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 11060,
@@ -54,7 +164,7 @@
       "unit_price": "100ml당 1,580원 (총 700ml · 병당 5,530원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-07T17:40:00+09:00",
       "image": "downloads/ijangne-oil-set-2.png",
       "affiliate_url": "https://toss.shopping/_m/RB7BPpvg",
@@ -75,6 +185,11 @@
           "date": "2026-12-07",
           "price": 11060,
           "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 11800,
+          "note": "토스쇼핑 선착순특가 종료·가격 상승(11,060→11,800원)"
         }
       ]
     },
@@ -120,7 +235,7 @@
     },
     {
       "id": "tefal-chef-de-france-wok-28",
-      "title": "테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
+      "title": "(가격상승) 테팔 셰프드 프랑스 궁중팬, 28cm, 1개",
       "mall": "토스쇼핑",
       "category": "주방/생활",
       "price": 19990,
@@ -129,7 +244,7 @@
       "unit_price": "개당 19,990원 (28cm)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-07T12:40:00+09:00",
       "image": "downloads/tefal-chef-de-france-wok-28.png",
       "affiliate_url": "https://toss.shopping/_m/fIkvvkjA",
@@ -150,6 +265,11 @@
           "date": "2026-12-07",
           "price": 19990,
           "note": "토스쇼핑 선착순특가 (109일 최저가 경신)"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 23900,
+          "note": "토스쇼핑 선착순특가 종료·가격 상승(19,990→23,900원)"
         }
       ]
     },
@@ -195,7 +315,7 @@
     },
     {
       "id": "touch-light-capsule-120",
-      "title": "터치 라이트 실내건조 아토캡 라벤더 캡슐세제, 8g, 120개입, 1개",
+      "title": "(가격상승) 터치 라이트 실내건조 아토캡 라벤더 캡슐세제, 8g, 120개입, 1개",
       "mall": "토스쇼핑",
       "category": "생활/세제",
       "price": 6500,
@@ -204,7 +324,7 @@
       "unit_price": "개당 54원 (총 120캡슐)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-07T12:40:00+09:00",
       "image": "downloads/touch-light-capsule-120.png",
       "affiliate_url": "https://toss.shopping/_m/TZqVAizw",
@@ -225,6 +345,11 @@
           "date": "2026-12-07",
           "price": 6500,
           "note": "토스쇼핑 선착순특가 (58일 최저가 경신)"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 7890,
+          "note": "토스쇼핑 선착순특가 종료·가격 상승(6,500→7,890원)"
         }
       ]
     },
@@ -2660,7 +2785,7 @@
     },
     {
       "id": "kitchen-towel-9",
-      "title": "뽑아쓰는 키친타올 베이직, 100매, 9개",
+      "title": "(가격상승) 뽑아쓰는 키친타올 베이직, 100매, 9개",
       "category": "생활용품",
       "mall": "토스쇼핑",
       "price": 7420,
@@ -2678,7 +2803,7 @@
       "affiliate_label": "토스쇼핑에서 보기 (선착순특가 7,420원)",
       "image": "downloads/kitchen-towel-9.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-11-30 17:34",
       "reasons": [
         "토스쇼핑 선착순특가 · 인기 급상승 1위 7,420원 (무료배송 · 내일도착 · 늦으면보상)",
@@ -2707,12 +2832,17 @@
           "date": "2026-11-30",
           "price": 7420,
           "note": "토스쇼핑 선착순특가 인기 급상승 1위"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 13900,
+          "note": "토스쇼핑 선착순특가 종료·가격 상승(7,420→13,900원)"
         }
       ]
     },
     {
       "id": "johnsonville-budae-2",
-      "title": "쟌슨빌 오리지널 부대찌개 플러스, 965g, 2팩 + 라면사리, 2팩, 1세트",
+      "title": "(가격상승) 쟌슨빌 오리지널 부대찌개 플러스, 965g, 2팩 + 라면사리, 2팩, 1세트",
       "category": "식품·간편식",
       "mall": "토스쇼핑",
       "price": 14007,
@@ -2730,7 +2860,7 @@
       "affiliate_label": "토스쇼핑에서 보기 (선착순특가 14,007원)",
       "image": "downloads/johnsonville-budae-2.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
+      "status": "ended",
       "updated_at": "2026-11-30 17:34",
       "reasons": [
         "토스쇼핑 선착순특가 · BEST 14위 14,007원 (965g 2팩 + 라면사리 2팩 · 무료배송)",
@@ -2759,6 +2889,11 @@
           "date": "2026-11-30",
           "price": 14007,
           "note": "토스쇼핑 선착순특가 역대 최저 경신"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 17820,
+          "note": "토스쇼핑 선착순특가 종료·가격 상승(14,007→17,820원)"
         }
       ]
     },
