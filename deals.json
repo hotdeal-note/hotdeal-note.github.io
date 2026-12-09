@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:41:00+09:00",
+  "updated_at": "2026-12-09T12:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9,8 +9,188 @@
   },
   "deals": [
     {
+      "id": "pepsi-zero-lime-245-30",
+      "title": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 9900,
+      "original_price": 17900,
+      "discount_rate": 45,
+      "unit_price": "100ml당 135원 · 캔당 330원 (총 7.35L)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 93,
+      "status": "active",
+      "published_at": "2026-12-09T12:38:00+09:00",
+      "image": "downloads/pepsi-zero-lime-245-30.png",
+      "affiliate_url": "https://toss.shopping/_m/pRm6j6Pg",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 10회·모아터 14회 관측 역대 최저가 9,900원 타이 (직전가 13,400원 대비 3,500원 / 26.1% 저렴)",
+        "랭킹박스 16일 평균가 12,848원 대비 22.9% 저렴 · 토스쇼핑 하루특가 및 BEST 1위",
+        "리뷰 6,929건 4.8점 · 베스트판매자 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 9,900원 (캔당 330원 · 100ml당 135원)",
+        "토스 직전가 / 16일 평균가: 13,400원 / 12,848원",
+        "역대 최저가: 9,900원 (9월·12월 최저가 타이)"
+      ],
+      "history": [
+        {
+          "date": "2026-11-20",
+          "price": 14200,
+          "note": "토스쇼핑 일반가"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 13400,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 9900,
+          "note": "토스쇼핑 하루특가 (역대 최저가 타이)"
+        }
+      ]
+    },
+    {
+      "id": "gwangcheon-kim-4g-40",
+      "title": "3대째 달인 광천김, 4g, 40봉",
+      "mall": "토스쇼핑",
+      "category": "식품/반찬",
+      "price": 9900,
+      "original_price": 23900,
+      "discount_rate": 59,
+      "unit_price": "봉당 248원 · 100g당 6,188원 (총 160g)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 92,
+      "status": "active",
+      "published_at": "2026-12-09T12:38:00+09:00",
+      "image": "downloads/gwangcheon-kim-4g-40.png",
+      "affiliate_url": "https://toss.shopping/_m/5ODFkpwp",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 12회·랭킹박스 105일·살림시세 관측 역대 최저가 9,900원 타이 (105일 평균 12,923원 대비 23.4% 저렴)",
+        "핫딜라운지 타몰 40봉 환산 최저가 13,280원(중위값 14,723원) 대비 25.5% 저렴",
+        "리뷰 4,822건 4.8점 · 토스쇼핑 하루특가 및 BEST 2위 · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 9,900원 (봉당 248원)",
+        "타몰 시세 최저가 / 중위값: 13,280원 / 14,723원",
+        "토스 직전가 / 105일 평균가: 11,600원 / 12,923원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-17",
+          "price": 14500,
+          "note": "토스쇼핑 관측 최고가"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 11600,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 9900,
+          "note": "토스쇼핑 하루특가 (역대 최저가 타이)"
+        }
+      ]
+    },
+    {
+      "id": "pulmuone-harugwiri-500-20",
+      "title": "풀무원 하루귀리 무라벨, 500ml, 20개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 7900,
+      "original_price": 30000,
+      "discount_rate": 74,
+      "unit_price": "100ml당 79원 · 병당 395원 (총 10L)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-09T12:38:00+09:00",
+      "image": "downloads/pulmuone-harugwiri-500-20.png",
+      "affiliate_url": "https://toss.shopping/_m/vR5u90xf",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 11회·랭킹박스 19일·살림시세 관측 역대 최저가 7,900원 경신 (직전 10,490원 대비 24.7% 저렴)",
+        "랭킹박스 19일 평균가 11,534원 대비 31.5% 저렴 · 토스쇼핑 하루특가 및 BEST 3위",
+        "리뷰 1,410건 4.7점 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 7,900원 (병당 395원 · 100ml당 79원)",
+        "토스 직전가 / 19일 평균가: 10,490원 / 11,534원",
+        "직전 핫딜 최저가(11/13): 8,900원 (1,000원 더 하락)"
+      ],
+      "history": [
+        {
+          "date": "2026-11-17",
+          "price": 11990,
+          "note": "토스쇼핑 관측가"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 10490,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 7900,
+          "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "soom-daily-tissue-60",
+      "title": "숨 데일리 화장지, 천연펄프, 3겹, 30m, 30롤, 2팩",
+      "mall": "토스쇼핑",
+      "category": "생활/생필품",
+      "price": 16500,
+      "original_price": 26900,
+      "discount_rate": 39,
+      "unit_price": "롤당 275원 (총 60롤 · 1,800m)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-09T12:38:00+09:00",
+      "image": "downloads/soom-daily-tissue-60.png",
+      "affiliate_url": "https://toss.shopping/_m/1DzvXbi4",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "랭킹박스 81일 평균가 20,352원 대비 18.9% 저렴 · 11월 17일 이후 최저가(두더지 중위 376원/롤 대비 27% 저렴)",
+        "81일 추적 최저가 15,990원과 510원 차이의 최저가 근접 특가 (롤당 275원)",
+        "리뷰 7,256건 4.7점 · 베스트판매자 · 무료배송 내일도착(늦으면보상)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 16,500원 (롤당 275원)",
+        "81일 평균가 / 최고가: 20,352원 / 21,900원",
+        "과거 핫딜 중위값: 롤당 376원 (약 22,560원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "price": 23820,
+          "note": "커뮤니티 관측가(롤당 397원)"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 22980,
+          "note": "직전 관측가(롤당 383원)"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 16500,
+          "note": "토스쇼핑 하루특가 (최저가 근접)"
+        }
+      ]
+    },
+    {
       "id": "dr-banggiwon-shampoo-2",
-      "title": "닥터방기원 맥주효모 샴푸, 1L, 2개 + 랩 탈모샴푸 8ml 샤쉐 3매 증정",
+      "title": "(가격상승) 닥터방기원 맥주효모 샴푸, 1L, 2개 + 랩 탈모샴푸 8ml 샤쉐 3매 증정",
       "mall": "토스쇼핑",
       "category": "뷰티/헤어",
       "price": 15420,
@@ -19,7 +199,7 @@
       "unit_price": "100ml당 771원 (총 2L + 랩 탈모샴푸 8ml 3매)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T20:41:00+09:00",
       "image": "downloads/dr-banggiwon-shampoo-2.png",
       "affiliate_url": "https://toss.shopping/_m/ndiytcAl",
@@ -55,7 +235,7 @@
     },
     {
       "id": "kkul-pork-belly-5kg",
-      "title": "꿀돼지 삼겹살, 1kg, 5팩",
+      "title": "(종료) 꿀돼지 삼겹살, 1kg, 5팩",
       "mall": "토스쇼핑",
       "category": "식품/정육",
       "price": 38900,
@@ -64,7 +244,7 @@
       "unit_price": "1kg당 7,780원 (총 5kg · 100g당 778원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T20:41:00+09:00",
       "image": "downloads/kkul-pork-belly-5kg.png",
       "affiliate_url": "https://toss.shopping/_m/9L7k5q6D",
@@ -90,7 +270,7 @@
     },
     {
       "id": "fontana-quattro-cheese-3",
-      "title": "폰타나 파르마 콰트로치즈 크림, 430g, 3개",
+      "title": "(종료) 폰타나 파르마 콰트로치즈 크림, 430g, 3개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 11080,
@@ -99,7 +279,7 @@
       "unit_price": "100g당 859원 (총 1,290g · 병당 3,693원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T17:42:00+09:00",
       "image": "downloads/fontana-quattro-cheese-3.png",
       "affiliate_url": "https://toss.shopping/_m/FeZYlvM6",
@@ -125,7 +305,7 @@
     },
     {
       "id": "slim-tteokbokki-rose-4",
-      "title": "슬림떡볶이 로제맛, 230g, 4개",
+      "title": "(종료) 슬림떡볶이 로제맛, 230g, 4개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 6350,
@@ -134,7 +314,7 @@
       "unit_price": "100g당 690원 (총 920g · 개당 1,588원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T17:42:00+09:00",
       "image": "downloads/slim-tteokbokki-rose-4.png",
       "affiliate_url": "https://toss.shopping/_m/ZcqEWjFg",
@@ -160,7 +340,7 @@
     },
     {
       "id": "soonchang-water-1l-24",
-      "title": "순창샘물 무라벨 생수, 1L, 24병",
+      "title": "(가격상승) 순창샘물 무라벨 생수, 1L, 24병",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 6748,
@@ -169,7 +349,7 @@
       "unit_price": "1L당 281원 (총 24L · 100ml당 28원)",
       "shipping": "무료배송 · 내일출발 · 베스트판매자",
       "score": 94,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T12:38:00+09:00",
       "image": "downloads/soonchang-water-1l-24.png",
       "affiliate_url": "https://toss.shopping/_m/pepGaoJw",
@@ -230,7 +410,7 @@
     },
     {
       "id": "yonsei-blackbean-soymilk-48",
-      "title": "연세두유 무가당 고칼슘 두유, 검은콩, 190ml, 48개",
+      "title": "(종료) 연세두유 무가당 고칼슘 두유, 검은콩, 190ml, 48개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 17900,
@@ -239,7 +419,7 @@
       "unit_price": "100ml당 196원 (총 9.12L · 팩당 373원)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T12:38:00+09:00",
       "image": "downloads/yonsei-blackbean-soymilk-48.png",
       "affiliate_url": "https://toss.shopping/_m/D0nhA2bD",
