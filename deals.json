@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T20:36:00+09:00",
+  "updated_at": "2026-12-10T12:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9,8 +9,148 @@
   },
   "deals": [
     {
+      "id": "sparkle-water-2l-18",
+      "title": "스파클 생수, 무라벨, 2L, 18개",
+      "mall": "토스쇼핑",
+      "category": "식품/생수",
+      "price": 6900,
+      "original_price": 15000,
+      "discount_rate": 54,
+      "unit_price": "100ml당 19원 · 병당 383원 (총 36L)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 93,
+      "status": "active",
+      "published_at": "2026-12-10T12:38:00+09:00",
+      "image": "downloads/sparkle-water-2l-18.png",
+      "affiliate_url": "https://toss.shopping/_m/5zLVLllj",
+      "affiliate_label": "토스쇼핑 하루특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고·랭킹박스 관측 역대 최저가 6,900원 경신 (직전 8,700원 대비 1,800원 / 20.7%↓ · 살림시세 26일 평균 9,872원 대비 30.1%↓)",
+        "쿠팡 2L 12개(6,290원, 100ml당 26원) 대비 27% 저렴 · 롯데온 동일 18병(14,120원) 대비 51.1% 저렴",
+        "토스쇼핑 하루특가 · 선착순특가 · 전체 BEST 1위 · 리뷰 7,810건 4.8점 · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 6,900원 (병당 383원 · 100ml당 19원)",
+        "토스 직전가 / 26일 평균가: 8,700원 / 9,872원",
+        "쿠팡(100ml당 26원) / 롯데온(18병): 약 9,360원 환산 / 14,120원"
+      ],
+      "history": [
+        {
+          "date": "2026-09-11",
+          "price": 9990,
+          "note": "토스쇼핑 최고가"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 8700,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 6900,
+          "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "nonghyup-tantandaero-rice-10kg",
+      "title": "농협안심 탄탄대로쌀, 햅쌀, 상등급, 당일도정, 단일품종, 새청무, 10kg, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품/쌀·잡곡",
+      "price": 28300,
+      "original_price": 56000,
+      "discount_rate": 49,
+      "unit_price": "100g당 283원 · 1kg당 2,830원",
+      "shipping": "무료배송 · 내일출발 · 베스트판매자",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-10T12:38:00+09:00",
+      "image": "downloads/nonghyup-tantandaero-rice-10kg.png",
+      "affiliate_url": "https://toss.shopping/_m/h0F973B7",
+      "affiliate_label": "토스쇼핑 하루특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 11회 관측 역대 최저가 28,300원 경신 (직전 31,800원 대비 3,500원 / 11.0%↓ · 최고가 32,900원 대비 14.0%↓)",
+        "12-05 검수 당시 32,320원으로 보류했던 품목이 4,020원 추가 하락해 2만원대 진입",
+        "토스쇼핑 하루특가 · 선착순특가 · 전체 BEST 3위 · 리뷰 9,520건 4.6점 · 무료배송 내일출발"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 28,300원 (1kg당 2,830원 · 100g당 283원)",
+        "토스 직전가(12/8) / 12-05 가격: 31,800원 / 32,320원",
+        "토스 최고가: 32,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-24",
+          "price": 32500,
+          "note": "토스쇼핑 일반가"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 32320,
+          "note": "이전 검수 시 보류"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 31800,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 28300,
+          "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "perggy-silicone-zipper-bag-3",
+      "title": "퍼기 3중 밀폐 실리콘 지퍼백, 토프브라운, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
+      "mall": "토스쇼핑",
+      "category": "생활용품/주방",
+      "price": 9600,
+      "original_price": 71500,
+      "discount_rate": 86,
+      "unit_price": "개당 3,200원 (3종 1세트)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-10T12:38:00+09:00",
+      "image": "downloads/perggy-silicone-zipper-bag-3.png",
+      "affiliate_url": "https://toss.shopping/_m/RLVP4Wjj",
+      "affiliate_label": "토스쇼핑 하루특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "랭킹박스 20일 추적 최저가 9,600원 타이 (평균가 18,670원 대비 48.6%↓ · 최고가 25,900원 대비 62.9%↓)",
+        "쿠팡 동일 3종 세트 로켓배송 현재가 22,220원(역대 최저 13,550원) 대비 56.8% 저렴 (쿠팡 최저가보다도 3,950원↓)",
+        "토스쇼핑 하루특가 · 선착순특가 · BEST 21위 · 리뷰 532건 4.6점 · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 9,600원 (개당 3,200원 · 3종 세트)",
+        "토스 20일 평균가 / 최고가: 18,670원 / 25,900원",
+        "쿠팡 로켓배송 현재가 / 역대 최저가: 22,220원 / 13,550원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-09",
+          "price": 9600,
+          "note": "토스쇼핑 하루특가 최저"
+        },
+        {
+          "date": "2026-11-24",
+          "price": 25900,
+          "note": "토스쇼핑 일반가"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 9600,
+          "note": "토스쇼핑 하루특가 (최저가 타이)"
+        }
+      ]
+    },
+    {
       "id": "badenheim-zipper-bag-67",
-      "title": "바덴하임 몽실이 슬라이딩 지퍼백, 소, 20매 + 중, 20매 + 대, 15매 + 특대, 12매, 1세트",
+      "title": "(가격상승) 바덴하임 몽실이 슬라이딩 지퍼백, 소, 20매 + 중, 20매 + 대, 15매 + 특대, 12매, 1세트",
       "mall": "토스쇼핑",
       "category": "생활용품/주방",
       "price": 8900,
@@ -19,7 +159,7 @@
       "unit_price": "매당 133원 (총 67매 · 4사이즈 세트)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-09T20:36:00+09:00",
       "image": "downloads/badenheim-zipper-bag-67.png",
       "affiliate_url": "https://toss.shopping/_m/r02nwqsf",
@@ -65,7 +205,7 @@
     },
     {
       "id": "sparkle-water-500-60",
-      "title": "스파클 생수, 무라벨, 500ml, 60병",
+      "title": "(가격상승) 스파클 생수, 무라벨, 500ml, 60병",
       "mall": "토스쇼핑",
       "category": "식품/생수",
       "price": 9520,
@@ -74,7 +214,7 @@
       "unit_price": "100ml당 32원 · 병당 159원 (총 30L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-09T17:38:00+09:00",
       "image": "downloads/sparkle-water-500-60.png",
       "affiliate_url": "https://toss.shopping/_m/7dl6y9Mx",
@@ -115,7 +255,7 @@
     },
     {
       "id": "pepsi-zero-lime-245-30",
-      "title": "롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
+      "title": "(특가종료) 롯데칠성음료 펩시 제로슈거 라임, 업소용, 245ml, 30개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 9900,
@@ -124,7 +264,7 @@
       "unit_price": "100ml당 135원 · 캔당 330원 (총 7.35L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 93,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-09T12:38:00+09:00",
       "image": "downloads/pepsi-zero-lime-245-30.png",
       "affiliate_url": "https://toss.shopping/_m/pRm6j6Pg",
@@ -160,7 +300,7 @@
     },
     {
       "id": "gwangcheon-kim-4g-40",
-      "title": "3대째 달인 광천김, 4g, 40봉",
+      "title": "(가격상승) 3대째 달인 광천김, 4g, 40봉",
       "mall": "토스쇼핑",
       "category": "식품/반찬",
       "price": 9900,
@@ -169,7 +309,7 @@
       "unit_price": "봉당 248원 · 100g당 6,188원 (총 160g)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-09T12:38:00+09:00",
       "image": "downloads/gwangcheon-kim-4g-40.png",
       "affiliate_url": "https://toss.shopping/_m/5ODFkpwp",
@@ -205,7 +345,7 @@
     },
     {
       "id": "pulmuone-harugwiri-500-20",
-      "title": "풀무원 하루귀리 무라벨, 500ml, 20개",
+      "title": "(특가종료) 풀무원 하루귀리 무라벨, 500ml, 20개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 7900,
@@ -214,7 +354,7 @@
       "unit_price": "100ml당 79원 · 병당 395원 (총 10L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-09T12:38:00+09:00",
       "image": "downloads/pulmuone-harugwiri-500-20.png",
       "affiliate_url": "https://toss.shopping/_m/vR5u90xf",
@@ -250,7 +390,7 @@
     },
     {
       "id": "soom-daily-tissue-60",
-      "title": "숨 데일리 화장지, 천연펄프, 3겹, 30m, 30롤, 2팩",
+      "title": "(가격상승) 숨 데일리 화장지, 천연펄프, 3겹, 30m, 30롤, 2팩",
       "mall": "토스쇼핑",
       "category": "생활/생필품",
       "price": 16500,
@@ -259,7 +399,7 @@
       "unit_price": "롤당 275원 (총 60롤 · 1,800m)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-09T12:38:00+09:00",
       "image": "downloads/soom-daily-tissue-60.png",
       "affiliate_url": "https://toss.shopping/_m/1DzvXbi4",
@@ -480,7 +620,7 @@
     },
     {
       "id": "narangd-greenapple-24",
-      "title": "동아오츠카 나랑드사이다 제로, 그린애플, 345ml, 24개",
+      "title": "(특가종료) 동아오츠카 나랑드사이다 제로, 그린애플, 345ml, 24개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 10320,
@@ -489,7 +629,7 @@
       "unit_price": "100ml당 125원 (총 8.28L · 캔당 430원)",
       "shipping": "무료배송 · 최저가보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-08T12:38:00+09:00",
       "image": "downloads/narangd-greenapple-24.png",
       "affiliate_url": "https://toss.shopping/_m/1ApVby7y",
