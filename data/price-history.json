@@ -2842,5 +2842,59 @@
   "lowest_price": 6260,
   "last_price": 6260,
   "observations": 1
+ },
+ "etoland-9652754": {
+  "title": "햇 부사사과 4kg 대과 (10-14과)",
+  "source": "etoland",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "lowest_price": 11169,
+  "last_price": 11169,
+  "observations": 1
+ },
+ "dealbada-573291": {
+  "title": "1++ 한우선물세트 800g (꽃등심+삼각로스+보섭로스+설깃로스)",
+  "source": "dealbada",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "lowest_price": 56900,
+  "last_price": 56900,
+  "observations": 1
+ },
+ "eomisae-215614231": {
+  "title": "모닌 헤이즐넛 시럽 250ml",
+  "source": "eomisae",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "lowest_price": 3500,
+  "last_price": 3500,
+  "observations": 1
+ },
+ "etoland-9652783": {
+  "title": "일월 국내생산 프리미엄 리오셀 카본매트 싱글",
+  "source": "etoland",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "lowest_price": 21900,
+  "last_price": 21900,
+  "observations": 1
+ },
+ "dealbada-573290": {
+  "title": "농협안심한우 진한국물 황제보신세트 8kg",
+  "source": "dealbada",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "lowest_price": 32900,
+  "last_price": 32900,
+  "observations": 1
+ },
+ "eomisae-215606869": {
+  "title": "꿀사과 부사사과 2kg (15~18과)",
+  "source": "eomisae",
+  "first_seen": "2026-12-12",
+  "last_seen": "2026-12-12",
+  "lowest_price": 2900,
+  "last_price": 2900,
+  "observations": 1
  }
 }
