@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T20:38:00+09:00",
+  "updated_at": "2026-12-11T12:42:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,176 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "gangwon-dubaek-potato-3kg",
+      "title": "강원도 햇 두백감자, 중, 산지직송, 3kg, 1박스",
+      "mall": "토스쇼핑",
+      "category": "식품/농산물",
+      "price": 4860,
+      "original_price": 13000,
+      "discount_rate": 62,
+      "unit_price": "1kg당 1,620원 · 100g당 162원",
+      "shipping": "무료배송 · 선착순특가",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-11T12:42:00+09:00",
+      "image": "downloads/gangwon-dubaek-potato-3kg.png",
+      "affiliate_url": "https://toss.shopping/_m/tEEAYdBl",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 6회 관측 역대 최저가 4,860원 경신 (직전 12/8 5,300원 대비 8.3%↓ · 11/26 6,900원 · 최고가 7,500원 대비 35.2%↓)",
+        "타몰 두백감자 3kg(패션플러스 7,130원 · 청풍명월장터 8,900원 · 신세계 12,040원) 대비 31.8~59.6% 저렴",
+        "토스쇼핑 선착순특가 · BEST 5위 · 리뷰 173건 4.3점 · 무료배송"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 4,860원 (1kg당 1,620원 · 무료배송)",
+        "토스 직전가(12/8) / 최고가: 5,300원 / 7,500원",
+        "타몰 두백감자 3kg: 패션플러스 7,130원 · 청풍명월장터 8,900원 · 신세계 12,040원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-24",
+          "price": 7500,
+          "note": "토스쇼핑 최고가"
+        },
+        {
+          "date": "2026-11-26",
+          "price": 6900,
+          "note": "토스쇼핑 판매가"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 5300,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 4860,
+          "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "profruit-gold-kiwi-2kg",
+      "title": "프로프룻 국내산 골드키위, 특대과, 2kg, 1박스",
+      "mall": "토스쇼핑",
+      "category": "식품/과일",
+      "price": 10830,
+      "original_price": 49900,
+      "discount_rate": 78,
+      "unit_price": "100g당 542원 · 1kg당 5,415원",
+      "shipping": "무료배송 · 하루특가 · 선착순특가",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-11T12:42:00+09:00",
+      "image": "downloads/profruit-gold-kiwi-2kg.png",
+      "affiliate_url": "https://toss.shopping/_m/7UQCZXyg",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "세이보·딜봄 추적 역대 최저가 10,830원 경신 (기존 11/19 최저 11,700원 · 12/9 11,800원 · 최고가 13,800원 대비 21.5%↓)",
+        "타몰 국내산 특대과 골드키위 2kg(11번가 13,000~13,210원 · G마켓 16,720원 · 쿠팡 24,800원) 대비 16.7~56.3% 저렴",
+        "토스쇼핑 하루특가 · 선착순특가 · BEST 2위 · 리뷰 3,421건 4.2점 · 무료배송"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가: 10,830원 (100g당 542원 · 무료배송)",
+        "토스 기존 최저(11/19) / 평균 / 최고가: 11,700원 / 11,972원 / 13,800원",
+        "타몰 2kg 시세: 11번가 13,000원 · G마켓 16,720원 · 쿠팡 24,800원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-19",
+          "price": 11700,
+          "note": "토스쇼핑 기존 최저가"
+        },
+        {
+          "date": "2026-12-09",
+          "price": 11800,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 10830,
+          "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "barista-rules-americano-20",
+      "title": "바리스타룰스 원데이 무라벨, 아메리카노, 350ml, 20개",
+      "mall": "토스쇼핑",
+      "category": "음료/커피",
+      "price": 14090,
+      "original_price": 50000,
+      "discount_rate": 72,
+      "unit_price": "개당 705원 · 100ml당 201원 (총 7L)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-11T12:42:00+09:00",
+      "image": "downloads/barista-rules-americano-20.png",
+      "affiliate_url": "https://toss.shopping/_m/dXlpLQ5t",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "에누리 12/11 최저가 19,855원(100ml당 284원) 대비 29.0%↓ · 매일유업 공식몰 할인가 20,900원 대비 32.6% 저렴",
+        "토스쇼핑 선착순특가 · 지금 30일 내 최저가 · BEST 6위 (9월 10,900원 역대 최저 이후 최근 30일 최저가)",
+        "리뷰 24,848건 4.8점 · 무료배송 내일도착 · 늦으면보상"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 14,090원 (개당 705원 · 100ml당 201원)",
+        "에누리 12/11 최저가 / 매일유업 공식몰: 19,855원 / 20,900원",
+        "타몰(온누리핫딜 등): 33,400~33,500원"
+      ],
+      "history": [
+        {
+          "date": "2026-09-14",
+          "price": 10900,
+          "note": "토스쇼핑 과거 특가"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 14090,
+          "note": "토스쇼핑 선착순특가 (30일 내 최저가)"
+        }
+      ]
+    },
+    {
+      "id": "max-antibacterial-plate-5",
+      "title": "맥스 항균 손잡이 앞접시, 사각, 5종, 1세트",
+      "mall": "토스쇼핑",
+      "category": "주방/생활",
+      "price": 5790,
+      "original_price": 12900,
+      "discount_rate": 55,
+      "unit_price": "개당 1,158원 (5종 1세트)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 87,
+      "status": "active",
+      "published_at": "2026-12-11T12:42:00+09:00",
+      "image": "downloads/max-antibacterial-plate-5.png",
+      "affiliate_url": "https://toss.shopping/_m/XcyQLM4D",
+      "affiliate_label": "토스쇼핑 선착순특가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "랭킹박스 84일 추적 역대 최저가 5,790원 타이 (평균가 7,527원 대비 23.1%↓ · 최고가 8,300원 대비 30.2%↓)",
+        "타몰(딜봄 12/11 6,900원 · 온누리핫딜 10P 19,900원) 대비 최저가",
+        "토스쇼핑 선착순특가 · BEST 14위 · 리뷰 525건 4.6점 · 무료배송 내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가: 5,790원 (개당 1,158원 · 무료배송)",
+        "토스 84일 평균 / 최고가: 7,527원 / 8,300원",
+        "타 기준가: 6,900원 (16.1% 저렴)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 5790,
+          "note": "토스쇼핑 선착순특가 (84일 최저가 타이)"
+        }
+      ]
+    },
     {
       "id": "narangd-pineapple-24",
       "title": "동아오츠카 나랑드사이다 제로, 파인애플, 345ml, 24개",
@@ -107,7 +277,7 @@
     },
     {
       "id": "frombio-omega3-coq10-6",
-      "title": "프롬바이오 rTG 오메가3 코엔자임Q10, 30캡슐, 6박스",
+      "title": "(가격상승) 프롬바이오 rTG 오메가3 코엔자임Q10, 30캡슐, 6박스",
       "mall": "토스쇼핑",
       "category": "건강기능식품",
       "price": 25500,
@@ -116,7 +286,7 @@
       "unit_price": "박스당 4,250원 · 정당 142원 (총 180캡슐)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-10T17:42:00+09:00",
       "image": "downloads/frombio-omega3-coq10-6.png",
       "affiliate_url": "https://toss.shopping/_m/pIbLCDeu",
@@ -147,8 +317,15 @@
           "date": "2026-12-10",
           "price": 25500,
           "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 28900,
+          "note": "토스쇼핑 가격 상승"
         }
-      ]
+      ],
+      "ended_at": "2026-12-11T12:42:00+09:00",
+      "end_reason": "25,500원 → 28,900원 가격 상승 확인 (2026-12-11 12:36)"
     },
     {
       "id": "foodathome-minced-garlic-1kg",
@@ -197,7 +374,7 @@
     },
     {
       "id": "sparkle-water-2l-18",
-      "title": "스파클 생수, 무라벨, 2L, 18개",
+      "title": "(가격상승) 스파클 생수, 무라벨, 2L, 18개",
       "mall": "토스쇼핑",
       "category": "식품/생수",
       "price": 6900,
@@ -206,7 +383,7 @@
       "unit_price": "100ml당 19원 · 병당 383원 (총 36L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 93,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-10T12:38:00+09:00",
       "image": "downloads/sparkle-water-2l-18.png",
       "affiliate_url": "https://toss.shopping/_m/5zLVLllj",
@@ -237,12 +414,19 @@
           "date": "2026-12-10",
           "price": 6900,
           "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 8700,
+          "note": "토스쇼핑 가격 상승"
         }
-      ]
+      ],
+      "ended_at": "2026-12-11T12:42:00+09:00",
+      "end_reason": "6,900원 → 8,700원 가격 상승 및 하루특가 종료 (2026-12-11 12:36)"
     },
     {
       "id": "nonghyup-tantandaero-rice-10kg",
-      "title": "농협안심 탄탄대로쌀, 햅쌀, 상등급, 당일도정, 단일품종, 새청무, 10kg, 1개",
+      "title": "(가격상승) 농협안심 탄탄대로쌀, 햅쌀, 상등급, 당일도정, 단일품종, 새청무, 10kg, 1개",
       "mall": "토스쇼핑",
       "category": "식품/쌀·잡곡",
       "price": 28300,
@@ -251,7 +435,7 @@
       "unit_price": "100g당 283원 · 1kg당 2,830원",
       "shipping": "무료배송 · 내일출발 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-10T12:38:00+09:00",
       "image": "downloads/nonghyup-tantandaero-rice-10kg.png",
       "affiliate_url": "https://toss.shopping/_m/h0F973B7",
@@ -287,12 +471,19 @@
           "date": "2026-12-10",
           "price": 28300,
           "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 31800,
+          "note": "토스쇼핑 가격 상승"
         }
-      ]
+      ],
+      "ended_at": "2026-12-11T12:42:00+09:00",
+      "end_reason": "28,300원 → 31,800원 가격 상승 확인 (2026-12-11 12:36)"
     },
     {
       "id": "perggy-silicone-zipper-bag-3",
-      "title": "퍼기 3중 밀폐 실리콘 지퍼백, 토프브라운, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
+      "title": "(가격상승) 퍼기 3중 밀폐 실리콘 지퍼백, 토프브라운, 500ml, 1개 + 850ml, 1개 + 1.5L, 1개, 1세트",
       "mall": "토스쇼핑",
       "category": "생활용품/주방",
       "price": 9600,
@@ -301,7 +492,7 @@
       "unit_price": "개당 3,200원 (3종 1세트)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-10T12:38:00+09:00",
       "image": "downloads/perggy-silicone-zipper-bag-3.png",
       "affiliate_url": "https://toss.shopping/_m/RLVP4Wjj",
@@ -332,8 +523,15 @@
           "date": "2026-12-10",
           "price": 9600,
           "note": "토스쇼핑 하루특가 (최저가 타이)"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 9900,
+          "note": "토스쇼핑 가격 상승"
         }
-      ]
+      ],
+      "ended_at": "2026-12-11T12:42:00+09:00",
+      "end_reason": "9,600원 → 9,900원 가격 상승 및 하루특가 종료 (2026-12-11 12:36)"
     },
     {
       "id": "badenheim-zipper-bag-67",
