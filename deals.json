@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T20:38:00+09:00",
+  "updated_at": "2026-12-12T12:42:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,185 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "kona-mild-roast-100",
+      "title": "코나 마일드로스트 아메리카노, 0.9g, 100개입, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 8750,
+      "original_price": 15900,
+      "discount_rate": 45,
+      "unit_price": "개당 88원 · 100g당 9,722원 (총 100개입)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 92,
+      "status": "active",
+      "published_at": "2026-12-12T12:42:00+09:00",
+      "image": "downloads/kona-mild-roast-100.png",
+      "affiliate_url": "https://toss.shopping/_m/zAd1D8gj",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "또비 47일 추적 역대 최저가 8,750원 경신 (직전 9,800원 대비 10.7%↓ · 47일 평균 13,833원 대비 36.7%↓)",
+        "랭킹박스 '기록보다 더 싸진 특가' 선정 · G마켓 200개입(28,800원, 100개입당 14,400원) 대비 39.2% 저렴",
+        "토스쇼핑 지금 30일 내 최저가예요 · 오늘 하루특가 · BEST 13위 · 리뷰 366건 4.6점 · 무료배송·내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 오늘 하루특가: 8,750원 (개당 88원 · 무료배송)",
+        "토스 직전가 / 47일 평균가 / 최고가: 9,800원 / 13,833원 / 15,900원",
+        "타몰 비교: G마켓 200개입 28,800원 (100개입 환산 14,400원)"
+      ],
+      "history": [
+        {
+          "date": "2026-11-15",
+          "price": 15900,
+          "note": "토스쇼핑 최고가"
+        },
+        {
+          "date": "2026-12-11",
+          "price": 9800,
+          "note": "토스쇼핑 직전 최저가"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8750,
+          "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "wonkimchi-chonggak-5kg",
+      "title": "원김치 총각김치, 5kg, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 12370,
+      "original_price": 26900,
+      "discount_rate": 54,
+      "unit_price": "100g당 247원 · 1kg당 2,474원 (총 5kg)",
+      "shipping": "무료배송 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-12T12:42:00+09:00",
+      "image": "downloads/wonkimchi-chonggak-5kg.png",
+      "affiliate_url": "https://toss.shopping/_m/Pd8fcgM1",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 관측 역대 최저가 12,370원 경신 (직전 12/8 13,480원 대비 8.2%↓ · 최고가 15,890원 대비 22.2%↓)",
+        "타몰 동일 브랜드·동일 규격 시세(G마켓 원김치 총각김치 5kg 현재 19,900원 · 51일 평균 18,103원) 대비 37.8% 저렴",
+        "토스쇼핑 지금 30일 내 최저가예요 · 오늘 하루특가 · 리뷰 1,454건 4.3점 · 무료배송 (원산지 중국산)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 오늘 하루특가: 12,370원 (100g당 247원 · 무료배송 · 원산지 중국산)",
+        "토스 직전가(12/8) / 최고가: 13,480원 / 15,890원",
+        "타몰 동일 상품: G마켓 현재 19,900원 (51일 최저 14,470원 · 평균 18,103원)"
+      ],
+      "history": [
+        {
+          "date": "2026-10-23",
+          "price": 15890,
+          "note": "토스쇼핑 최고가"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 13480,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 12370,
+          "note": "토스쇼핑 지금 30일 내 최저가 (역대 최저가 경신)"
+        }
+      ]
+    },
+    {
+      "id": "br-strawberry-milk-24",
+      "title": "배스킨라빈스 베리베리 스트로베리 우유 190ml, 24개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 8900,
+      "original_price": 24000,
+      "discount_rate": 63,
+      "unit_price": "개당 371원 · 100ml당 195원 (총 4.56L)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-12T12:42:00+09:00",
+      "image": "downloads/br-strawberry-milk-24.png",
+      "affiliate_url": "https://toss.shopping/_m/DTVOPq1x",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "또비 33일 최저가 8,900원 경신 (평균가 12,691원 대비 29.9%↓) · 랭킹박스 36일 평균 12,447원 대비 28.5%↓",
+        "타몰 동일 24개입 시세(G마켓 19,350원 · 11번가 19,780원 · GS샵 21,500원) 대비 54.0~58.6% 저렴",
+        "토스쇼핑 전체 BEST 1위 · 지금 30일 내 최저가예요 · 오늘 하루특가 · 리뷰 5,166건 4.7점 · 무료배송·내일도착"
+      ],
+      "comparison_points": [
+        "토스쇼핑 오늘 하루특가: 8,900원 (개당 371원 · 무료배송)",
+        "토스 36일 최저(10/17) / 평균가 / 최고가: 8,500원 / 12,447원 / 15,900원",
+        "타몰 동일 24개입: G마켓 19,350원 · 11번가 19,780원 · GS샵 21,500원"
+      ],
+      "history": [
+        {
+          "date": "2026-10-17",
+          "price": 8500,
+          "note": "토스쇼핑 36일 최저가"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 12447,
+          "note": "토스쇼핑 36일 평균가"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8900,
+          "note": "토스쇼핑 BEST 1위 하루특가 (최저가 근접)"
+        }
+      ]
+    },
+    {
+      "id": "everywater-2l-12",
+      "title": "에브리워터 무라벨, 2L, 12개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 5400,
+      "original_price": 12000,
+      "discount_rate": 55,
+      "unit_price": "병당 450원 · 100ml당 23원 (총 24L)",
+      "shipping": "무료배송",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-12T12:42:00+09:00",
+      "image": "downloads/everywater-2l-12.png",
+      "affiliate_url": "https://toss.shopping/_m/P5vwwA1i",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "딜바고 17회 · 랭킹박스 59일 추적 역대 최저가 5,400원 경신 (직전 5,880원 대비 8.2%↓ · 59일 평균 6,057원 대비 10.8%↓)",
+        "기존 스파클 2L 18개(6,900원) 종료 이후 현재 활성 딜 중 2L 생수 최저 단가(100ml당 23원)",
+        "토스쇼핑 지금 30일 내 최저가예요 · 오늘 하루특가 · BEST 21위 · 리뷰 7,842건 4.7점 · 무료배송"
+      ],
+      "comparison_points": [
+        "토스쇼핑 오늘 하루특가: 5,400원 (병당 450원 · 100ml당 23원 · 무료배송)",
+        "토스 직전가(12/7) / 59일 평균 / 최고가: 5,880원 / 6,057원 / 6,500원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-16",
+          "price": 6290,
+          "note": "토스쇼핑 일반가"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 5880,
+          "note": "토스쇼핑 직전가"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5400,
+          "note": "토스쇼핑 지금 30일 내 최저가 (역대 최저가 경신)"
+        }
+      ]
+    },
     {
       "id": "mlekovita-milk-1l-12",
       "title": "믈레코비타 아이러브밀크 3.5% 우유, 1L, 12개",
@@ -55,7 +234,7 @@
     },
     {
       "id": "gangwon-dubaek-potato-3kg",
-      "title": "강원도 햇 두백감자, 중, 산지직송, 3kg, 1박스",
+      "title": "(가격상승) 강원도 햇 두백감자, 중, 산지직송, 3kg, 1박스",
       "mall": "토스쇼핑",
       "category": "식품/농산물",
       "price": 4860,
@@ -64,7 +243,7 @@
       "unit_price": "1kg당 1,620원 · 100g당 162원",
       "shipping": "무료배송 · 선착순특가",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-11T12:42:00+09:00",
       "image": "downloads/gangwon-dubaek-potato-3kg.png",
       "affiliate_url": "https://toss.shopping/_m/tEEAYdBl",
@@ -100,12 +279,17 @@
           "date": "2026-12-11",
           "price": 4860,
           "note": "토스쇼핑 선착순특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5300,
+          "note": "2026-12-12 가격 상승 확인 (4,860원 → 5,300원)"
         }
       ]
     },
     {
       "id": "profruit-gold-kiwi-2kg",
-      "title": "프로프룻 국내산 골드키위, 특대과, 2kg, 1박스",
+      "title": "(특가종료) 프로프룻 국내산 골드키위, 특대과, 2kg, 1박스",
       "mall": "토스쇼핑",
       "category": "식품/과일",
       "price": 10830,
@@ -114,7 +298,7 @@
       "unit_price": "100g당 542원 · 1kg당 5,415원",
       "shipping": "무료배송 · 하루특가 · 선착순특가",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-11T12:42:00+09:00",
       "image": "downloads/profruit-gold-kiwi-2kg.png",
       "affiliate_url": "https://toss.shopping/_m/7UQCZXyg",
@@ -145,12 +329,17 @@
           "date": "2026-12-11",
           "price": 10830,
           "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 10830,
+          "note": "2026-12-12 하루특가 종료 및 쉐어링크 상품 중지 확인"
         }
       ]
     },
     {
       "id": "barista-rules-americano-20",
-      "title": "바리스타룰스 원데이 무라벨, 아메리카노, 350ml, 20개",
+      "title": "(가격상승) 바리스타룰스 원데이 무라벨, 아메리카노, 350ml, 20개",
       "mall": "토스쇼핑",
       "category": "음료/커피",
       "price": 14090,
@@ -159,7 +348,7 @@
       "unit_price": "개당 705원 · 100ml당 201원 (총 7L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-11T12:42:00+09:00",
       "image": "downloads/barista-rules-americano-20.png",
       "affiliate_url": "https://toss.shopping/_m/dXlpLQ5t",
@@ -185,12 +374,17 @@
           "date": "2026-12-11",
           "price": 14090,
           "note": "토스쇼핑 선착순특가 (30일 내 최저가)"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 16900,
+          "note": "2026-12-12 가격 상승 확인 (14,090원 → 16,900원)"
         }
       ]
     },
     {
       "id": "max-antibacterial-plate-5",
-      "title": "맥스 항균 손잡이 앞접시, 사각, 5종, 1세트",
+      "title": "(가격상승) 맥스 항균 손잡이 앞접시, 사각, 5종, 1세트",
       "mall": "토스쇼핑",
       "category": "주방/생활",
       "price": 5790,
@@ -199,7 +393,7 @@
       "unit_price": "개당 1,158원 (5종 1세트)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-11T12:42:00+09:00",
       "image": "downloads/max-antibacterial-plate-5.png",
       "affiliate_url": "https://toss.shopping/_m/XcyQLM4D",
@@ -220,6 +414,11 @@
           "date": "2026-12-11",
           "price": 5790,
           "note": "토스쇼핑 선착순특가 (84일 최저가 타이)"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 6900,
+          "note": "2026-12-12 가격 상승 확인 (5,790원 → 6,900원)"
         }
       ]
     },
