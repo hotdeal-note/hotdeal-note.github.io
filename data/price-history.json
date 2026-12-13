@@ -3004,5 +3004,59 @@
   "lowest_price": 6990,
   "last_price": 6990,
   "observations": 1
+ },
+ "ppomppu-756241": {
+  "title": "(네멤) 신라면20개 11,950원, 안성탕면10+짜피게티10개 11,800원 (다양/무료)",
+  "source": "ppomppu",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "lowest_price": 11800,
+  "last_price": 11800,
+  "observations": 1
+ },
+ "dealbada-573313": {
+  "title": "도무스 에어글라스 오븐 올인원세트",
+  "source": "dealbada",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "lowest_price": 59800,
+  "last_price": 59800,
+  "observations": 1
+ },
+ "eomisae-215860223": {
+  "title": "애플 에어팟 프로3 279,040원 (무배)",
+  "source": "eomisae",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "lowest_price": 279040,
+  "last_price": 279040,
+  "observations": 1
+ },
+ "ppomppu-756248": {
+  "title": "더 빅토리아 플레인 500ml 20개",
+  "source": "ppomppu",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "lowest_price": 4950,
+  "last_price": 4950,
+  "observations": 1
+ },
+ "dealbada-573310": {
+  "title": "눈영양제 캐나다 직수입 프리미엄 루테인 6개월분",
+  "source": "dealbada",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "lowest_price": 15900,
+  "last_price": 15900,
+  "observations": 1
+ },
+ "eomisae-215853443": {
+  "title": "펩시제로제로 355ml 48캔",
+  "source": "eomisae",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14",
+  "lowest_price": 23970,
+  "last_price": 23970,
+  "observations": 1
  }
 }
