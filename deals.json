@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:40:00+09:00",
+  "updated_at": "2026-12-13T12:35:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,165 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "sariwon-bulgogi-2",
+      "title": "사리원 소불고기, 500g, 2팩",
+      "mall": "토스쇼핑",
+      "category": "식품/축산",
+      "price": 9900,
+      "original_price": 19900,
+      "discount_rate": 50,
+      "unit_price": "팩당 4,950원 · 100g당 990원 (총 1kg)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-13T12:35:00+09:00",
+      "image": "downloads/sariwon-bulgogi-2.png",
+      "affiliate_url": "https://toss.shopping/_m/rFVs0JtB",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 선착순특가·BEST 2위 9,900원(정가 19,900원 대비 50% 할인, 100g당 990원)",
+        "딜바고 10회 관측 역대 최저가(9,900원) 경신 · 직전가(11,300원) 대비 12.4% 저렴",
+        "랭킹박스 29일 평균가(12,598원) 대비 21.4% 저렴 · 이마트몰(20,930원) 대비 52.7% 저렴",
+        "리뷰 5,050건 평점 4.4점 · 무료배송·내일도착·늦으면보상·베스트판매자"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 선착순특가 (지금)",
+          "price": 9900,
+          "note": "100g당 990원 · 무료배송·내일도착"
+        },
+        {
+          "label": "토스쇼핑 직전가 (12/7)",
+          "price": 11300,
+          "note": "12.4% 추가 인하"
+        },
+        {
+          "label": "토스쇼핑 29일 평균가",
+          "price": 12598,
+          "note": "평균 대비 21.4% 저렴"
+        },
+        {
+          "label": "이마트몰 동일 2팩 (무배)",
+          "price": 20930,
+          "note": "토스가 52.7% 저렴"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "price": 9900,
+          "note": "토스쇼핑 선착순특가·역대 최저가 경신(100g당 990원)"
+        }
+      ]
+    },
+    {
+      "id": "yuhanrox-bathroom-4",
+      "title": "유한락스 욕실청소용, 900ml, 4개",
+      "mall": "토스쇼핑",
+      "category": "생활/청소",
+      "price": 12100,
+      "original_price": 31000,
+      "discount_rate": 60,
+      "unit_price": "개당 3,025원 · 100ml당 336원 (총 3.6L)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-13T12:35:00+09:00",
+      "image": "downloads/yuhanrox-bathroom-4.png",
+      "affiliate_url": "https://toss.shopping/_m/RyBhw7fA",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 선착순특가·BEST 5위 12,100원(정가 31,000원 대비 60% 할인, 개당 3,025원)",
+        "쿠팡 로켓배송(19,100원) 대비 36.6% 저렴 · G마켓 쿠폰가(19,890원) 대비 39.2% 저렴",
+        "에누리 타몰 최저가(배송비 포함 19,500~20,300원) 대비 37.9~40.4% 저렴",
+        "리뷰 118건 평점 4.7점 · 무료배송·내일도착·늦으면보상"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 선착순특가 (지금)",
+          "price": 12100,
+          "note": "개당 3,025원 · 무료배송·내일도착"
+        },
+        {
+          "label": "쿠팡 로켓배송 동일 4개",
+          "price": 19100,
+          "note": "토스가 36.6% 저렴"
+        },
+        {
+          "label": "에누리 타몰 무배 최저가",
+          "price": 19500,
+          "note": "토스가 37.9% 저렴"
+        },
+        {
+          "label": "G마켓 동일 4개 쿠폰가",
+          "price": 19890,
+          "note": "토스가 39.2% 저렴"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "price": 12100,
+          "note": "토스쇼핑 선착순특가·30일 내 최저가(개당 3,025원)"
+        }
+      ]
+    },
+    {
+      "id": "chefchoice-donggeurangttaeng-2kg",
+      "title": "셰프초이스 동그랑땡, 2kg, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품/냉동",
+      "price": 13900,
+      "original_price": 25900,
+      "discount_rate": 46,
+      "unit_price": "100g당 695원 (총 2kg)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-13T12:35:00+09:00",
+      "image": "downloads/chefchoice-donggeurangttaeng-2kg.png",
+      "affiliate_url": "https://toss.shopping/_m/52dqPTOv",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·BEST 6위 13,900원(정가 25,900원 대비 46% 할인, 100g당 695원)",
+        "딜바고 21회 관측 역대 최저가(13,900원) 경신 · 직전가(15,900원) 대비 12.6% 저렴",
+        "랭킹박스 17일 평균가(19,812원) 대비 29.8% 저렴 · 최고가(24,900원) 대비 44.2% 저렴",
+        "리뷰 999건 평점 4.7점 · 무료배송·내일도착·늦으면보상·베스트판매자"
+      ],
+      "comparison_points": [
+        {
+          "label": "토스쇼핑 하루특가 (지금)",
+          "price": 13900,
+          "note": "100g당 695원 · 무료배송·내일도착"
+        },
+        {
+          "label": "토스쇼핑 직전가 (12/7)",
+          "price": 15900,
+          "note": "12.6% 추가 인하"
+        },
+        {
+          "label": "토스쇼핑 17일 평균가",
+          "price": 19812,
+          "note": "평균 대비 29.8% 저렴"
+        },
+        {
+          "label": "토스쇼핑 역대 최고가",
+          "price": 24900,
+          "note": "최고가 대비 44.2% 저렴"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-13",
+          "price": 13900,
+          "note": "토스쇼핑 하루특가·역대 최저가 경신(100g당 695원)"
+        }
+      ]
+    },
     {
       "id": "dunkin-zero-icetea-12",
       "title": "던킨 제로 아이스티, 화이트피치 500ml 6개 + 샤인앤라임 500ml 6개, 1세트",
@@ -441,7 +600,7 @@
     },
     {
       "id": "everywater-2l-12",
-      "title": "에브리워터 무라벨, 2L, 12개",
+      "title": "(가격상승) 에브리워터 무라벨, 2L, 12개",
       "mall": "토스쇼핑",
       "category": "식품/음료",
       "price": 5400,
@@ -450,7 +609,7 @@
       "unit_price": "병당 450원 · 100ml당 23원 (총 24L)",
       "shipping": "무료배송",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T12:42:00+09:00",
       "image": "downloads/everywater-2l-12.png",
       "affiliate_url": "https://toss.shopping/_m/P5vwwA1i",
@@ -480,6 +639,11 @@
           "date": "2026-12-12",
           "price": 5400,
           "note": "토스쇼핑 지금 30일 내 최저가 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 5880,
+          "note": "12-13 토스 5,880원 상승"
         }
       ]
     },
@@ -720,7 +884,7 @@
     },
     {
       "id": "narangd-pineapple-24",
-      "title": "동아오츠카 나랑드사이다 제로, 파인애플, 345ml, 24개",
+      "title": "(가격상승) 동아오츠카 나랑드사이다 제로, 파인애플, 345ml, 24개",
       "mall": "토스쇼핑",
       "category": "음료/생수",
       "price": 9400,
@@ -729,7 +893,7 @@
       "unit_price": "100ml당 114원 · 캔당 392원 (총 8.28L)",
       "shipping": "무료배송 · 내일출발 · 최저가보상 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-10T20:38:00+09:00",
       "image": "downloads/narangd-pineapple-24.png",
       "affiliate_url": "https://toss.shopping/_m/FJRl7kr1",
@@ -765,6 +929,11 @@
           "date": "2026-12-10",
           "price": 9400,
           "note": "토스쇼핑 최저가보상 (역대 최저가 경신)"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 12899,
+          "note": "12-13 토스 12,899원 상승"
         }
       ]
     },
