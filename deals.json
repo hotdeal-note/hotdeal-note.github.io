@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T20:35:00+09:00",
+  "updated_at": "2026-12-14T12:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9,8 +9,177 @@
   },
   "deals": [
     {
+      "id": "merhent-car-deodorizer-2",
+      "title": "메르헨트 차량용 고체탈취제, 프레쉬 린넨, 250g, 2개",
+      "mall": "토스쇼핑",
+      "category": "생활/차량용품",
+      "price": 11110,
+      "original_price": 40000,
+      "discount_rate": 72,
+      "unit_price": "개당 5,555원 (2개입)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-14T12:38:00+09:00",
+      "image": "downloads/merhent-car-deodorizer-2.png",
+      "affiliate_url": "https://toss.shopping/_m/9aIg5fZ3",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·지금 30일 내 최저가·BEST 1위 11,110원(정가 40,000원 대비 72% 할인, 개당 5,555원)",
+        "랭킹박스 103일 추적 역대 최저가(11,110원) 경신 · 직전(12/13 13,890원) 대비 20.0% · 평균(14,909원) 대비 25.5% 저렴",
+        "G마켓 공식몰 1개(11,900원, 2개 환산 23,800원) 대비 53.3% 저렴",
+        "리뷰 1,601건 평점 4.6 · 무료배송 · 내일도착 보장"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(250g 2개): 11,110원 (무료배송 · 개당 5,555원)",
+        "랭킹박스 103일 평균가 / 최고가: 14,909원 / 15,900원",
+        "G마켓 공식몰(250g 1개 11,900원): 2개 환산 23,800원"
+      ],
+      "history": [
+        {
+          "date": "2026-09-02",
+          "price": 15900,
+          "note": "랭킹박스 최고가"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 13890,
+          "note": "직전 판매가"
+        },
+        {
+          "date": "2026-12-14",
+          "price": 11110,
+          "note": "토스쇼핑 하루특가 역대 최저가 경신"
+        }
+      ]
+    },
+    {
+      "id": "sosorak-signature-chicken-2",
+      "title": "소소락 시그니처 순살치킨, 950g, 2팩",
+      "mall": "토스쇼핑",
+      "category": "식품/간편식",
+      "price": 14800,
+      "original_price": 35200,
+      "discount_rate": 57,
+      "unit_price": "팩당 7,400원 · 100g당 779원 (총 1.9kg)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-14T12:38:00+09:00",
+      "image": "downloads/sosorak-signature-chicken-2.png",
+      "affiliate_url": "https://toss.shopping/_m/zew8jBf",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·지금 30일 내 최저가·BEST 2위 14,800원(정가 35,200원 대비 57% 할인, 100g당 779원)",
+        "100% 닭다리살 1.9kg(950g×2팩) 구성으로 딜봄 기준 쿠팡 동일 2팩(24,500원) 대비 39.6% 저렴",
+        "리뷰 60건 평점 5.0 · 무료배송 · 내일도착 보장 (1인 1개 한정)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(950g 2팩): 14,800원 (무료배송 · 100g당 779원)",
+        "쿠팡 동일 2팩(1.9kg): 24,500원 (토스 대비 +9,700원)"
+      ],
+      "history": [
+        {
+          "date": "2026-12-14",
+          "price": 14800,
+          "note": "토스쇼핑 하루특가 역대 최저가"
+        }
+      ]
+    },
+    {
+      "id": "daehan-ilpum-porkbelly-4kg",
+      "title": "대한농부들 일품삼겹, 구이용, 4kg, 1팩",
+      "mall": "토스쇼핑",
+      "category": "식품/정육",
+      "price": 27400,
+      "original_price": 119000,
+      "discount_rate": 76,
+      "unit_price": "100g당 685원 (500g×8팩 소분, 총 4kg)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-14T12:38:00+09:00",
+      "image": "downloads/daehan-ilpum-porkbelly-4kg.png",
+      "affiliate_url": "https://toss.shopping/_m/beTCuGdz",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·지금 30일 내 최저가·BEST 5위 27,400원(정가 119,000원 대비 76% 할인, 100g당 685원)",
+        "핫딜위키 5일 평균가(39,600원) 대비 30.8% · 직전 최저(32,165원) 대비 14.8% 저렴한 역대 최저가",
+        "500g씩 소분 포장 4kg · 리뷰 213건 평점 4.4 · 무료배송 · 내일도착 보장"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(4kg): 27,400원 (무료배송 · 100g당 685원)",
+        "랭킹박스 직전가 / 핫딜위키 5일 평균: 32,165원 / 39,600원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-08",
+          "price": 55900,
+          "note": "최고가"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 32165,
+          "note": "직전 최저가"
+        },
+        {
+          "date": "2026-12-14",
+          "price": 27400,
+          "note": "토스쇼핑 하루특가 역대 최저가 경신"
+        }
+      ]
+    },
+    {
+      "id": "newcle-pd20w-charger-lemon",
+      "title": "뉴클 팅글탱글 PD 20W C타입 고속 충전기 + 60W 초고속 케이블, 레몬, 1m, 1세트",
+      "mall": "토스쇼핑",
+      "category": "가전/모바일액세서리",
+      "price": 5490,
+      "original_price": 29900,
+      "discount_rate": 81,
+      "unit_price": "어댑터+케이블 1세트 5,490원",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 87,
+      "status": "active",
+      "published_at": "2026-12-14T12:38:00+09:00",
+      "image": "downloads/newcle-pd20w-charger-lemon.png",
+      "affiliate_url": "https://toss.shopping/_m/B1zlznGw",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·지금 30일 내 최저가·BEST 7위 5,490원(정가 29,900원 대비 81% 할인)",
+        "딜바고 14회 역대 최저가(5,490원) 경신 · 직전(6,550원) 대비 16.2% · 또비 평균(8,143원) 대비 32.6% 저렴",
+        "PD 20W 고속 충전기 + 60W C타입 케이블 1m 풀세트 · 리뷰 173건 평점 4.6 · 무료배송 · 내일도착 보장"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(1세트): 5,490원 (무료배송)",
+        "직전가 / 또비 관측 평균가: 6,550원 / 8,143원",
+        "딜바고 역대 최고가: 17,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-02",
+          "price": 17900,
+          "note": "딜바고 최고가"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 6550,
+          "note": "직전 판매가"
+        },
+        {
+          "date": "2026-12-14",
+          "price": 5490,
+          "note": "토스쇼핑 하루특가 역대 최저가 경신"
+        }
+      ]
+    },
+    {
       "id": "sky-mini-humidifier-2",
-      "title": "스카이 케어 초음파 미니 가습기, MH10, C타입, 화이트, 2개",
+      "title": "(특가종료) 스카이 케어 초음파 미니 가습기, MH10, C타입, 화이트, 2개",
       "mall": "토스쇼핑",
       "category": "가전/계절가전",
       "price": 8290,
@@ -19,7 +188,7 @@
       "unit_price": "개당 4,145원 (2개 세트)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T20:35:00+09:00",
       "image": "downloads/sky-mini-humidifier-2.png",
       "affiliate_url": "https://toss.shopping/_m/DiYCOKgA",
@@ -56,7 +225,7 @@
     },
     {
       "id": "sosorak-pork-cutlet-10",
-      "title": "소소락 시대 순살 돈까스, 130g, 10개",
+      "title": "(특가종료) 소소락 시대 순살 돈까스, 130g, 10개",
       "mall": "토스쇼핑",
       "category": "식품/간편식",
       "price": 12900,
@@ -65,7 +234,7 @@
       "unit_price": "개당 1,290원 · 100g당 992원 (총 1.3kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T17:35:00+09:00",
       "image": "downloads/sosorak-pork-cutlet-10.png",
       "affiliate_url": "https://toss.shopping/_m/VvAUR27",
@@ -103,7 +272,7 @@
     },
     {
       "id": "jeju-hyodon-tangerine-10kg",
-      "title": "제주 효돈 감귤, 중대과, 10kg, 1개",
+      "title": "(특가종료) 제주 효돈 감귤, 중대과, 10kg, 1개",
       "mall": "토스쇼핑",
       "category": "식품/과일",
       "price": 10110,
@@ -112,7 +281,7 @@
       "unit_price": "1kg당 1,011원 · 100g당 101원",
       "shipping": "무료배송",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T17:35:00+09:00",
       "image": "downloads/jeju-hyodon-tangerine-10kg.png",
       "affiliate_url": "https://toss.shopping/_m/9dCOscQC",
