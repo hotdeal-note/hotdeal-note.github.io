@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T17:42:00+09:00",
+  "updated_at": "2026-12-15T12:39:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,190 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "ozland-tofu-snack-12",
+      "title": "오즈랜드 두부과자, 40g, 12개",
+      "mall": "토스쇼핑",
+      "category": "식품/간식",
+      "price": 7600,
+      "original_price": 14400,
+      "discount_rate": 47,
+      "unit_price": "1개당 633원 (40g 12개)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-15T12:39:00+09:00",
+      "image": "downloads/ozland-tofu-snack-12.png",
+      "affiliate_url": "https://toss.shopping/_m/lV1BAhqa",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가 7,600원(1개당 633원, 무료배송 · 내일도착 보장)",
+        "딜바고·랭킹박스 56일 역대 최저가 7,600원 경신(기존 최저 7,900원 대비 300원·평균 12,039원 대비 36.9% 저렴)",
+        "또비 '대박' 판정 · 쿠팡/오픈마켓 동일 12봉 시세 대비 대폭 저렴",
+        "리뷰 2,764건 평점 4.5 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(40g 12개): 7,600원 (무료배송 · 개당 633원)",
+        "딜바고·랭킹박스 56일 평균가 / 직전 최저가: 12,039원 / 7,900원",
+        "오픈마켓 일반 시세: 11,500원~14,400원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-20",
+          "price": 12039,
+          "note": "56일 평균가"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 7900,
+          "note": "직전 최저가"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 7600,
+          "note": "오늘 하루특가·역대 최저가 경신"
+        }
+      ]
+    },
+    {
+      "id": "chungwoo-chocopie-860g",
+      "title": "청우 초코파이 찰떡, 860g, 1박스",
+      "mall": "토스쇼핑",
+      "category": "식품/간식",
+      "price": 7900,
+      "original_price": 15000,
+      "discount_rate": 47,
+      "unit_price": "40봉 개당 198원 (총 860g)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-15T12:39:00+09:00",
+      "image": "downloads/chungwoo-chocopie-860g.png",
+      "affiliate_url": "https://toss.shopping/_m/Xcq9tjOn",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·BEST 3위 7,900원(40봉 개당 198원, 무료배송)",
+        "딜바고 역대 최저가 7,900원 경신(직전 9,900원 대비 20.2% · 23일 평균 10,138원 대비 22.1% 저렴)",
+        "다나와·에누리 오픈마켓 최저가(12,480~15,000원) 대비 36.7~47.3% 저렴",
+        "리뷰 5,519건 평점 4.6 · 내일도착 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(860g 40봉 1박스): 7,900원 (무료배송 · 개당 198원)",
+        "딜바고 23일 평균가 / 직전가: 10,138원 / 9,900원",
+        "다나와·에누리 오픈마켓 최저가: 12,480원~15,000원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-23",
+          "price": 10138,
+          "note": "23일 평균가"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 9900,
+          "note": "직전가"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 7900,
+          "note": "오늘 하루특가·역대 최저가 경신"
+        }
+      ]
+    },
+    {
+      "id": "sparkle-water-500-80",
+      "title": "스파클 생수, 무라벨, 500ml, 80개",
+      "mall": "토스쇼핑",
+      "category": "식품/생수·음료",
+      "price": 11900,
+      "original_price": 22900,
+      "discount_rate": 48,
+      "unit_price": "500ml 1병당 149원 (총 80병)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-15T12:39:00+09:00",
+      "image": "downloads/sparkle-water-500-80.png",
+      "affiliate_url": "https://toss.shopping/_m/ndk4CJqf",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·BEST 2위 11,900원(500ml 병당 149원, 무료배송)",
+        "딜바고 역대 최저가 11,900원 타이 · 랭킹박스 74일 평균(15,896원) 대비 25.1% 저렴",
+        "쿠팡 동일 80병 구성(22,900원) 대비 48.0% 저렴",
+        "리뷰 7,261건 평점 4.8 · 내일도착 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(500ml 80개): 11,900원 (무료배송 · 병당 149원)",
+        "랭킹박스 74일 평균가 / 딜바고 역대 최저가: 15,896원 / 11,900원",
+        "쿠팡 동일 80개 구성: 22,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-15",
+          "price": 15896,
+          "note": "74일 평균가"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 11900,
+          "note": "역대 최저가"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 11900,
+          "note": "오늘 하루특가·역대 최저가 타이"
+        }
+      ]
+    },
+    {
+      "id": "hanyejee-gloves-4p",
+      "title": "한예지 클린터치 위생장갑, 도톰형, 200매, 4팩",
+      "mall": "토스쇼핑",
+      "category": "생활용품/주방",
+      "price": 7900,
+      "original_price": 14900,
+      "discount_rate": 47,
+      "unit_price": "팩당 1,975원 · 1매당 9.9원 (총 800매)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-15T12:39:00+09:00",
+      "image": "downloads/hanyejee-gloves-4p.png",
+      "affiliate_url": "https://toss.shopping/_m/X0cWdBBb",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 선착순특가·BEST 4위 7,900원(200매 4팩 총 800매, 무료배송)",
+        "랭킹박스 36일 역대 최저가 7,900원 경신(직전 최저 8,890원 대비 11.1% · 평균 12,405원 대비 36.3% 저렴)",
+        "쿠팡·G마켓 동일 4팩 시세(12,900~14,900원) 대비 38.8~47.0% 저렴",
+        "리뷰 713건 평점 4.6 · 내일도착 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 선착순특가(200매 4팩): 7,900원 (무료배송 · 팩당 1,975원)",
+        "랭킹박스 36일 평균가 / 직전 최저가: 12,405원 / 8,890원",
+        "쿠팡·G마켓 동일 4팩 시세: 12,900원~14,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-11-20",
+          "price": 12405,
+          "note": "36일 평균가"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 8890,
+          "note": "직전 최저가"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 7900,
+          "note": "오늘 선착순특가·역대 최저가 경신"
+        }
+      ]
+    },
     {
       "id": "gogijoongdok-galmaegi-2",
       "title": "고기중독 칼집 통갈매기살, 500g, 2팩",
@@ -19,7 +203,7 @@
       "unit_price": "100g당 1,296원 (총 1kg · 500g 2팩)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-14T17:42:00+09:00",
       "image": "downloads/gogijoongdok-galmaegi-2.png",
       "affiliate_url": "https://toss.shopping/_m/ZZS4se14",
@@ -70,7 +254,7 @@
       "unit_price": "개당 5,555원 (2개입)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-14T12:38:00+09:00",
       "image": "downloads/merhent-car-deodorizer-2.png",
       "affiliate_url": "https://toss.shopping/_m/9aIg5fZ3",
@@ -116,7 +300,7 @@
       "unit_price": "팩당 7,400원 · 100g당 779원 (총 1.9kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-14T12:38:00+09:00",
       "image": "downloads/sosorak-signature-chicken-2.png",
       "affiliate_url": "https://toss.shopping/_m/zew8jBf",
@@ -150,7 +334,7 @@
       "unit_price": "100g당 685원 (500g×8팩 소분, 총 4kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-14T12:38:00+09:00",
       "image": "downloads/daehan-ilpum-porkbelly-4kg.png",
       "affiliate_url": "https://toss.shopping/_m/beTCuGdz",
@@ -194,7 +378,7 @@
       "unit_price": "어댑터+케이블 1세트 5,490원",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-14T12:38:00+09:00",
       "image": "downloads/newcle-pd20w-charger-lemon.png",
       "affiliate_url": "https://toss.shopping/_m/B1zlznGw",
