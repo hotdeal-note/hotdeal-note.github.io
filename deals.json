@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T12:39:00+09:00",
+  "updated_at": "2026-12-15T17:39:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9,8 +9,90 @@
   },
   "deals": [
     {
+      "id": "farmboss-paprika-2kg",
+      "title": "팜보스 국내산 파프리카, 빨강 노랑 혼합, 색상랜덤, 2kg, 1박스",
+      "mall": "토스쇼핑",
+      "category": "식품/신선",
+      "price": 6880,
+      "original_price": 19400,
+      "discount_rate": 65,
+      "unit_price": "100g당 344원 (총 2kg)",
+      "shipping": "무료배송",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-15T17:39:00+09:00",
+      "image": "downloads/farmboss-paprika-2kg.png",
+      "affiliate_url": "https://toss.shopping/_m/rYRr2Grz",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·BEST 15위 6,880원 (100g당 344원, 무료배송)",
+        "G마켓 동일 판매자(팜보스) 2kg 19,400원 대비 64.5% 저렴",
+        "에누리·오픈마켓 국내산 못난이 파프리카 2kg 최저가(10,930~11,610원) 대비 37~41% 저렴",
+        "리뷰 147건 평점 4.3 · 자정 마감 특가"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(2kg): 6,880원 (무료배송 · 100g당 344원)",
+        "G마켓 동일 판매자(팜보스 2kg): 19,400원 (무료배송)",
+        "오픈마켓 국내산 파프리카 2kg 최저 시세: 10,930원~14,860원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 6880,
+          "note": "오늘 하루특가·역대 최저가"
+        }
+      ]
+    },
+    {
+      "id": "centellian24-madeca-cream-3",
+      "title": "동국제약 센텔리안24 마데카크림 타이트 리프팅, 50ml, 3개 + 15ml, 1개, 1세트",
+      "mall": "토스쇼핑",
+      "category": "뷰티/스킨케어",
+      "price": 21150,
+      "original_price": 135000,
+      "discount_rate": 84,
+      "unit_price": "50ml 기준 약 6,409원 (총 165ml)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-15T17:39:00+09:00",
+      "image": "downloads/centellian24-madeca-cream-3.png",
+      "affiliate_url": "https://toss.shopping/_m/f7eBS6ej",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "오늘 하루특가·선착순특가·데이크림 4위 21,150원 (무료배송 · 내일도착 보장)",
+        "랭킹박스 12일 추적 역대 최저가 21,150원 경신(직전 최저 24,330원 대비 13.1% · 평균 25,182원 대비 16.0% 저렴)",
+        "패션플러스 동일 구성(50ml 3개+15ml 1개) 32,220원 대비 34.4% · SSF SHOP 50ml 3개(25,900원) 대비 18.3% 저렴",
+        "리뷰 551건 평점 4.5 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(50ml 3개+15ml): 21,150원 (무료배송)",
+        "랭킹박스 12일 평균가 / 직전 최저가: 25,182원 / 24,330원",
+        "타몰(SSF SHOP 3개 25,900원 · 패션플러스 동일 구성 32,220원)"
+      ],
+      "history": [
+        {
+          "date": "2026-11-10",
+          "price": 25182,
+          "note": "12일 평균가"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 24330,
+          "note": "직전 최저가"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 21150,
+          "note": "오늘 하루특가·역대 최저가 경신"
+        }
+      ]
+    },
+    {
       "id": "ozland-tofu-snack-12",
-      "title": "오즈랜드 두부과자, 40g, 12개",
+      "title": "(품절) 오즈랜드 두부과자, 40g, 12개",
       "mall": "토스쇼핑",
       "category": "식품/간식",
       "price": 7600,
@@ -19,7 +101,7 @@
       "unit_price": "1개당 633원 (40g 12개)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-15T12:39:00+09:00",
       "image": "downloads/ozland-tofu-snack-12.png",
       "affiliate_url": "https://toss.shopping/_m/lV1BAhqa",
