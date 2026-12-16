@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T12:45:00+09:00",
+  "updated_at": "2026-12-16T17:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,35 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "vbc-casa-frying-pan-3",
+      "title": "VBC CASA 매직핸즈프리 프라이팬 3종 세트, 그린, 1세트",
+      "mall": "토스쇼핑",
+      "category": "주방용품",
+      "price": 23990,
+      "original_price": 85000,
+      "discount_rate": 71,
+      "unit_price": "3종 1세트 23,990원",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-16T17:38:00+09:00",
+      "image": "downloads/vbc-casa-frying-pan-3.png",
+      "affiliate_url": "https://toss.shopping/_m/xZjfaXXB",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 하루특가·인기 급상승 4위·지금 30일 내 최저가 23,990원 (정가 85,000원 대비 71% 할인)",
+        "SSF SHOP 동일 3종 세트 39,000원 대비 38.5%(15,010원) 저렴",
+        "랭킹박스 23일·딜모아 90일 추적 최저가 23,990원 (평균 29,502~30,395원 대비 18.7~21.1%↓)",
+        "지름알림 '지난 1년 핫딜 4건 중 100%보다 싸요' · 리뷰 170건 평점 4.8"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(그린 3종 1세트): 23,990원 (무료배송)",
+        "SSF SHOP 공식몰(3종 세트): 39,000원",
+        "정가: 85,000원 (71% 할인)"
+      ]
+    },
     {
       "id": "yuhanrox-mold-remover-600-4",
       "title": "유한락스 곰팡이제거제, 600ml, 4개",
