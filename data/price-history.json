@@ -3220,5 +3220,59 @@
   "lowest_price": 12300,
   "last_price": 12300,
   "observations": 1
+ },
+ "etoland-9663405": {
+  "title": "선착순특가) 양계장사람들 계란, 대란, 30구, 1개",
+  "source": "etoland",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "lowest_price": 10300,
+  "last_price": 10300,
+  "observations": 1
+ },
+ "ppomppu-757026": {
+  "title": "소곱창 전골1kg 2팩",
+  "source": "ppomppu",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "lowest_price": 11800,
+  "last_price": 11800,
+  "observations": 1
+ },
+ "dealbada-573388": {
+  "title": "실내 고체 탈취제 코튼브리즈 300g 2개",
+  "source": "dealbada",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "lowest_price": 13900,
+  "last_price": 13900,
+  "observations": 1
+ },
+ "eomisae-216309544": {
+  "title": "푸디버디 하양라면 80g 12개",
+  "source": "eomisae",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "lowest_price": 4100,
+  "last_price": 4100,
+  "observations": 1
+ },
+ "etoland-9663441": {
+  "title": "선착순특가) 비기온 맛밤, 30g, 30개",
+  "source": "etoland",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "lowest_price": 19940,
+  "last_price": 19940,
+  "observations": 1
+ },
+ "dealbada-573389": {
+  "title": "원턱 세미와이드 슬랙스",
+  "source": "dealbada",
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16",
+  "lowest_price": 18810,
+  "last_price": 18810,
+  "observations": 1
  }
 }
