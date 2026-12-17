@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:38:00+09:00",
+  "updated_at": "2026-12-17T12:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,120 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "gwamegi-590g",
+      "title": "햇 과메기 10쪽 야채세트, 590g, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 11650,
+      "original_price": 31900,
+      "discount_rate": 63,
+      "unit_price": "100g당 1,975원 (총 590g)",
+      "shipping": "무료배송 · 오늘출발 · 베스트판매자",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-17T12:40:00+09:00",
+      "image": "downloads/gwamegi-590g.png",
+      "affiliate_url": "https://toss.shopping/_m/joWkhWZt",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 하루특가·선착순특가·지금 30일 내 최저가·BEST 2위 11,650원 (정가 31,900원 대비 63% 할인)",
+        "또비 최근 35일 관측 최저가 11,650원 타이 (평균 17,166원 대비 32.1% 저렴)",
+        "랭킹박스 9일 추적 최저가 11,650원 타이 (평균 14,090원 대비 17.3%↓) · 딜바고 역대 최저가(직전 17,900원 대비 34.9%↓)",
+        "리뷰 881건 평점 4.5 · 과메기 카테고리 1위"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(590g 1개): 11,650원 (무료배송)",
+        "또비 35일 평균가: 17,166원",
+        "직전가: 17,900원 / 정가: 31,900원"
+      ]
+    },
+    {
+      "id": "black-truffle-cracker-6p",
+      "title": "블랙 트러플 하몽 소다 크래커, 84g, 6팩",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 8400,
+      "original_price": 15000,
+      "discount_rate": 44,
+      "unit_price": "팩당 1,400원 · 100g당 1,667원 (총 504g)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-17T12:40:00+09:00",
+      "image": "downloads/black-truffle-cracker-6p.png",
+      "affiliate_url": "https://toss.shopping/_m/BX1Htgyw",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 인기 급상승 1위·지금 30일 내 최저가 8,400원 (정가 15,000원 대비 44% 할인)",
+        "딜바고 12회 관측 역대 최저가 8,400원 경신 (직전 9,900원 대비 15.2%↓ · 최고 10,573원)",
+        "랭킹박스 60일 추적 최저가 경신 (기존 최저 8,900원 대비 6%↓)",
+        "리뷰 787건 평점 4.7 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 최저가(84g 6팩): 8,400원 (무료배송)",
+        "랭킹박스 60일 기존 최저가: 8,900원",
+        "직전가: 9,900원 / 정가: 15,000원"
+      ]
+    },
+    {
+      "id": "haribo-starmix-1kg-2",
+      "title": "하리보 스타믹스, 1kg, 2개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 20900,
+      "original_price": 36960,
+      "discount_rate": 43,
+      "unit_price": "1kg당 10,450원 · 100g당 1,045원 (총 2kg)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상",
+      "score": 87,
+      "status": "active",
+      "published_at": "2026-12-17T12:40:00+09:00",
+      "image": "downloads/haribo-starmix-1kg-2.png",
+      "affiliate_url": "https://toss.shopping/_m/7ovropi6",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 크리에이터 PICK 3위·지금 30일 내 최저가 20,900원 (정가 36,960원 대비 43% 할인)",
+        "딜바고 8회 관측 역대 최저가 20,900원 경신 (직전 25,500원 대비 18.0%↓ · 최고 28,900원 대비 27.7%↓)",
+        "리뷰 67건 평점 4.8 · 베스트판매자"
+      ],
+      "comparison_points": [
+        "토스쇼핑 최저가(1kg 2개): 20,900원 (무료배송)",
+        "직전가: 25,500원 / 최고가: 28,900원",
+        "정가: 36,960원 (43% 할인)"
+      ]
+    },
+    {
+      "id": "matpam-sundae-2set",
+      "title": "맛팜 옛고을 찰순대, 400g, 2개 + 푸짐한 내장 모둠, 500g, 2개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 13510,
+      "original_price": 35000,
+      "discount_rate": 61,
+      "unit_price": "100g당 751원 (총 1.8kg)",
+      "shipping": "무료배송 · 내일출발 · 베스트판매자",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-17T12:40:00+09:00",
+      "image": "downloads/matpam-sundae-2set.png",
+      "affiliate_url": "https://toss.shopping/_m/fHpPlZLs",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 크리에이터 PICK 2위·지금 30일 내 최저가 13,510원 (정가 35,000원 대비 61% 할인)",
+        "랭킹박스 23일 추적 최저가 13,510원 경신 (평균 15,796원 대비 14.5%↓ · 최고 15,900원 대비 15.0%↓)",
+        "1세트 단품(8,400~8,900원) 대비 2세트 구성이 훨씬 저렴 · 리뷰 512건 평점 4.6"
+      ],
+      "comparison_points": [
+        "토스쇼핑 최저가(2세트 1.8kg): 13,510원 (무료배송)",
+        "랭킹박스 23일 평균가: 15,796원 / 최고가: 15,900원",
+        "정가: 35,000원 (61% 할인)"
+      ]
+    },
     {
       "id": "vbc-casa-frying-pan-3",
       "title": "VBC CASA 매직핸즈프리 프라이팬 3종 세트, 그린, 1세트",
@@ -19,7 +133,7 @@
       "unit_price": "3종 1세트 23,990원",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-16T17:38:00+09:00",
       "image": "downloads/vbc-casa-frying-pan-3.png",
       "affiliate_url": "https://toss.shopping/_m/xZjfaXXB",
@@ -48,7 +162,7 @@
       "unit_price": "개당 2,225원 · 100ml당 371원 (총 2.4L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-16T12:45:00+09:00",
       "image": "downloads/yuhanrox-mold-remover-600-4.png",
       "affiliate_url": "https://toss.shopping/_m/NCQHPAKq",
@@ -77,7 +191,7 @@
       "unit_price": "100g당 830원 (총 2kg · 500g 4팩)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-16T12:45:00+09:00",
       "image": "downloads/hanip-pork-belly-500-4.png",
       "affiliate_url": "https://toss.shopping/_m/zRlmxnr5",
@@ -108,7 +222,7 @@
       "unit_price": "100ml당 1,357원 · 병당 4,750원 (총 700ml)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-16T12:45:00+09:00",
       "image": "downloads/moeun-perilla-oil-350-2.png",
       "affiliate_url": "https://toss.shopping/_m/lwsTzHZB",
@@ -139,7 +253,7 @@
       "unit_price": "봉당 2,074원 · 100g당 902원 (총 2.3kg · 10종)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-16T12:45:00+09:00",
       "image": "downloads/ashley-fried-rice-10-set.png",
       "affiliate_url": "https://toss.shopping/_m/DNjwJZio",
