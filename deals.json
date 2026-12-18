@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:42:00+09:00",
+  "updated_at": "2026-12-18T12:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,87 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "barista-lowsugar-latte-20",
+      "title": "바리스타룰스 원데이 무라벨, 저당라떼, 350ml, 20개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 16300,
+      "original_price": 50000,
+      "discount_rate": 67,
+      "unit_price": "개당 815원 (350ml × 20개)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-18T12:40:00+09:00",
+      "image": "downloads/barista-lowsugar-latte-20.png",
+      "affiliate_url": "https://toss.shopping/_m/P3fGmhEB",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 하루특가·선착순특가·지금 30일 내 최저가·BEST 4위 16,300원 (정가 50,000원 대비 67% 할인)",
+        "랭킹박스 5일치 기록(20,600원) 대비 21% 하락 최저가 경신",
+        "타몰(SSG.COM 최저 19,855원·이마트몰 20,900원·11번가 22,900원·에누리 평균 33,365원) 대비 17.9~28.8% 저렴",
+        "매일유업 공식 판매 · 리뷰 5,725건 평점 4.7 · 개당 815원(350ml)"
+      ],
+      "comparison_points": [
+        "토스쇼핑 특가(350ml × 20개): 16,300원 (무료배송)",
+        "SSG.COM 최저가: 19,855원 (무료배송) / 이마트몰: 20,900원",
+        "11번가: 22,900원 / G마켓: 24,560원 / 에누리 12곳 평균: 33,365원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "price": 16300,
+          "note": "토스쇼핑 하루특가·BEST 4위 (랭킹박스 5일 최저 20,600원→16,300원)"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 19855,
+          "note": "타몰 오픈마켓 최저가 (SSG.COM)"
+        }
+      ]
+    },
+    {
+      "id": "oko-wafer-2box",
+      "title": "오코 치즈맛 웨이퍼 1박스 + 커피맛 웨이퍼 1박스, 360g, 1세트",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 9800,
+      "original_price": 19000,
+      "discount_rate": 48,
+      "unit_price": "100g당 2,722원 · 박스당 4,900원 (총 60입)",
+      "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-18T12:40:00+09:00",
+      "image": "downloads/oko-wafer-2box.png",
+      "affiliate_url": "https://toss.shopping/_m/PWMGXTkf",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 하루특가·선착순특가·지금 30일 내 최저가·BEST 11위 9,800원 (정가 19,000원 대비 48% 할인)",
+        "11번가 동일 판매자(주식회사 뉴트리365) 2박스(60입) 12,800원 대비 23.4%(3,000원) 저렴",
+        "1박스(30입, 7,800원) 대비 박스당 4,900원으로 37.2% 저렴 · 리뷰 67건 평점 4.7"
+      ],
+      "comparison_points": [
+        "토스쇼핑 특가(2박스 60입, 360g): 9,800원 (무료배송)",
+        "11번가 동일 판매자(뉴트리365) 2박스(60입): 12,800원",
+        "11번가 1박스(30입): 7,800원 / 정가: 19,000원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "price": 9800,
+          "note": "토스쇼핑 하루특가·BEST 11위 (30일 내 최저가)"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 12800,
+          "note": "11번가 동일 판매자(뉴트리365) 2박스"
+        }
+      ]
+    },
     {
       "id": "jeju-pork-king-2kg",
       "title": "국내산 제주흑돼지왕구이, 양념구이, 1kg, 2개",
@@ -19,7 +100,7 @@
       "unit_price": "100g당 636원 (총 2kg)",
       "shipping": "무료배송 · 내일출발 · 최저가보상",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-17T20:42:00+09:00",
       "image": "downloads/jeju-pork-king-2kg.png",
       "affiliate_url": "https://toss.shopping/_m/1NaJwhU8",
@@ -60,7 +141,7 @@
       "unit_price": "100g당 1,975원 (총 590g)",
       "shipping": "무료배송 · 오늘출발 · 베스트판매자",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-17T12:40:00+09:00",
       "image": "downloads/gwamegi-590g.png",
       "affiliate_url": "https://toss.shopping/_m/joWkhWZt",
@@ -89,7 +170,7 @@
       "unit_price": "팩당 1,400원 · 100g당 1,667원 (총 504g)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-17T12:40:00+09:00",
       "image": "downloads/black-truffle-cracker-6p.png",
       "affiliate_url": "https://toss.shopping/_m/BX1Htgyw",
@@ -118,7 +199,7 @@
       "unit_price": "1kg당 10,450원 · 100g당 1,045원 (총 2kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-17T12:40:00+09:00",
       "image": "downloads/haribo-starmix-1kg-2.png",
       "affiliate_url": "https://toss.shopping/_m/7ovropi6",
@@ -146,7 +227,7 @@
       "unit_price": "100g당 751원 (총 1.8kg)",
       "shipping": "무료배송 · 내일출발 · 베스트판매자",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-17T12:40:00+09:00",
       "image": "downloads/matpam-sundae-2set.png",
       "affiliate_url": "https://toss.shopping/_m/fHpPlZLs",
