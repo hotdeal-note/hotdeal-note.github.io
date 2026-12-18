@@ -3598,5 +3598,59 @@
   "lowest_price": 98200,
   "last_price": 98200,
   "observations": 1
+ },
+ "etoland-9669230": {
+  "title": "국산 찹쌀 5kg",
+  "source": "etoland",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "lowest_price": 15580,
+  "last_price": 15580,
+  "observations": 1
+ },
+ "ppomppu-757388": {
+  "title": "크리스마스 과자 선물세트 10종",
+  "source": "ppomppu",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "lowest_price": 9900,
+  "last_price": 9900,
+  "observations": 1
+ },
+ "eomisae-216560482": {
+  "title": "SH-RD 두피 케어 세트 체험딜",
+  "source": "eomisae",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "lowest_price": 3900,
+  "last_price": 3900,
+  "observations": 1
+ },
+ "etoland-9668690": {
+  "title": "선착순특가) 일양약품 눈건강 루테인 골드, 500mg, 30캡슐, 4박스",
+  "source": "etoland",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "lowest_price": 17900,
+  "last_price": 17900,
+  "observations": 1
+ },
+ "ppomppu-757385": {
+  "title": "패밀리데이 오뚜기밥 210g 54개",
+  "source": "ppomppu",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "lowest_price": 35104,
+  "last_price": 35104,
+  "observations": 1
+ },
+ "eomisae-216560228": {
+  "title": "바쏘 올리브유 엑스트라버진 500ml X 2병",
+  "source": "eomisae",
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18",
+  "lowest_price": 13900,
+  "last_price": 13900,
+  "observations": 1
  }
 }
