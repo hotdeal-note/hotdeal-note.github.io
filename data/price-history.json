@@ -3760,5 +3760,59 @@
   "lowest_price": 341000,
   "last_price": 341000,
   "observations": 1
+ },
+ "etoland-9671238": {
+  "title": "헤비 무지 후드 티셔츠 빅사이즈",
+  "source": "etoland",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "lowest_price": 10000,
+  "last_price": 10000,
+  "observations": 1
+ },
+ "ppomppu-757546": {
+  "title": "충전식 손난로 보조배터리 5000mAh",
+  "source": "ppomppu",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "lowest_price": 7900,
+  "last_price": 7900,
+  "observations": 1
+ },
+ "dealbada-573441": {
+  "title": "오프라이스 한촌 사골 양지고기 설렁탕 500g x 5개",
+  "source": "dealbada",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "lowest_price": 12900,
+  "last_price": 12900,
+  "observations": 1
+ },
+ "eomisae-216670135": {
+  "title": "헬스헬퍼 맥스컷 프로 18캡슐",
+  "source": "eomisae",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "lowest_price": 3100,
+  "last_price": 3100,
+  "observations": 1
+ },
+ "etoland-9671210": {
+  "title": "국내산 당일채취 세척 손질 홍합 5kg",
+  "source": "etoland",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "lowest_price": 10400,
+  "last_price": 10400,
+  "observations": 1
+ },
+ "ppomppu-757547": {
+  "title": "(네멤) 대건명가 돼지국밥 630g",
+  "source": "ppomppu",
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19",
+  "lowest_price": 4000,
+  "last_price": 4000,
+  "observations": 1
  }
 }
