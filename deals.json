@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T20:40:00+09:00",
+  "updated_at": "2026-12-19T12:38:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,58 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "pulmuone-natto-30",
+      "title": "풀무원 매일아침 순생나또, 49.5g, 30개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 18900,
+      "original_price": 31900,
+      "discount_rate": 40,
+      "unit_price": "개당 630원 · 100g당 1,273원 (총 1.485kg)",
+      "shipping": "무료배송 · 베스트판매자 (풀무원 공식)",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-19T12:38:00+09:00",
+      "image": "downloads/pulmuone-natto-30.png",
+      "affiliate_url": "https://toss.shopping/_m/jHiwZOMm",
+      "affiliate_label": "토스쇼핑 최저가 보러가기 (수수료 안내 포함)",
+      "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "reasons": [
+        "토스쇼핑 하루특가·선착순특가·지금 30일 내 최저가 18,900원 (정가 31,900원 대비 40% 할인 · 무료배송)",
+        "랭킹박스 49일 추적 역대 최저가 18,900원 타이 (평균 23,933원 대비 21.0%↓ · 최고 24,900원 대비 24.1%↓)",
+        "딜바고 9회 기록 역대 최저가 18,900원 (직전 24,900원 대비 24.1%↓)",
+        "다나와 오픈마켓 동일 30팩(15개x2팩) 최저 22,230원 대비 15.0%↓ · 생산직송 24,930원 대비 24.2%↓",
+        "풀무원 공식 판매처 · 리뷰 1,042건 평점 4.7 · 토스쇼핑 BEST 8위"
+      ],
+      "comparison_points": [
+        "토스쇼핑 하루특가(30개): 18,900원 (무료배송)",
+        "다나와 오픈마켓 최저(30팩): 22,230원 (생산직송 24,930원)",
+        "랭킹박스 49일 평균가: 23,933원 / 최고가: 24,900원"
+      ],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 18900,
+          "note": "토스쇼핑 하루특가·선착순특가 (49일 최저가 타이)"
+        },
+        {
+          "date": "2026-11-09",
+          "price": 24900,
+          "note": "딜바고 직전가"
+        },
+        {
+          "date": "2026-11-06",
+          "price": 21900,
+          "note": "딜바고 기록"
+        },
+        {
+          "date": "2026-11-05",
+          "price": 19900,
+          "note": "딜바고 기록"
+        }
+      ]
+    },
     {
       "id": "konkuk-blackbean-soymilk-16p",
       "title": "건국두유 국산콩 서리태 무첨가 무가당 두유, 190ml, 16팩",
@@ -19,7 +71,7 @@
       "unit_price": "팩당 589원 · 100ml당 310원 (총 3.04L)",
       "shipping": "무료배송 · 베스트판매자",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-18T20:40:00+09:00",
       "image": "downloads/konkuk-blackbean-soymilk-16p.png",
       "affiliate_url": "https://toss.shopping/_m/vCAam7pp",
@@ -60,7 +112,7 @@
       "unit_price": "100g당 1,391원 (총 453g)",
       "shipping": "무료배송",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-18T20:40:00+09:00",
       "image": "downloads/kirkland-salted-butter-453g.png",
       "affiliate_url": "https://toss.shopping/_m/zonRXVCb",
@@ -100,7 +152,7 @@
       "unit_price": "100g당 960원 (총 500g)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-18T17:40:00+09:00",
       "image": "downloads/peeling-fruit-jelly-500g.png",
       "affiliate_url": "https://toss.shopping/_m/BthCCqbj",
@@ -141,7 +193,7 @@
       "unit_price": "개당 815원 (350ml × 20개)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-18T12:40:00+09:00",
       "image": "downloads/barista-lowsugar-latte-20.png",
       "affiliate_url": "https://toss.shopping/_m/P3fGmhEB",
@@ -182,7 +234,7 @@
       "unit_price": "100g당 2,722원 · 박스당 4,900원 (총 60입)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-18T12:40:00+09:00",
       "image": "downloads/oko-wafer-2box.png",
       "affiliate_url": "https://toss.shopping/_m/PWMGXTkf",
