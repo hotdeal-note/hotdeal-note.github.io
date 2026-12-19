@@ -4084,5 +4084,41 @@
   "lowest_price": 59900,
   "last_price": 59900,
   "observations": 1
+ },
+ "etoland-9673623": {
+  "title": "선착순특가) 헬로바이오 프리미엄 효소 with 카무트 브랜드 밀, 3g, 30포, 1박스",
+  "source": "etoland",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "lowest_price": 7800,
+  "last_price": 7800,
+  "observations": 1
+ },
+ "eomisae-216799543": {
+  "title": "한입 삼겹살 500g x 4팩 (2kg)",
+  "source": "eomisae",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "lowest_price": 16960,
+  "last_price": 16960,
+  "observations": 1
+ },
+ "etoland-9673619": {
+  "title": "선착순특가) 루카스나인 시그니처 더블샷라떼 제로슈거, 13.5g, 30개, 1개",
+  "source": "etoland",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "lowest_price": 9900,
+  "last_price": 9900,
+  "observations": 1
+ },
+ "etoland-9673582": {
+  "title": "선착순특가) 더맛 통삼겹살, 2kg, 1개",
+  "source": "etoland",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20",
+  "lowest_price": 20400,
+  "last_price": 20400,
+  "observations": 1
  }
 }
