@@ -4282,5 +4282,59 @@
   "lowest_price": 9400,
   "last_price": 9400,
   "observations": 1
+ },
+ "ppomppu-757834": {
+  "title": "애플워치 울트라3",
+  "source": "ppomppu",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "lowest_price": 671170,
+  "last_price": 671170,
+  "observations": 1
+ },
+ "etoland-9676345": {
+  "title": "노지 시금치 1kg",
+  "source": "etoland",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "lowest_price": 6930,
+  "last_price": 6930,
+  "observations": 1
+ },
+ "dealbada-573462": {
+  "title": "바르온 소갈비탕 600g 4팩",
+  "source": "dealbada",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "lowest_price": 17900,
+  "last_price": 17900,
+  "observations": 1
+ },
+ "eomisae-216922194": {
+  "title": "탱글우드 맥세이프 무선 충전 멀티 스탠드",
+  "source": "eomisae",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "lowest_price": 9900,
+  "last_price": 9900,
+  "observations": 1
+ },
+ "ppomppu-757824": {
+  "title": "데일리원 칼마디 영양제 30정",
+  "source": "ppomppu",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "lowest_price": 3900,
+  "last_price": 3900,
+  "observations": 1
+ },
+ "etoland-9676305": {
+  "title": "베베앙 프리미엄 골드 75gsm 물티슈 70매 20팩",
+  "source": "etoland",
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21",
+  "lowest_price": 17820,
+  "last_price": 17820,
+  "observations": 1
  }
 }
