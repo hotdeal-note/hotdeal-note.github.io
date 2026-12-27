@@ -111,8 +111,13 @@ SOURCE_NAMES = {
     "dealbada": "딜바다 국내핫딜",
     "eomisae": "어미새",
 }
-DUP_WINDOW_DAYS = 3
+DUP_WINDOW_DAYS = 14
 DUP_RATIO = 0.85
+# 핫딜 후보는 며칠 지나면 가격·품절이 바뀌어 발행 후보로 쓸 수 없다.
+# pending 7일 초과는 expired로 내리고, 14일 초과는 후보 파일에서 제거한다.
+# 제거해도 price-history.json의 글 id가 남아 있어 같은 글은 재수집되지 않는다.
+CANDIDATE_EXPIRE_DAYS = 7
+CANDIDATE_DROP_DAYS = 14
 
 
 # ---------------------------------------------------------------------------
@@ -185,11 +190,23 @@ def save_json(path: Path, data: Any) -> None:
     os.replace(temporary, path)
 
 
+ROUNDUP_PATTERNS = (
+    r"best\s*\d+",
+    r"핫딜\s*best",
+    r"모음전",
+    r"(쿠폰|세일|할인|특가)\s*모음",
+    r"모음\s*[｜|]",
+)
+
+
 def excluded_reason(title: str) -> Optional[str]:
     lowered = title.lower()
     for keyword in EXCLUDE_KEYWORDS + EXCLUDE_OVERSEAS + EXCLUDE_NON_PRODUCT:
         if keyword and keyword.lower() in lowered:
             return keyword
+    for pattern in ROUNDUP_PATTERNS:
+        if re.search(pattern, lowered):
+            return "라운드업 글"
     return None
 
 
@@ -239,9 +256,16 @@ TRAILING_BARE_PRICE = re.compile(r"\s*[0-9][0-9,]{2,}\s*원\s*(?:[~/·,]\s*)?(?:
 EFFECTIVE_LABEL = re.compile(r"^[\[\(]?\s*(?:최종할인가|할인가|특가|최저가)\s*[\)\]]?\s*")
 
 
+TITLE_PREFIX_PATTERN = re.compile(
+    r"^\(?\s*(?:선착순특가|하루특가|깜짝특가|한정초특가|신선집중|아빠새)\s*\)\s*"
+)
+
+
 def clean_title(title: str) -> str:
     """몰 이름과 끝의 가격/배송 표기를 떼어 상품명만 남긴다."""
     title = normalize_space(html_mod.unescape(title))
+    title = MALL_PATTERN.sub("", title).strip()
+    title = TITLE_PREFIX_PATTERN.sub("", title).strip()
     title = MALL_PATTERN.sub("", title).strip()
     for _ in range(3):
         stripped = TRAILING_PRICE_BLOCK.sub("", title).strip()
@@ -637,6 +661,34 @@ def recent_candidate_keys(items: List[Dict[str, Any]]) -> List[Tuple[str, str]]:
     return result
 
 
+def expire_candidates(items: List[Dict[str, Any]], moment: Optional[datetime] = None) -> Tuple[List[Dict[str, Any]], int]:
+    """오래된 후보를 만료·제거한다. (남은 후보, 바뀐 건수)"""
+    moment = moment or now_kst()
+    kept: List[Dict[str, Any]] = []
+    changed = 0
+    for item in items:
+        if not isinstance(item, dict):
+            changed += 1
+            continue
+        collected = str(item.get("collected_at") or "")
+        try:
+            seen = datetime.fromisoformat(collected)
+            if seen.tzinfo is None:
+                seen = seen.replace(tzinfo=KST)
+            age_days = (moment - seen).total_seconds() / 86400
+        except ValueError:
+            age_days = 0
+        if age_days > CANDIDATE_DROP_DAYS:
+            changed += 1
+            continue
+        if age_days > CANDIDATE_EXPIRE_DAYS and item.get("status") == "pending":
+            item = dict(item)
+            item["status"] = "expired"
+            changed += 1
+        kept.append(item)
+    return kept, changed
+
+
 def build_candidate(raw: Dict[str, Any], history: Dict[str, Any]) -> Tuple[Optional[Dict[str, Any]], str]:
     # history 는 읽기만 하고, 실제 반영은 선택된 후보만 update_history() 에서 한다.
     title = raw["raw_title"]
@@ -821,6 +873,9 @@ def collect_all(timeout: float) -> List[Dict[str, Any]]:
 
 def run(dry_run: bool = False) -> int:
     data, existing = load_existing()
+    existing, expired_changed = expire_candidates(existing)
+    if expired_changed:
+        log(f"[expire] 오래된 후보 {expired_changed}건 만료·제거")
     history = load_json(HISTORY_PATH, {})
     if not isinstance(history, dict):
         history = {}
@@ -836,7 +891,9 @@ def run(dry_run: bool = False) -> int:
         print("ADDED=0", flush=True)
         return 0
 
+    # 아카이빙·제거된 후보도 price-history에 글 id가 남아 있어 재수집되지 않는다
     known_ids = {str(item.get("id")) for item in existing if isinstance(item, dict)}
+    known_ids.update(str(key) for key in history.keys())
     dup_keys = recent_candidate_keys(existing) + published_keys()
 
     max_new = env_int("MAX_NEW", DEFAULT_MAX_NEW)
@@ -881,7 +938,14 @@ def run(dry_run: bool = False) -> int:
         log(f"  + [{candidate['source']}] {candidate['title'][:60]} · {candidate['price']:,}원")
 
     if not chosen:
-        log("새 후보 없음 — 커밋하지 않습니다.")
+        if expired_changed and not dry_run:
+            data["schema_version"] = data.get("schema_version") or 1
+            data["updated_at"] = iso_now()
+            data["candidates"] = existing
+            save_json(CANDIDATES_PATH, data)
+            log("새 후보는 없지만 만료 정리분은 반영했습니다.")
+        else:
+            log("새 후보 없음 — 커밋하지 않습니다.")
         return 0
 
     if dry_run:
@@ -1027,7 +1091,7 @@ def selftest() -> int:
         eto_ok, why = build_candidate(row, dict())
         check("이토랜드 후보 통과", eto_ok is not None and why == "통과", why)
         if eto_ok:
-            check("이토랜드 상품명", eto_ok["title"].startswith("선착순특가") and eto_ok["price"] == 24270,
+            check("이토랜드 상품명", eto_ok["title"].startswith("퍼니트") and eto_ok["price"] == 24270,
                   eto_ok["title"])
     if len(etoland) > 1:
         no_price, why = build_candidate(etoland[1], dict())
@@ -1058,6 +1122,22 @@ def selftest() -> int:
         short = dict(row, raw_title="[몰] 양말 (3,900원)")
         e_short, why = build_candidate(short, dict())
         check("어미새 짧은 상품명 제외", e_short is None, why)
+
+    check("이토랜드 접두어 제거", clean_title("선착순특가) 외갓집 소갈비탕, 650g, 5개") == "외갓집 소갈비탕, 650g, 5개",
+          clean_title("선착순특가) 외갓집 소갈비탕, 650g, 5개"))
+    check("라운드업 글 제외", excluded_reason("오늘의 토스쇼핑 핫딜 BEST 10 (12월 27일)") == "라운드업 글",
+          str(excluded_reason("오늘의 토스쇼핑 핫딜 BEST 10 (12월 27일)")))
+    check("단일 상품은 라운드업 아님", excluded_reason("외갓집 소갈비탕 650g 5개") is None,
+          str(excluded_reason("외갓집 소갈비탕 650g 5개")))
+    _now = datetime(2026, 12, 28, tzinfo=KST)
+    _kept, _changed = expire_candidates([
+        {"id": "a", "status": "pending", "collected_at": "2026-12-27T20:00:00+09:00"},
+        {"id": "b", "status": "pending", "collected_at": "2026-12-18T20:00:00+09:00"},
+        {"id": "c", "status": "pending", "collected_at": "2026-12-01T20:00:00+09:00"},
+    ], _now)
+    check("오래된 후보 만료·제거",
+          [c["id"] for c in _kept] == ["a", "b"] and _kept[1]["status"] == "expired" and _changed == 2,
+          str(_kept))
 
     sample_candidates = [
         {"source": "ppomppu", "community": {"recommendations": 9, "comments": 0}},

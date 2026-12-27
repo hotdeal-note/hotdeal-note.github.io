@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T12:38:00+09:00",
+  "updated_at": "2026-12-28T01:06:15+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,366 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "oegatjip-galbitang-650g-5",
+      "title": "외갓집 소갈비탕, 650g, 5개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 20990,
+      "unit_price": "개당 4,198원 (650g × 5개)",
+      "shipping": "무료배송 표기",
+      "score": 95,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/n064F9zC",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%99%B8%EA%B0%93%EC%A7%91-%EC%86%8C%EA%B0%88%EB%B9%84%ED%83%95-650g-5%EA%B0%9C-9691834",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 33건 · 댓글 33건",
+        "개당 4,198원 (650g × 5개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 20990,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "pepebruno-avocado-oil-1l",
+      "title": "페페브루노 스페인산 아보카도 오일, 1L, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 15900,
+      "unit_price": "1L 15,900원",
+      "shipping": "무료배송 표기",
+      "score": 92,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/5bidvWhz",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%8E%98%ED%8E%98%EB%B8%8C%EB%A3%A8%EB%85%B8-%EC%8A%A4%ED%8E%98%EC%9D%B8%EC%82%B0-%EC%95%84%EB%B3%B4%EC%B9%B4%EB%8F%84-%EC%98%A4%EC%9D%BC-1l-1%EA%B0%9C-9691822",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 22건 · 댓글 25건",
+        "1L 15,900원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 15900,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "garak-dried-anchovy-1-5kg",
+      "title": "가락시장521 국내산 햇 다시멸치, 주바 국물용, 1.5kg, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 9990,
+      "unit_price": "100g당 666원 (총 1.5kg)",
+      "shipping": "무료배송 표기",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/7vEyTyLa",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EA%B0%80%EB%9D%BD%EC%8B%9C%EC%9E%A5521-%EA%B5%AD%EB%82%B4%EC%82%B0-%ED%96%87-%EB%8B%A4%EC%8B%9C%EB%A9%B8%EC%B9%98-%EC%A3%BC%EB%B0%94-%EA%B5%AD%EB%AC%BC%EC%9A%A9-1-5kg-1%EA%B0%9C-9691730",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 19건 · 댓글 23건",
+        "100g당 666원 (총 1.5kg) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 9990,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "myeongjang-kimchijjigae-10pack",
+      "title": "명장김치찌개 250g 7팩+실비김치찌개 250g 3팩/혼합형/총10팩/매운맛",
+      "mall": "G마켓",
+      "category": "식품",
+      "price": 21170,
+      "unit_price": "팩당 2,117원 (250g × 10팩)",
+      "shipping": "무료배송 표기",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://link.gmarket.co.kr/4fmiFvkfOk",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EB%AA%85%EC%9E%A5%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C-250g-7%ED%8C%A943%EC%8B%A4%EB%B9%84%EA%B9%80%EC%B9%98%EC%B0%8C%EA%B0%9C-250g-3%ED%8C%A9%ED%98%BC%ED%95%A9%ED%98%95%EC%B4%9D10%ED%8C%A9%EB%A7%A4%EC%9A%B4%EB%A7%9B-9691044",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 21건 · 댓글 25건",
+        "팩당 2,117원 (250g × 10팩) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 21170,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "bomnae-chuncheon-dakgalbi-2kg",
+      "title": "봄내푸드 봄내춘천닭갈비 1kg x 2팩",
+      "mall": "G마켓",
+      "category": "식품",
+      "price": 18810,
+      "unit_price": "kg당 9,405원 (1kg × 2팩)",
+      "shipping": "무료배송 표기",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://link.gmarket.co.kr/2Nh3eD7IdO",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EB%B4%84%EB%82%B4%ED%91%B8%EB%93%9C-%EB%B4%84%EB%82%B4%EC%B6%98%EC%B2%9C%EB%8B%AD%EA%B0%88%EB%B9%84-1kg-x-2%ED%8C%A9-9691042",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 21건 · 댓글 25건",
+        "kg당 9,405원 (1kg × 2팩) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 18810,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "rapport-compression-pouch",
+      "title": "랩포트 이불 압축 파우치, 특대형, 그레이, 1개",
+      "mall": "토스쇼핑",
+      "category": "생활",
+      "price": 7400,
+      "unit_price": "특대형 1개 7,400원",
+      "shipping": "무료배송 표기",
+      "score": 81,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/hvlwRsjr",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%9E%A9%ED%8F%AC%ED%8A%B8-%EC%9D%B4%EB%B6%88-%EC%95%95%EC%B6%95-%ED%8C%8C%EC%9A%B0%EC%B9%98-%ED%8A%B9%EB%8C%80%ED%98%95-%EA%B7%B8%EB%A0%88%EC%9D%B4-1%EA%B0%9C-9691779",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 11건 · 댓글 16건",
+        "특대형 1개 7,400원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 7400,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "danpatppang-95g-10",
+      "title": "단팥빵, 95g, 10개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 10900,
+      "unit_price": "개당 1,090원 (95g × 10개)",
+      "shipping": "무료배송 표기",
+      "score": 76,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/X1iqKRF9",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8B%A8%ED%8C%A5%EB%B9%B5-95g-10%EA%B0%9C-9691837",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 6건 · 댓글 9건",
+        "개당 1,090원 (95g × 10개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 10900,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "majang-hanwoo-gukgeori-600g",
+      "title": "마장동 투뿔한우 세절 국거리 600g",
+      "mall": "카카오쇼핑",
+      "category": "식품",
+      "price": 23840,
+      "unit_price": "100g당 3,973원 (총 600g)",
+      "shipping": "무료배송 표기",
+      "score": 70,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://store.kakao.com/gorgeouscow/products/722791893",
+      "affiliate_label": "카카오쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573589&page=1",
+      "source_note": "딜바다 국내핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "딜바다 국내핫딜 조회 1,652회",
+        "100g당 3,973원 (총 600g) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 23840,
+          "note": "딜바다 국내핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "seolhyang-strawberry-600g",
+      "title": "국내산 설향딸기 중과 30~35구 600~700g",
+      "mall": "오늘의집",
+      "category": "식품",
+      "price": 17920,
+      "unit_price": "중과 30~35구 600~700g",
+      "shipping": "무료배송 표기",
+      "score": 70,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://store.ohou.se/goods/4397781",
+      "affiliate_label": "오늘의집에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573573&page=1",
+      "source_note": "딜바다 국내핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "딜바다 국내핫딜 조회 1,458회",
+        "중과 30~35구 600~700g · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 17920,
+          "note": "딜바다 국내핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "pigeon-fabric-softener-2l-2",
+      "title": "피죤 초고농축 섬유유연제 실내건조 MAX 클린데이, 2L, 2개",
+      "mall": "토스쇼핑",
+      "category": "생활",
+      "price": 12900,
+      "unit_price": "L당 3,225원 (2L × 2개)",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/tDgA4PRA",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%94%BC%EC%A3%A4-%EC%B4%88%EA%B3%A0%EB%86%8D%EC%B6%95-%EC%84%AC%EC%9C%A0%EC%9C%A0%EC%97%B0%EC%A0%9C-%EC%8B%A4%EB%82%B4%EA%B1%B4%EC%A1%B0-max-%ED%81%B4%EB%A6%B0%EB%8D%B0%EC%9D%B4-2l-2%EA%B0%9C-9689145",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 16건 · 댓글 19건",
+        "L당 3,225원 (2L × 2개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 12900,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "cheongnyeon-ttokbang-chalttok-2kg",
+      "title": "청년떡방 쫀득 영양찰떡, 2kg, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 18500,
+      "unit_price": "100g당 925원 (총 2kg)",
+      "shipping": "무료배송 표기",
+      "score": 95,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/TqgZMUEi",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%B2%AD%EB%85%84%EB%96%A1%EB%B0%A9-%EC%AB%80%EB%93%9D-%EC%98%81%EC%96%91%EC%B0%B0%EB%96%A1-2kg-1%EA%B0%9C-9689142",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 25건 · 댓글 31건",
+        "100g당 925원 (총 2kg) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 18500,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "okcheon-yujeongran-60",
+      "title": "옥천농장 난각번호 1번란 유정란, 60구, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품",
+      "price": 25940,
+      "unit_price": "개당 432원 (60구)",
+      "shipping": "무료배송 표기",
+      "score": 95,
+      "status": "active",
+      "published_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T01:06:15+09:00",
+      "affiliate_url": "https://toss.shopping/_m/3p5gnTGy",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_status": "pending_replacement",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%98%A5%EC%B2%9C%EB%86%8D%EC%9E%A5-%EB%82%9C%EA%B0%81%EB%B2%88%ED%98%B8-1%EB%B2%88%EB%9E%80-%EC%9C%A0%EC%A0%95%EB%9E%80-60%EA%B5%AC-1%EA%B0%9C-9689119",
+      "source_note": "이토랜드 핫딜 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 25건 · 댓글 30건",
+        "개당 432원 (60구) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 25940,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
     {
       "id": "pulmuone-natto-30",
       "title": "풀무원 매일아침 순생나또, 49.5g, 30개",
@@ -19,7 +379,7 @@
       "unit_price": "개당 630원 · 100g당 1,273원 (총 1.485kg)",
       "shipping": "무료배송 · 베스트판매자 (풀무원 공식)",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-19T12:38:00+09:00",
       "image": "downloads/pulmuone-natto-30.png",
       "affiliate_url": "https://toss.shopping/_m/jHiwZOMm",
@@ -58,7 +418,9 @@
           "price": 19900,
           "note": "딜바고 기록"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "konkuk-blackbean-soymilk-16p",
@@ -1267,7 +1629,7 @@
       "unit_price": "개당 350원 · 100ml당 184원 (총 48개 / 9.12L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T17:35:00+09:00",
       "image": "downloads/yonsei-calmadi-soymilk-48.png",
       "affiliate_url": "https://toss.shopping/_m/dSltO855",
@@ -1291,7 +1653,9 @@
           "price": 16810,
           "note": "토스쇼핑 하루특가 최저가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "sariwon-bulgogi-2",
@@ -1304,7 +1668,7 @@
       "unit_price": "팩당 4,950원 · 100g당 990원 (총 1kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T12:35:00+09:00",
       "image": "downloads/sariwon-bulgogi-2.png",
       "affiliate_url": "https://toss.shopping/_m/rFVs0JtB",
@@ -1344,7 +1708,9 @@
           "price": 9900,
           "note": "토스쇼핑 선착순특가·역대 최저가 경신(100g당 990원)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "yuhanrox-bathroom-4",
@@ -1357,7 +1723,7 @@
       "unit_price": "개당 3,025원 · 100ml당 336원 (총 3.6L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T12:35:00+09:00",
       "image": "downloads/yuhanrox-bathroom-4.png",
       "affiliate_url": "https://toss.shopping/_m/RyBhw7fA",
@@ -1397,7 +1763,9 @@
           "price": 12100,
           "note": "토스쇼핑 선착순특가·30일 내 최저가(개당 3,025원)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "chefchoice-donggeurangttaeng-2kg",
@@ -1410,7 +1778,7 @@
       "unit_price": "100g당 695원 (총 2kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-13T12:35:00+09:00",
       "image": "downloads/chefchoice-donggeurangttaeng-2kg.png",
       "affiliate_url": "https://toss.shopping/_m/52dqPTOv",
@@ -1450,7 +1818,9 @@
           "price": 13900,
           "note": "토스쇼핑 하루특가·역대 최저가 경신(100g당 695원)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "dunkin-zero-icetea-12",
@@ -1463,7 +1833,7 @@
       "unit_price": "병당 722원 · 100ml당 144원 (총 6L)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T20:40:00+09:00",
       "image": "downloads/dunkin-zero-icetea-12.png",
       "affiliate_url": "https://toss.shopping/_m/xAiwD8Qg",
@@ -1503,7 +1873,9 @@
           "price": 8660,
           "note": "토스쇼핑 하루특가·30일 내 최저가(병당 722원)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "zigbee-toothpaste-4",
@@ -1516,7 +1888,7 @@
       "unit_price": "개당 2,035원 · 100g당 1,739원 (총 468g)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T20:40:00+09:00",
       "image": "downloads/zigbee-toothpaste-4.png",
       "affiliate_url": "https://toss.shopping/_m/1d0eh233",
@@ -1556,7 +1928,9 @@
           "price": 8140,
           "note": "토스쇼핑 하루특가·64일 역대 최저가 타이"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "ottogi-rice-150g-30",
@@ -1569,7 +1943,7 @@
       "unit_price": "개당 730원 · 100g당 487원 (총 4.5kg)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T17:40:00+09:00",
       "image": "downloads/ottogi-rice-150g-30.png",
       "affiliate_url": "https://toss.shopping/_m/5jxMadfl",
@@ -1619,7 +1993,9 @@
           "price": 21900,
           "note": "오늘 하루특가 · 최저가 경신"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "flocalm-diffuser-bombshell-2",
@@ -1632,7 +2008,7 @@
       "unit_price": "개당 5,450원 · 100ml당 1,050원 (총 1,038ml)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T17:40:00+09:00",
       "image": "downloads/flocalm-diffuser-bombshell-2.png",
       "affiliate_url": "https://toss.shopping/_m/3OxQGl1f",
@@ -1692,7 +2068,9 @@
           "price": 10900,
           "note": "오늘 하루특가 · 역대 최저가 경신"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "stainless-hybrid-board",
@@ -1705,7 +2083,7 @@
       "unit_price": "개당 9,890원 (양면 하이브리드)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T17:40:00+09:00",
       "image": "downloads/stainless-hybrid-board.png",
       "affiliate_url": "https://toss.shopping/_m/PbuNr7ky",
@@ -1745,7 +2123,9 @@
           "price": 9890,
           "note": "오늘 하루특가 · 최저가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "kona-mild-roast-100",
@@ -1758,7 +2138,7 @@
       "unit_price": "개당 88원 · 100g당 9,722원 (총 100개입)",
       "shipping": "무료배송 · 내일도착 · 늦으면보상",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T12:42:00+09:00",
       "image": "downloads/kona-mild-roast-100.png",
       "affiliate_url": "https://toss.shopping/_m/zAd1D8gj",
@@ -1790,7 +2170,9 @@
           "price": 8750,
           "note": "토스쇼핑 하루특가 (역대 최저가 경신)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "wonkimchi-chonggak-5kg",
@@ -1803,7 +2185,7 @@
       "unit_price": "100g당 247원 · 1kg당 2,474원 (총 5kg)",
       "shipping": "무료배송 · 베스트판매자",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-12T12:42:00+09:00",
       "image": "downloads/wonkimchi-chonggak-5kg.png",
       "affiliate_url": "https://toss.shopping/_m/Pd8fcgM1",
@@ -1835,7 +2217,9 @@
           "price": 12370,
           "note": "토스쇼핑 지금 30일 내 최저가 (역대 최저가 경신)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "br-strawberry-milk-24",
@@ -1943,7 +2327,7 @@
       "unit_price": "개당 1,308원 · 100ml당 131원 (총 12L)",
       "shipping": "무료배송 · 베스트판매자",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-11T20:38:00+09:00",
       "image": "downloads/mlekovita-milk-1l-12.png",
       "affiliate_url": "https://toss.shopping/_m/rW9jwwUs",
@@ -1975,7 +2359,9 @@
           "price": 15696,
           "note": "토스쇼핑 지금 30일 내 최저가 (역대 최저가 경신)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "gangwon-dubaek-potato-3kg",
@@ -2332,7 +2718,7 @@
       "unit_price": "100g당 598원 (1kg)",
       "shipping": "무료배송 · 내일출발 · 최저가보상",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-10T17:42:00+09:00",
       "image": "downloads/foodathome-minced-garlic-1kg.png",
       "affiliate_url": "https://toss.shopping/_m/jc7U3kW8",
@@ -2364,7 +2750,9 @@
           "price": 5980,
           "note": "토스쇼핑 최저가보상 유지 (BEST 7위)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "sparkle-water-2l-18",
@@ -3312,7 +3700,7 @@
       "title": "소싱 제로 신발 건조기 DSHJ-S-1904 265g, 애쉬",
       "category": "생활/계절",
       "mall": "쿠팡",
-      "status": "active",
+      "status": "ended",
       "current_price": 22370,
       "original_price": 35900,
       "discount_rate": 37,
@@ -3347,7 +3735,9 @@
         }
       ],
       "published_at": "2026-12-06T19:35:00+09:00",
-      "source_url": "https://www.coupang.com/vp/products/1662710143?itemId=2832979884&vendorItemId=83713255515"
+      "source_url": "https://www.coupang.com/vp/products/1662710143?itemId=2832979884&vendorItemId=83713255515",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "aspasia-pdrn-mist-2",
@@ -3599,7 +3989,7 @@
       "discount_rate": 84,
       "unit_price": "개당 9,800원",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "shipping": "판매자로켓 무료배송",
       "rating": 4.7,
       "review_count": 2081,
@@ -3624,7 +4014,9 @@
         }
       ],
       "published_at": "2026-12-05T19:37:00+09:00",
-      "updated_at": "2026-12-05T19:37:00+09:00"
+      "updated_at": "2026-12-05T19:37:00+09:00",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "kkuliguma-mini-yakgwa-1kg",
@@ -3938,8 +4330,8 @@
       "affiliate_label": "쿠팡에서 보기",
       "image": "./downloads/oa-dualmist-hm048.jpg",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-04 19:38",
+      "status": "ended",
+      "updated_at": "2026-12-04T19:38:00+09:00",
       "reasons": [
         "누적 상품평 13,099건(4.5점) 검증된 6년 롱셀러 무선 탁상 가습기",
         "3,600mAh 배터리(싱글 10시간·듀얼 5시간)로 선 없이 침대·책상·차량 이동 가능",
@@ -3978,7 +4370,9 @@
           "price": 25740,
           "note": "쿠팡 41% 할인"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "g7-pure-black-200",
@@ -4001,7 +4395,7 @@
       "image": "./downloads/g7-pure-black-200.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 17:40",
+      "updated_at": "2026-12-04T17:40:00+09:00",
       "reasons": [
         "쿠팡 동일 상품 35,050원 대비 8,150원(23.3%) 저렴",
         "90일 평균 33,874원·90일 최저 28,940원 하회 · 30일 내 최저가",
@@ -4068,7 +4462,7 @@
       "image": "./downloads/sparkle-water-500ml-40.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 17:40",
+      "updated_at": "2026-12-04T17:40:00+09:00",
       "reasons": [
         "직전 특가 6,890원 대비 530원 추가 하락(11월 이후 근 한 달 최저가)",
         "에누리 최저(배송비 포함 9,790원) 대비 35.0%↓ · 살림시세 21일 평균 7,883원 대비 19.3%↓",
@@ -4135,7 +4529,7 @@
       "image": "./downloads/pepebruno-olive-oil-2l.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "쿠팡 동일 상품 33,580원 대비 10,680원(31.8%) 저렴",
         "딜바고 11회·골드박스 투데이 23일·랭킹박스 64일 추적 역대 최저가(기존 최저 23,860~25,500원) 경신",
@@ -4202,7 +4596,7 @@
       "image": "./downloads/baskin-cottoncandy-milk-24.png",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "딜바고 8회·랭킹박스 27일·두더지 평균 12,636원 대비 24.8%↓",
         "직전 특가 10,900원 대비 1,400원 추가 하락한 역대 최저가",
@@ -4269,7 +4663,7 @@
       "image": "./downloads/clear-facial-tissue-6.jpg",
       "disclosure": "토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "살림시세 15일 평균 8,336원 대비 17.2%↓ · 직전 7,500원 대비 600원↓",
         "300매 대용량 6개입 기준 역대 최저가 경신",
@@ -4336,7 +4730,7 @@
       "image": "downloads/donggubat-shampoo-bar-4.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "쿠팡 현재가 18,890원 · 폴센트 역대 최저가 17,010원 대비 30.0% 저렴(개당 2,975원)",
         "직전 토스 특가(15,900~16,900원) 대비 25% 이상 추가 하락한 선착순특가",
@@ -4394,7 +4788,7 @@
       "image": "downloads/jeju-pork-bulgogi-2400g.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "딜바고 6회 관측 역대 최저가 15,060원 경신(직전 17,000원 · 최고 18,900원)",
         "11번가 등 타몰 동일 구성(18,990원) 대비 20.7% 저렴한 100g당 628원",
@@ -4447,8 +4841,8 @@
       "affiliate_label": "쿠팡에서 보기 (29,900원)",
       "image": "downloads/priom-food-warmer-gray.jpg",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 19:36",
+      "status": "ended",
+      "updated_at": "2026-12-03T19:36:00+09:00",
       "reasons": [
         "정가 59,000원 대비 49% 할인된 29,900원 · 무료배송",
         "상품평 1,606건 평점 5.0 · 250W · KC인증(XU070494-24004) · 저온/고온 2단 + 잠금 기능",
@@ -4472,7 +4866,9 @@
           "price": 29900,
           "note": "쿠팡 29,900원 (별점 5.0 · 리뷰 1,606건)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "haengundream-tissue-30",
@@ -4495,7 +4891,7 @@
       "image": "downloads/haengundream-tissue-30.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "타몰(숨 공식판매처 9,900원 등 5곳) 최저가 대비 23.8%(2,360원) 저렴한 7,540원",
         "랭킹박스 41일·딜바고 11회 관측 역대 최저가 7,540원 경신 (직전 8,900원대 대비 하락)",
@@ -4546,8 +4942,8 @@
       "affiliate_label": "쿠팡에서 보기 (11,100원)",
       "image": "downloads/dewytree-cleansing-milk-400.jpg",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 17:42",
+      "status": "ended",
+      "updated_at": "2026-12-03T17:42:00+09:00",
       "reasons": [
         "일반판매가 12,760원·자사몰 정가 38,000원 대비 와우 할인가 11,100원",
         "폴센트 역대 최저 11,900원(품절)~15,430원 · 로우차트 2개 개당 13,630원 대비 역대 최저가 경신",
@@ -4576,7 +4972,9 @@
           "price": 11100,
           "note": "쿠팡 골드박스 와우 할인가 11,100원 (역대 최저가 경신)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "physiogel-cica-cream-2",
@@ -4598,8 +4996,8 @@
       "affiliate_label": "쿠팡에서 보기 (21,800원)",
       "image": "downloads/physiogel-cica-cream-2.png",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-03 17:42",
+      "status": "ended",
+      "updated_at": "2026-12-03T17:42:00+09:00",
       "reasons": [
         "일반판매가 23,900원 대비 와우 할인가 21,800원 (개당 10,900원)",
         "다사자 최근 평균가 26,372원 대비 17.3%(4,572원) 저렴 · 폴센트 역대급 최저가 타이",
@@ -4628,7 +5026,9 @@
           "price": 21800,
           "note": "쿠팡 골드박스 와우 할인가 21,800원 (60% 판매)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "rivens-wipes-10",
@@ -4651,7 +5051,7 @@
       "image": "downloads/rivens-wipes-10.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-03 17:42",
+      "updated_at": "2026-12-03T17:42:00+09:00",
       "reasons": [
         "살림시세 15일 평균가 11,486원 대비 2,686원(23.4%) 저렴한 역대 최저가 8,800원",
         "토스쇼핑 직전 특가 10,800원 대비 2,000원(18.5%) 추가 하락 (1팩당 880원)",
@@ -4708,7 +5108,7 @@
       "image": "downloads/woongjin-victoria-40.jpg",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "에누리 동일 40개 최저가 19,000원 대비 4,100원(21.6%) 저렴한 14,900원 (병당 373원)",
         "딜바고 관측 역대 최저가 14,900원 타이 (직전 16,400원 대비 9.1%↓)",
@@ -4765,7 +5165,7 @@
       "image": "downloads/bera-kitchen-towel-18.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-04 12:40",
+      "updated_at": "2026-12-04T12:40:00+09:00",
       "reasons": [
         "살림시세 평균가 14,071원 대비 3,171원(22.5%) 저렴한 10,900원 (팩당 606원)",
         "토스 직전 판매가 12,390원 대비 1,490원(12.0%) 추가 하락 (역대 최저 9,690원 근접)",
@@ -4821,8 +5221,8 @@
       "affiliate_label": "쿠팡에서 보기 (15,800원)",
       "image": "downloads/heartpocket-warmer.png",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-02 19:35",
+      "status": "ended",
+      "updated_at": "2026-12-02T19:35:00+09:00",
       "reasons": [
         "10~15분 충전으로 50~60℃ 온기를 2시간 이상 유지하는 무선 충전식 온수찜질기 (앞 손주머니 포켓형)",
         "상품평 2,364건(최고 82% · 좋음 12%, 2,000명 이상 만족) · 한 달간 1,000명 이상 구매",
@@ -4846,7 +5246,9 @@
           "price": 15800,
           "note": "쿠팡 일반판매가 15,800원 (계절·트렌드 꿀템 등록)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "itsme-pure-pad-96",
@@ -4869,7 +5271,7 @@
       "image": "downloads/itsme-pure-pad-96.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-03 12:40",
+      "updated_at": "2026-12-03T12:40:00+09:00",
       "reasons": [
         "에누리 동일 구성(잇츠미 퓨어 중형 12개×8팩 96매) 최저가 12,720원 대비 4,470원(35.1%) 저렴한 8,250원",
         "홈앤쇼핑 15,900원 · 패션플러스 15,100원 · 오늘의집 22,900원 대비 압도적 최저가 (1인 3세트 제한)",
@@ -4921,7 +5323,7 @@
       "image": "downloads/everywater-500ml-20.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-03 12:40",
+      "updated_at": "2026-12-03T12:40:00+09:00",
       "reasons": [
         "랭킹박스 28일 추적 역대 최저가 3,680원 경신 (평균 4,351원 대비 15.4%↓ · 최고 4,445원 대비 17.2%↓)",
         "오늘의집 동일 500ml 20병 4,780원 대비 23.0% 저렴 (G마켓·11번가 80병 20병 환산가 4,353~4,373원 대비 15.6%↓)",
@@ -4973,7 +5375,7 @@
       "image": "downloads/jangne-perilla-oil-2.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-03 12:40",
+      "updated_at": "2026-12-03T12:40:00+09:00",
       "reasons": [
         "에누리 동일 350ml 2개 최저가 28,800원 대비 60.1% 저렴한 11,500원",
         "딜바고 9회 · 랭킹박스 30일 추적 역대 최저가 11,500원 경신 (직전 13,200원 대비 12.9%↓ · 평균 14,363원 대비 19.9%↓)",
@@ -5025,7 +5427,7 @@
       "image": "downloads/jangin-kimchi-10kg.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-03 12:40",
+      "updated_at": "2026-12-03T12:40:00+09:00",
       "reasons": [
         "딜바고 17회 · 랭킹박스 72일 · 오늘의득템 108일 추적 역대 최저가 25,080원 경신",
         "직전가 27,450원 대비 8.6%↓ · 평균 30,903원 대비 18.8%↓ · 최고 32,900원 대비 23.8%↓",
@@ -5077,7 +5479,7 @@
       "image": "downloads/mccol-zero-30.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-03 12:40",
+      "updated_at": "2026-12-03T12:40:00+09:00",
       "reasons": [
         "직전가 10,900원 대비 3,000원(27.5%)↓ · 살림시세 평균 10,043원 대비 21.3%↓ · 최고 16,900원 대비 53.3%↓",
         "토스쇼핑 BEST 1위 · 30일 내 최저가 7,900원 (캔당 263원)",
@@ -5128,8 +5530,8 @@
       "affiliate_label": "롯데하이마트에서 보기 (52,900원)",
       "image": null,
       "disclosure": "이 페이지의 구매 링크는 제휴 활동의 일환으로, 판매 발생 시 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-02 03:55",
+      "status": "ended",
+      "updated_at": "2026-12-02T03:55:00+09:00",
       "reasons": [
         "20,000mAh·최대 87W 출력 · C타입 케이블 일체형이라 노트북도 충전",
         "정가 99,000원 → 52,900원(46%↓), 에누리·공홈 최저 74,900원보다 22,000원 저렴",
@@ -5164,7 +5566,9 @@
           "note": "롯데하이마트 판매가 52,900원 (한정특가)"
         }
       ],
-      "source_note": "2026-12-02 03:47 KST 상품 페이지에서 판매가 52,900원·판매중 확인. 커뮤니티 문구의 43,610원은 카드 즉시할인 중복 적용가입니다."
+      "source_note": "2026-12-02 03:47 KST 상품 페이지에서 판매가 52,900원·판매중 확인. 커뮤니티 문구의 43,610원은 카드 즉시할인 중복 적용가입니다.",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "ferrero-rocher-collection-t24",
@@ -5186,8 +5590,8 @@
       "affiliate_label": "네이버 매일유업 직영스토어에서 보기 (20,900원)",
       "image": null,
       "disclosure": "이 페이지의 구매 링크는 제휴 활동의 일환으로, 판매 발생 시 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-02 03:55",
+      "status": "ended",
+      "updated_at": "2026-12-02T03:55:00+09:00",
       "reasons": [
         "정가 31,100원 → 20,900원(32%↓) · 무료배송·내일 도착",
         "스노우볼 + 오리진T2 증정 유지 · 선물용 쇼핑백 포함",
@@ -5217,7 +5621,9 @@
           "note": "네이버 매일유업 직영스토어 판매가 20,900원"
         }
       ],
-      "source_note": "2026-12-02 03:49 KST 상품 페이지에서 20,900원·멤버십쿠폰가 17,860원 확인. 커뮤니티 원문의 16,050원은 20% 페스타 쿠폰 조건이라 현재 재현되지 않습니다."
+      "source_note": "2026-12-02 03:49 KST 상품 페이지에서 20,900원·멤버십쿠폰가 17,860원 확인. 커뮤니티 원문의 16,050원은 20% 페스타 쿠폰 조건이라 현재 재현되지 않습니다.",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "hanmi-soy-milk-32",
@@ -5240,7 +5646,7 @@
       "image": "downloads/hanmi-soy-milk-32.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "다나와 동일 190ml 32개 최저가 15,020원(100ml당 247원) 대비 4,040원(26.9%) 저렴한 10,980원",
         "딜바고 관측 역대 최저가 10,980원 경신 (직전 11,800원 대비 6.9%↓ · 최고 13,600원 대비 19.3%↓)",
@@ -5296,8 +5702,8 @@
       "affiliate_label": "쿠팡에서 보기 (14,600원)",
       "image": "downloads/ecowide-window-seal.png",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-01 19:35",
+      "status": "ended",
+      "updated_at": "2026-12-01T19:35:00+09:00",
       "reasons": [
         "접착식 테이프 없이 창틀 레일에 끼우기만 해 자국·끈끈이 걱정 없는 무접착 문풍지",
         "끼운 상태에서도 창문을 그대로 여닫을 수 있고 고탄성 EVA 소재로 외풍·소음 차단에 활용",
@@ -5326,7 +5732,9 @@
           "price": 14600,
           "note": "쿠팡 로켓배송 일반할인가 14,600원 (63% 할인 · 4개입)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "ozland-potato-stick-18",
@@ -5349,7 +5757,7 @@
       "image": "downloads/ozland-potato-stick-18.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · BEST 1위 · 지금 30일 내 최저가 6,900원 (무료배송 · 내일도착 · 봉당 383원)",
         "딜바고 19회 관측 역대 최저가 6,900원 · 직전가(8,500원) 대비 18.8%↓ · 최고가(11,900원) 대비 42.0%↓",
@@ -5411,7 +5819,7 @@
       "image": "downloads/kkuldwaeji-samgyeopsal-3kg.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "토스쇼핑 하루특가 · BEST 2위 · 지금 30일 내 최저가 23,900원 (무료배송 · 100g당 797원)",
         "딜바고 17회·랭킹박스 19일 관측 역대 최저가 23,900원 (직전가 27,454원 대비 12.9%↓)",
@@ -5473,7 +5881,7 @@
       "image": "downloads/sosorak-tonkatsu-5.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · BEST 7위 · 지금 30일 내 최저가 7,900원 (무료배송 · 내일도착 · 개당 1,580원)",
         "골드박스투데이·랭킹박스 49일 추적 역대 최저가 7,900원 (직전가 8,900원 대비 11.2%↓)",
@@ -5535,7 +5943,7 @@
       "image": "downloads/sparkle-water-1l-36.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · 지금 30일 내 최저가 10,300원 (무료배송 · 오늘출발 · 1L당 286원)",
         "에누리 최저가(9,280원+배송비 3,000원=12,280원) 대비 16.1%↓, 쿠팡(13,850원) 대비 25.6%↓",
@@ -5597,7 +6005,7 @@
       "image": "downloads/eisenach-cutting-board.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · 지금 30일 내 최저가 9,110원 (무료배송 · 오늘출발)",
         "평소 시세(14,900원) 대비 38.9%↓ · 직전 토스 특가(10,930원) 대비 16.7%↓",
@@ -5654,7 +6062,7 @@
       "image": "downloads/ugly-mozzarella-800g.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-12-02 12:38",
+      "updated_at": "2026-12-02T12:38:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · 지금 30일 내 최저가 11,150원 (무료배송 · 내일도착 · 늦으면보상)",
         "평균 시세(14,068원) 대비 20.7%↓ · 직전 특가(13,300원) 대비 16.2%↓",
@@ -5710,8 +6118,8 @@
       "affiliate_label": "쿠팡에서 보기 (39,720원)",
       "image": "downloads/airbona-partition-heater.png",
       "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-      "status": "active",
-      "updated_at": "2026-12-01 11:36",
+      "status": "ended",
+      "updated_at": "2026-12-01T11:36:00+09:00",
       "reasons": [
         "165W 저전력 · 무풍·무소음 복사열 방식으로 건조함 없이 책상 밑 보온",
         "전용 무릎담요 포함 · 3단 온도 조절·타이머·45도 전도 자동 전원 차단",
@@ -5735,7 +6143,9 @@
           "price": 39720,
           "note": "쿠팡 일반판매가 39,720원 (무료배송)"
         }
-      ]
+      ],
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "kitchen-towel-9",
@@ -5758,7 +6168,7 @@
       "image": "downloads/kitchen-towel-9.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-11-30 17:34",
+      "updated_at": "2026-11-30T17:34:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · 인기 급상승 1위 7,420원 (무료배송 · 내일도착 · 늦으면보상)",
         "프라이스토리·코니허브 100일 추적 최저가 9,900원 대비 2,480원(25.1%) 더 저렴",
@@ -5815,7 +6225,7 @@
       "image": "downloads/johnsonville-budae-2.png",
       "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
       "status": "ended",
-      "updated_at": "2026-11-30 17:34",
+      "updated_at": "2026-11-30T17:34:00+09:00",
       "reasons": [
         "토스쇼핑 선착순특가 · BEST 14위 14,007원 (965g 2팩 + 라면사리 2팩 · 무료배송)",
         "폴센트 동일 965g 2팩 현재가 19,650원 대비 28.7% 저렴 · 기존 최저 17,350원 경신",
@@ -5868,7 +6278,7 @@
       "official_low": null,
       "danawa_low": null,
       "avg_30d": null,
-      "updated_at": "2026-11-29 11:10",
+      "updated_at": "2026-11-29T11:10:00+09:00",
       "source_note": "뽐뿌 11/29 00:10 · 조회 12,471 · G마켓 판매자 보니버스",
       "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=4530871084",
       "affiliate_label": "G마켓에서 보기",
@@ -5901,9 +6311,11 @@
           "note": "G마켓 쿠폰 적용가 (2개)"
         }
       ],
-      "posted_at": "2026-11-29",
-      "status": "active",
-      "current_price": 14900
+      "posted_at": "2026-11-29T00:00:00+09:00",
+      "status": "ended",
+      "current_price": 14900,
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "domestic-anchovy-1-5kg",
@@ -5922,7 +6334,7 @@
       "official_low": null,
       "danawa_low": null,
       "avg_30d": null,
-      "updated_at": "2026-11-29 11:10",
+      "updated_at": "2026-11-29T11:10:00+09:00",
       "source_note": "이토랜드 11/28 09:06 · 추천 36·댓글 49 · G마켓 판매자 (주)광천김",
       "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=1963338829",
       "affiliate_label": "G마켓에서 보기",
@@ -5955,9 +6367,11 @@
           "note": "지마켓 할인가 (무료배송)"
         }
       ],
-      "posted_at": "2026-11-28",
-      "status": "active",
-      "current_price": 10910
+      "posted_at": "2026-11-28T00:00:00+09:00",
+      "status": "ended",
+      "current_price": 10910,
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "meatfortable-bossam-pork-2kg",
@@ -5976,7 +6390,7 @@
       "official_low": null,
       "danawa_low": null,
       "avg_30d": null,
-      "updated_at": "2026-11-29 11:10",
+      "updated_at": "2026-11-29T11:10:00+09:00",
       "source_note": "이토랜드 11/29 00:46 · 추천 22·댓글 33 · 네이버 브랜드스토어",
       "affiliate_url": "https://m.brand.naver.com/meatfortable/products/5062796900",
       "affiliate_label": "네이버 브랜드스토어에서 보기",
@@ -6009,9 +6423,11 @@
           "note": "김장대전 쿠폰 적용가"
         }
       ],
-      "posted_at": "2026-11-29",
-      "status": "active",
-      "current_price": 15920
+      "posted_at": "2026-11-29T00:00:00+09:00",
+      "status": "ended",
+      "current_price": 15920,
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "dunkin-mini-glazed-30",
@@ -6030,7 +6446,7 @@
       "official_low": null,
       "danawa_low": null,
       "avg_30d": null,
-      "updated_at": "2026-11-29 11:10",
+      "updated_at": "2026-11-29T11:10:00+09:00",
       "source_note": "뽐뿌 11/29 00:10 · 조회 4,835 · 토스쇼핑 판매자 비알코리아",
       "affiliate_url": "https://toss.shopping/t/2174124499",
       "affiliate_label": "토스쇼핑에서 보기",
@@ -6063,9 +6479,11 @@
           "note": "토스쇼핑 선착순특가"
         }
       ],
-      "posted_at": "2026-11-29",
-      "status": "active",
-      "current_price": 8900
+      "posted_at": "2026-11-29T00:00:00+09:00",
+      "status": "ended",
+      "current_price": 8900,
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "jurom-magnetic-holder",
@@ -6087,7 +6505,7 @@
       "discount_pct": null,
       "discount_ref": "쿠팡 일반판매가 6,300원 (1세트 6개입)",
       "discount_vs_avg_pct": null,
-      "updated_at": "2026-11-28",
+      "updated_at": "2026-11-28T00:00:00+09:00",
       "source_note": "쿠팡(2026.11.28 11:32 확인). 일반판매가 6,300원(와우 무료배송·내일 도착), 상품평 1,547건(최고 86%·좋음 8%, 1,000명 이상 만족), 접착스티커 기본 포함.",
       "affiliate_url": "https://link.coupang.com/a/i2kSTz6n0u",
       "affiliate_label": "쿠팡에서 보기",
@@ -6114,7 +6532,10 @@
         }
       ],
       "current_price": 6300,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "hululu-heated-deskmat",
@@ -6136,7 +6557,7 @@
       "discount_pct": 26,
       "discount_ref": "정가 38,800원 → 쿠팡 일반할인가 28,610원",
       "discount_vs_avg_pct": null,
-      "updated_at": "2026-11-27",
+      "updated_at": "2026-11-27T00:00:00+09:00",
       "source_note": "쿠팡(2026.11.27 11:32 확인). 일반할인가 28,610원(무료배송), 상품평 686건(최고 95%·좋음 2%, 600명 이상 만족), KC인증 SU072723-21002B.",
       "affiliate_url": "https://link.coupang.com/a/i0F0chyoua",
       "affiliate_label": "쿠팡에서 보기",
@@ -6163,7 +6584,10 @@
         }
       ],
       "current_price": 28610,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "shokz-openrun-pro2-s820",
@@ -6185,7 +6609,7 @@
       "discount_pct": 44,
       "discount_ref": "정가 249,000원 → 쿠팡 골드박스 로켓직구 일반할인가 139,000원(관부가세 포함)",
       "discount_vs_avg_pct": 19,
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-11-26T00:00:00+09:00",
       "source_note": "쿠팡 골드박스(2026.11.26 20:33 확인). 로켓직구 블랙-BK 139,000원(관부가세 포함·무료배송, 82% 판매됨), 상품평 1,377건(1,000명+ 만족).",
       "affiliate_url": "https://link.coupang.com/a/iZDGR24Glw",
       "affiliate_label": "쿠팡 골드박스",
@@ -6220,7 +6644,10 @@
         }
       ],
       "current_price": 139000,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "belkin-wiz052kr-3in1",
@@ -6242,7 +6669,7 @@
       "discount_pct": 44,
       "discount_ref": "정가",
       "discount_vs_avg_pct": 16,
-      "updated_at": "2026-11-19",
+      "updated_at": "2026-11-19T00:00:00+09:00",
       "source_note": "네이버 벨킨 공식 브랜드스토어 상품 페이지 직접 확인 (2026.11.19 20:31). 프라이스토리 30일 평균 63,533원·추적 최저 54,900원 / 에누리 타몰 최저 62,000원",
       "affiliate_url": "https://naver.me/xcg3VeyH",
       "affiliate_label": "네이버 쇼핑 커넥트",
@@ -6282,9 +6709,11 @@
       "threads_reply_url": "https://www.threads.com/@ilililssss/post/Df6_AeQAWKw",
       "site_url": "https://hotdeal-note.github.io/?id=belkin-wiz052kr-3in1",
       "image_path": "downloads/belkin-wiz052kr.png",
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-11-19T20:38:00+09:00",
-      "current_price": 54900
+      "current_price": 54900,
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "발행 후 7일 경과로 가격 재확인 불가"
     },
     {
       "id": "duplex-mini-heater-dp-ak15fh",
@@ -6305,7 +6734,7 @@
       "danawa_low": 37900,
       "discount_pct": 80,
       "discount_ref": "정가",
-      "updated_at": "2026-11-19",
+      "updated_at": "2026-11-19T00:00:00+09:00",
       "source_note": "쿠팡 상품 페이지 직접 확인 (2026.11.19 14:29). 타몰 최저는 오피스디포 34,900원+배송비 3,000원=37,900원, 기존 골드박스 최저 와우가 26,800원(10/27)",
       "affiliate_url": "https://link.coupang.com/a/iNBw83be56",
       "affiliate_label": "쿠팡 파트너스",
@@ -6342,7 +6771,10 @@
         }
       ],
       "current_price": 24800,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "yast-desk-mat-ivory-80x40",
@@ -6363,7 +6795,7 @@
       "danawa_low": null,
       "discount_pct": 50,
       "discount_ref": "정가",
-      "updated_at": "2026-11-19",
+      "updated_at": "2026-11-19T00:00:00+09:00",
       "source_note": "쿠팡 상품 페이지 직접 확인 (2026.11.19 11:30). 타몰 L사이즈(90×45cm) 최저 12,900원은 사이즈가 달라 직접 비교에서 제외",
       "affiliate_url": "https://link.coupang.com/a/iNoR0PiknI",
       "affiliate_label": "쿠팡 파트너스",
@@ -6392,7 +6824,10 @@
         }
       ],
       "current_price": 9900,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "spidy-handwarmer-5200",
@@ -6413,7 +6848,7 @@
       "danawa_low": 8740,
       "discount_pct": 69,
       "discount_ref": "정가",
-      "updated_at": "2026-11-19",
+      "updated_at": "2026-11-19T00:00:00+09:00",
       "source_note": "다나와·에누리·로우차트 시세 대조 (2026.11.19 07:30 확인)",
       "affiliate_url": "https://link.coupang.com/a/iM7eNzxlZc",
       "affiliate_label": "쿠팡 파트너스",
@@ -6449,7 +6884,10 @@
         }
       ],
       "current_price": 8990,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "jetstream-sxn150-10p",
@@ -6470,7 +6908,7 @@
       "danawa_low": 10640,
       "discount_pct": 10,
       "discount_ref": "다나와 최저가",
-      "updated_at": "2026-11-18",
+      "updated_at": "2026-11-18T00:00:00+09:00",
       "source_note": "다나와·에누리 시세 대조 (2026.11.18 15:10 확인)",
       "affiliate_url": "https://link.coupang.com/a/iLY4nPojIG",
       "affiliate_label": "쿠팡 파트너스",
@@ -6502,7 +6940,10 @@
         }
       ],
       "current_price": 9560,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "abko-mk108-keyboard",
@@ -6523,7 +6964,7 @@
       "danawa_low": 18900,
       "discount_pct": 78,
       "discount_ref": "정가",
-      "updated_at": "2026-11-18",
+      "updated_at": "2026-11-18T00:00:00+09:00",
       "source_note": "다나와·오집가격 시세 대조 (2026.11.18 11:45 확인)",
       "affiliate_url": "https://link.coupang.com/a/iLJ6BWcxmS",
       "affiliate_label": "쿠팡 파트너스",
@@ -6557,7 +6998,10 @@
         }
       ],
       "current_price": 18900,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     },
     {
       "id": "pearlbean-wrap-cutter",
@@ -6573,7 +7017,7 @@
       "official_low": 36700,
       "danawa_low": null,
       "discount_vs_avg_pct": 73,
-      "updated_at": "2026-11-27 19:35",
+      "updated_at": "2026-11-27T19:35:00+09:00",
       "source_note": "쿠팡 로켓배송 · 상품평 229건(최고 75%·좋음 9%, 100명 이상 만족) · 한 달 100명+ 구매",
       "affiliate_url": "https://link.coupang.com/a/i1eiXRK6cS",
       "reasons": [
@@ -6594,7 +7038,10 @@
         }
       ],
       "current_price": 9900,
-      "mall": "쿠팡"
+      "mall": "쿠팡",
+      "status": "ended",
+      "ended_at": "2026-12-28T01:06:15+09:00",
+      "end_reason": "구형 딜 상태 정리"
     }
   ]
 }
