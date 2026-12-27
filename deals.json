@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T01:09:39+09:00",
+  "updated_at": "2026-12-28T01:16:36+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -113,7 +113,7 @@
       "unit_price": "팩당 2,117원 (250g × 10팩)",
       "shipping": "무료배송 표기",
       "score": 91,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://link.gmarket.co.kr/4fmiFvkfOk",
@@ -132,7 +132,9 @@
           "price": 21170,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:16:36+09:00",
+      "hold_reason": "사용자 제휴 링크 교체 대기 (원글 공유 링크)"
     },
     {
       "id": "bomnae-chuncheon-dakgalbi-2kg",
@@ -143,7 +145,7 @@
       "unit_price": "kg당 9,405원 (1kg × 2팩)",
       "shipping": "무료배송 표기",
       "score": 91,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://link.gmarket.co.kr/2Nh3eD7IdO",
@@ -162,7 +164,9 @@
           "price": 18810,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:16:36+09:00",
+      "hold_reason": "사용자 제휴 링크 교체 대기 (원글 공유 링크)"
     },
     {
       "id": "rapport-compression-pouch",
