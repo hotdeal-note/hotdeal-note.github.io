@@ -5848,5 +5848,59 @@
   "lowest_price": 16980,
   "last_price": 16980,
   "observations": 1
+ },
+ "etoland-9694251": {
+  "title": "광양 돼지 왕구이, 600g, 2팩",
+  "source": "etoland",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "lowest_price": 12500,
+  "last_price": 12500,
+  "observations": 1
+ },
+ "ppomppu-759207": {
+  "title": "풀무원 샘물 생수 2L X 12병",
+  "source": "ppomppu",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "lowest_price": 4990,
+  "last_price": 4990,
+  "observations": 1
+ },
+ "dealbada-573592": {
+  "title": "SSG]네파 공용 프리미아 구스롱 벤치파카",
+  "source": "dealbada",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "lowest_price": 142370,
+  "last_price": 142370,
+  "observations": 1
+ },
+ "eomisae-217904916": {
+  "title": "초코프레첼 40g 10봉 8,588원, 30봉",
+  "source": "eomisae",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "lowest_price": 14328,
+  "last_price": 14328,
+  "observations": 1
+ },
+ "etoland-9694313": {
+  "title": "오쿡 한끼 컵도시락 고기 6종, 300g, 12개",
+  "source": "etoland",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "lowest_price": 41800,
+  "last_price": 41800,
+  "observations": 1
+ },
+ "dealbada-573588": {
+  "title": "로로보아 푹 스텐 저압 곰솥 12L",
+  "source": "dealbada",
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28",
+  "lowest_price": 29900,
+  "last_price": 29900,
+  "observations": 1
  }
 }
