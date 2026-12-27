@@ -218,6 +218,10 @@
   'use strict';
 
   var DISCLOSURE = '※ 이 링크를 통해 구매 시 일정액의 수수료를 제공받을 수 있습니다.';
+  /* 대가성 고지는 실제 제휴 링크(affiliate_provider 기록 또는 affiliate 상태)일 때만 표시 */
+  function isAffiliate(deal) {
+    return !!deal && (deal.affiliate_status === 'affiliate' || !!deal.affiliate_provider);
+  }
   var FONT = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif';
 
   var app = document.getElementById('app');
@@ -390,7 +394,9 @@
         + '</button>';
     }
 
-    html += '<p class="disc">' + esc(site().disclosure || DISCLOSURE) + '</p>';
+    if (shown.some(isAffiliate)) {
+      html += '<p class="disc">' + esc(site().disclosure || DISCLOSURE) + '</p>';
+    }
 
     app.innerHTML = html;
     document.title = siteTitle();
@@ -515,7 +521,9 @@
       html += '<button class="btn btn--off" type="button" disabled>최저가 구매하기 →<span class="btn__tag">준비 중</span></button>';
       html += '<p class="pending">' + esc(site().pending_note || '구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다.') + '</p>';
     }
-    html += '<p class="disc">' + esc(site().disclosure || DISCLOSURE) + '</p>';
+    if (isAffiliate(deal)) {
+      html += '<p class="disc">' + esc(site().disclosure || DISCLOSURE) + '</p>';
+    }
     html += '</div>';
 
     /* meta */
