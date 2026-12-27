@@ -332,7 +332,7 @@
     destroyChart();
     var deals = (state.data && state.data.deals) || [];
     var active = deals.filter(isActive).sort(byNewest);
-    var past = deals.filter(function (d) { return !isActive(d); }).sort(byNewest);
+    var past = deals.filter(function (d) { return d.status === 'ended'; }).sort(byNewest);
     var shown = state.showPast ? past : active;
     var latest = active.reduce(function (acc, d) {
       var u = dealDate(d);
@@ -427,9 +427,11 @@
 
     var ended = !isActive(deal);
     if (ended) {
-      html += '<p class="ended-banner"><b>종료된 딜이에요.</b> 아래 가격은 '
-        + esc(dots(dealDate(deal)) || '이전') + ' 기준이라 지금은 다를 수 있어요. '
-        + '가격 참고용으로만 봐 주세요.</p>';
+      html += deal.status === 'held'
+        ? '<p class="ended-banner"><b>잠시 내려둔 딜이에요.</b> 준비가 끝나면 다시 올라옵니다.</p>'
+        : '<p class="ended-banner"><b>종료된 딜이에요.</b> 아래 가격은 '
+          + esc(dots(dealDate(deal)) || '이전') + ' 기준이라 지금은 다를 수 있어요. '
+          + '가격 참고용으로만 봐 주세요.</p>';
     }
 
     html += '<h2 class="pname">' + esc(deal.title) + '</h2>';
@@ -499,7 +501,9 @@
     var buyUrl = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
     html += '<div class="cta">';
     if (ended) {
-      html += '<button class="btn btn--off" type="button" disabled>종료된 딜이에요<span class="btn__tag">구매 불가</span></button>';
+      html += '<button class="btn btn--off" type="button" disabled>'
+        + (deal.status === 'held' ? '준비 중인 딜이에요' : '종료된 딜이에요')
+        + '<span class="btn__tag">구매 불가</span></button>';
       html += '<p class="pending">같은 상품이 다시 싸게 나오면 목록에 새로 올라옵니다.</p>';
       html += '<a class="btn" href="./" data-back style="margin-top:10px">지금 핫딜 보러 가기 →</a>';
     } else if (buyUrl) {

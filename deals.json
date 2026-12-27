@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T01:06:15+09:00",
+  "updated_at": "2026-12-28T01:09:39+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -17,7 +17,7 @@
       "unit_price": "개당 4,198원 (650g × 5개)",
       "shipping": "무료배송 표기",
       "score": 95,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/n064F9zC",
@@ -36,7 +36,9 @@
           "price": 20990,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "pepebruno-avocado-oil-1l",
@@ -47,7 +49,7 @@
       "unit_price": "1L 15,900원",
       "shipping": "무료배송 표기",
       "score": 92,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/5bidvWhz",
@@ -66,7 +68,9 @@
           "price": 15900,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "garak-dried-anchovy-1-5kg",
@@ -77,7 +81,7 @@
       "unit_price": "100g당 666원 (총 1.5kg)",
       "shipping": "무료배송 표기",
       "score": 89,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/7vEyTyLa",
@@ -96,7 +100,9 @@
           "price": 9990,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "myeongjang-kimchijjigae-10pack",
@@ -167,7 +173,7 @@
       "unit_price": "특대형 1개 7,400원",
       "shipping": "무료배송 표기",
       "score": 81,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/hvlwRsjr",
@@ -186,7 +192,9 @@
           "price": 7400,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "danpatppang-95g-10",
@@ -197,7 +205,7 @@
       "unit_price": "개당 1,090원 (95g × 10개)",
       "shipping": "무료배송 표기",
       "score": 76,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/X1iqKRF9",
@@ -216,7 +224,9 @@
           "price": 10900,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "majang-hanwoo-gukgeori-600g",
@@ -287,7 +297,7 @@
       "unit_price": "L당 3,225원 (2L × 2개)",
       "shipping": "무료배송 표기",
       "score": 86,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/tDgA4PRA",
@@ -306,7 +316,9 @@
           "price": 12900,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "cheongnyeon-ttokbang-chalttok-2kg",
@@ -317,7 +329,7 @@
       "unit_price": "100g당 925원 (총 2kg)",
       "shipping": "무료배송 표기",
       "score": 95,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/TqgZMUEi",
@@ -336,7 +348,9 @@
           "price": 18500,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "okcheon-yujeongran-60",
@@ -347,7 +361,7 @@
       "unit_price": "개당 432원 (60구)",
       "shipping": "무료배송 표기",
       "score": 95,
-      "status": "active",
+      "status": "held",
       "published_at": "2026-12-28T01:06:15+09:00",
       "updated_at": "2026-12-28T01:06:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/3p5gnTGy",
@@ -366,7 +380,9 @@
           "price": 25940,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "held_at": "2026-12-28T01:09:39+09:00",
+      "hold_reason": "사용자 쉐어링크 교체 대기"
     },
     {
       "id": "pulmuone-natto-30",
