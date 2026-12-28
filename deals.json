@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T01:33:48+09:00",
+  "updated_at": "2026-12-28T12:37:32+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,192 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "yonsei-soymilk-blackbean-190ml-72",
+      "title": "연세두유 뼈를 생각한 고칼슘 두유 검은콩, 190ml, 72팩",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 29900,
+      "unit_price": "팩당 415원 (190ml × 72팩)",
+      "shipping": "무료배송 표기",
+      "score": 92,
+      "status": "active",
+      "published_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-28T12:37:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/1448776723",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%97%B0%EC%84%B8%EB%91%90%EC%9C%A0-%EB%BC%88%EB%A5%BC-%EC%83%9D%EA%B0%81%ED%95%9C-%EA%B3%A0%EC%B9%BC%EC%8A%98-%EB%91%90%EC%9C%A0-%EA%B2%80%EC%9D%80%EC%BD%A9-190ml-72%ED%8C%A9-9694283",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 20건 · 댓글 19건",
+        "팩당 415원 (190ml × 72팩) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 29900,
+          "note": "이토랜드 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "hanmi-protein-master-190ml-48",
+      "title": "한미 프로틴 마스터, 190ml, 48팩",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 29500,
+      "unit_price": "팩당 615원 (190ml × 48팩)",
+      "shipping": "무료배송 표기",
+      "score": 91,
+      "status": "active",
+      "published_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-28T12:37:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/864051249",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%95%9C%EB%AF%B8-%ED%94%84%EB%A1%9C%ED%8B%B4-%EB%A7%88%EC%8A%A4%ED%84%B0-190ml-48%ED%8C%A9-9694292",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 20건 · 댓글 17건",
+        "팩당 615원 (190ml × 48팩) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 29500,
+          "note": "이토랜드 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "gwangyang-pork-wanggui-600g-2",
+      "title": "광양 돼지 왕구이, 600g, 2팩",
+      "mall": "토스쇼핑",
+      "category": "식품/정육",
+      "price": 12500,
+      "unit_price": "팩당 6,250원 (600g × 2팩) · 100g당 1,042원",
+      "shipping": "무료배송 표기",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-28T12:37:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/174331261",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EA%B4%91%EC%96%91-%EB%8F%BC%EC%A7%80-%EC%99%95%EA%B5%AC%EC%9D%B4-600g-2%ED%8C%A9-9694251",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 15건 · 댓글 16건",
+        "팩당 6,250원 (600g × 2팩) · 100g당 1,042원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 12500,
+          "note": "이토랜드 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "ocook-cup-dosirak-300g-12",
+      "title": "오쿡 한끼 컵도시락 고기 6종, 300g, 12개",
+      "mall": "토스쇼핑",
+      "category": "식품/간편식",
+      "price": 41800,
+      "unit_price": "개당 3,483원 (300g × 12개)",
+      "shipping": "무료배송 표기",
+      "score": 87,
+      "status": "active",
+      "published_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-28T12:37:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/115159621",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%98%A4%EC%BF%A1-%ED%95%9C%EB%81%BC-%EC%BB%B5%EB%8F%84%EC%8B%9C%EB%9D%BD-%EA%B3%A0%EA%B8%B0-6%EC%A2%85-300g-12%EA%B0%9C-9694313",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 14건 · 댓글 15건",
+        "개당 3,483원 (300g × 12개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 41800,
+          "note": "이토랜드 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "drhar-toothbrush-sterilizer-2",
+      "title": "닥터하르 칫솔살균기 2구, 블랙, 1개",
+      "mall": "토스쇼핑",
+      "category": "생활·위생",
+      "price": 27300,
+      "unit_price": "2구 1개",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-28T12:37:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/2406528499",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8B%A5%ED%84%B0%ED%95%98%EB%A5%B4-%EC%B9%AB%EC%86%94%EC%82%B4%EA%B7%A0%EA%B8%B0-2%EA%B5%AC-%EB%B8%94%EB%9E%99-1%EA%B0%9C-9694357",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 12건 · 댓글 14건",
+        "2구 1개 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 27300,
+          "note": "이토랜드 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "sports-socks-black-10",
+      "title": "도톰한 스포츠 등산 달리기 양말, 블랙, 중목, 10개",
+      "mall": "토스쇼핑",
+      "category": "생활",
+      "price": 9330,
+      "unit_price": "개당 933원 (10개)",
+      "shipping": "무료배송 표기",
+      "score": 83,
+      "status": "active",
+      "published_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-28T12:37:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/2438308171",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8F%84%ED%86%B0%ED%95%9C-%EC%8A%A4%ED%8F%AC%EC%B8%A0-%EB%93%B1%EC%82%B0-%EB%8B%AC%EB%A6%AC%EA%B8%B0-%EC%96%91%EB%A7%90-%EB%B8%94%EB%9E%99-%EC%A4%91%EB%AA%A9-10%EA%B0%9C-9694371",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 추천 12건 · 댓글 14건",
+        "개당 933원 (10개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 9330,
+          "note": "이토랜드 핫딜가"
+        }
+      ]
+    },
     {
       "id": "oegatjip-galbitang-650g-5",
       "title": "외갓집 소갈비탕, 650g, 5개",

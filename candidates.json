@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T11:19:52+09:00",
+ "updated_at": "2026-12-28T12:37:32+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -6606,7 +6606,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T02:59:24+09:00",
    "source_checked_at": "2026-12-28 02:59",
@@ -6616,7 +6616,8 @@
     "views": 142,
     "posted": "2시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "drhar-toothbrush-sterilizer-2"
   },
   {
    "id": "ppomppu-759199",
@@ -6762,7 +6763,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T02:59:24+09:00",
    "source_checked_at": "2026-12-28 02:59",
@@ -6772,7 +6773,8 @@
     "views": 135,
     "posted": "2시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "sports-socks-black-10"
   },
   {
    "id": "dealbada-573582",
@@ -6840,7 +6842,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T07:07:21+09:00",
    "source_checked_at": "2026-12-28 07:07",
@@ -6850,7 +6852,8 @@
     "views": 174,
     "posted": "6시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "gwangyang-pork-wanggui-600g-2"
   },
   {
    "id": "ppomppu-759207",
@@ -6997,7 +7000,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T07:07:21+09:00",
    "source_checked_at": "2026-12-28 07:07",
@@ -7007,7 +7010,8 @@
     "views": 201,
     "posted": "6시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "ocook-cup-dosirak-300g-12"
   },
   {
    "id": "dealbada-573588",
@@ -7075,7 +7079,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T11:19:51+09:00",
    "source_checked_at": "2026-12-28 11:19",
@@ -7085,7 +7089,8 @@
     "views": 262,
     "posted": "11시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "yonsei-soymilk-blackbean-190ml-72"
   },
   {
    "id": "ppomppu-759227",
@@ -7231,7 +7236,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T11:19:51+09:00",
    "source_checked_at": "2026-12-28 11:19",
@@ -7241,7 +7246,8 @@
     "views": 241,
     "posted": "11시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "hanmi-protein-master-190ml-48"
   },
   {
    "id": "ppomppu-759228",
