@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:38:53+09:00",
+  "updated_at": "2026-12-28T20:40:32+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,130 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "hanmi-wanjeon-soymilk-190ml-64",
+      "title": "한미사이언스 완전두유 더진한 국산콩 무가당, 190ml, 64팩",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 26100,
+      "unit_price": "팩당 408원 (190ml × 64팩)",
+      "shipping": "무료배송 표기",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-28T20:40:32+09:00",
+      "updated_at": "2026-12-28T20:40:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/60536515",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%95%9C%EB%AF%B8%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4-%EC%99%84%EC%A0%84%EB%91%90%EC%9C%A0-%EB%8D%94%EC%A7%84%ED%95%9C-%EA%B5%AD%EC%82%B0%EC%BD%A9-%EB%AC%B4%EA%B0%80%EB%8B%B9-190ml-64%ED%8C%A9-9694256",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 커뮤니티 추천 28건 · 댓글 27건",
+        "팩당 408원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 26100,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "gaekfruits-coconut-sesame-cracker-520g-2",
+      "title": "객후르츠 코코넛 참깨 크래커, 520g, 2박스",
+      "mall": "토스쇼핑",
+      "category": "식품/간식",
+      "price": 9900,
+      "unit_price": "박스당 4,950원 (520g × 2박스)",
+      "shipping": "무료배송 표기",
+      "score": 89,
+      "status": "active",
+      "published_at": "2026-12-28T20:40:32+09:00",
+      "updated_at": "2026-12-28T20:40:32+09:00",
+      "affiliate_url": "https://toss.shopping/t/16644955",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EA%B0%9D%ED%9B%84%EB%A5%B4%EC%B8%A0-%EC%BD%94%EC%BD%94%EB%84%9B-%EC%B0%B8%EA%B9%A8-%ED%81%AC%EB%9E%98%EC%BB%A4-520g-2%EB%B0%95%EC%8A%A4-9694327",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "이토랜드 핫딜 커뮤니티 추천 27건 · 댓글 28건",
+        "박스당 4,950원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 9900,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "letsclean-wet-mop-cloth-150",
+      "title": "렛츠클린 프리미엄 대형 물걸레 청소포 30매 5팩 (총150매)",
+      "mall": "G마켓",
+      "category": "생활/청소",
+      "price": 6800,
+      "unit_price": "매당 45원 (총 150매)",
+      "shipping": "무료배송",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-28T20:40:32+09:00",
+      "updated_at": "2026-12-28T20:40:32+09:00",
+      "affiliate_url": "https://item.gmarket.co.kr/Item?goodsCode=4892121855",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/217996486",
+      "source_note": "어미새 기준 · 2026-12-28 확인",
+      "reasons": [
+        "G마켓 상품 페이지 쿠폰가 6,800원 · 무료배송 확인 (2026-12-28)",
+        "매당 45원 (총 150매)",
+        "쿠폰 적용 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 6800,
+          "note": "어미새 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "healthfriend-probiotics-4months",
+      "title": "캐나다 500억 프로바이오틱스 유산균 2박스 4개월분",
+      "mall": "옥션",
+      "category": "건강식품",
+      "price": 23020,
+      "unit_price": "개월당 5,755원 (4개월분)",
+      "shipping": "무료배송",
+      "score": 82,
+      "status": "active",
+      "published_at": "2026-12-28T20:40:32+09:00",
+      "updated_at": "2026-12-28T20:40:32+09:00",
+      "affiliate_url": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=B477928532",
+      "affiliate_label": "옥션에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573598&page=1",
+      "source_note": "딜바다 국내핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "옥션 상품 페이지 쿠폰적용가 23,020원 · 무료배송 확인 (2026-12-28)",
+        "개월당 5,755원 (4개월분)",
+        "쿠폰 적용 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 23020,
+          "note": "딜바다 국내핫딜 핫딜가"
+        }
+      ]
+    },
     {
       "id": "seohaean-ganjang-gejang-2kg-2",
       "title": "서해안 우와한 간장게장 2kg x 2개 (총 4kg)",
@@ -579,9 +703,9 @@
       "unit_price": "100g당 3,973원 (총 600g)",
       "shipping": "무료배송 표기",
       "score": 70,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T20:40:32+09:00",
       "affiliate_url": "https://store.kakao.com/gorgeouscow/products/722791893",
       "affiliate_label": "카카오쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -599,7 +723,9 @@
           "note": "딜바다 국내핫딜 핫딜가"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-28T20:40:32+09:00",
+      "end_reason": "가격 상승 확인: 카카오쇼핑 상품 페이지 26,100원 (발행가 23,840원, 2026-12-28 확인)"
     },
     {
       "id": "seolhyang-strawberry-600g",
@@ -610,9 +736,9 @@
       "unit_price": "중과 30~35구 600~700g",
       "shipping": "무료배송 표기",
       "score": 70,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:06:15+09:00",
+      "updated_at": "2026-12-28T20:40:32+09:00",
       "affiliate_url": "https://store.ohou.se/goods/4397781",
       "affiliate_label": "오늘의집에서 구매하기",
       "affiliate_status": "direct",
@@ -630,7 +756,9 @@
           "note": "딜바다 국내핫딜 핫딜가"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-28T20:40:32+09:00",
+      "end_reason": "가격 상승 확인: 오늘의집 상품 페이지 20,740원 (발행가 17,920원, 2026-12-28 확인)"
     },
     {
       "id": "pigeon-fabric-softener-2l-2",

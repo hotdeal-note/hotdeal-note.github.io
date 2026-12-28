@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T19:15:08+09:00",
+ "updated_at": "2026-12-28T20:40:32+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -7281,7 +7281,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T11:19:51+09:00",
    "source_checked_at": "2026-12-28 11:19",
@@ -7291,7 +7291,7 @@
     "views": 793,
     "posted": "Mon, 28 Dec 2026 01:25:30 GMT"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "2026-12-28 검수: 후보가 11,924원은 쿠폰+카카오페이 조건가이고 오늘의집 상품 페이지 기본가는 13,800원으로 확인돼 발행 제외"
   },
   {
    "id": "etoland-9694256",
@@ -7320,7 +7320,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T19:15:08+09:00",
    "source_checked_at": "2026-12-28 19:15",
@@ -7330,7 +7330,8 @@
     "views": 332,
     "posted": "19시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "hanmi-wanjeon-soymilk-190ml-64"
   },
   {
    "id": "dealbada-573596",
@@ -7398,7 +7399,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T19:15:08+09:00",
    "source_checked_at": "2026-12-28 19:15",
@@ -7408,7 +7409,8 @@
     "views": null,
     "posted": "Mon, 28 Dec 2026 18:58:21 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "letsclean-wet-mop-cloth-150"
   },
   {
    "id": "etoland-9694327",
@@ -7437,7 +7439,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T19:15:08+09:00",
    "source_checked_at": "2026-12-28 19:15",
@@ -7447,7 +7449,8 @@
     "views": 334,
     "posted": "18시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "gaekfruits-coconut-sesame-cracker-520g-2"
   },
   {
    "id": "dealbada-573598",
@@ -7476,7 +7479,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T19:15:08+09:00",
    "source_checked_at": "2026-12-28 19:15",
@@ -7486,7 +7489,8 @@
     "views": 701,
     "posted": "15:57"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "healthfriend-probiotics-4months"
   },
   {
    "id": "eomisae-217995435",
