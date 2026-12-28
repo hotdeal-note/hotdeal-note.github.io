@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-28T12:37:32+09:00",
+ "updated_at": "2026-12-28T17:38:53+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -6686,7 +6686,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T02:59:24+09:00",
    "source_checked_at": "2026-12-28 02:59",
@@ -6696,7 +6696,8 @@
     "views": 1828,
     "posted": "12-27"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "seohaean-ganjang-gejang-2kg-2"
   },
   {
    "id": "eomisae-217901482",
@@ -6803,7 +6804,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T02:59:24+09:00",
    "source_checked_at": "2026-12-28 02:59",
@@ -6813,7 +6814,8 @@
     "views": 1649,
     "posted": "12-27"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "handon-dwitgogi-500g-4"
   },
   {
    "id": "etoland-9694251",
@@ -7040,7 +7042,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T07:07:21+09:00",
    "source_checked_at": "2026-12-28 07:07",
@@ -7050,7 +7052,8 @@
     "views": 1749,
     "posted": "12-27"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "roroboa-pook-gomsot-12l"
   },
   {
    "id": "etoland-9694283",
@@ -7197,7 +7200,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T11:19:52+09:00",
    "source_checked_at": "2026-12-28 11:19",
@@ -7207,7 +7210,8 @@
     "views": null,
     "posted": "Mon, 28 Dec 2026 11:18:54 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "monocare-multitap-2gu-1-1"
   },
   {
    "id": "etoland-9694292",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T12:37:32+09:00",
+  "updated_at": "2026-12-28T17:38:53+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,130 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "seohaean-ganjang-gejang-2kg-2",
+      "title": "서해안 우와한 간장게장 2kg x 2개 (총 4kg)",
+      "mall": "토스쇼핑",
+      "category": "식품/수산물",
+      "price": 29230,
+      "unit_price": "kg당 7,308원 (2kg × 2개, 총 4kg)",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2026-12-28T17:38:53+09:00",
+      "updated_at": "2026-12-28T17:38:53+09:00",
+      "affiliate_url": "https://toss.shopping/t/2708451119",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573581&page=1",
+      "source_note": "딜바다 국내핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "딜바다 국내핫딜 조회 1,828회",
+        "kg당 7,308원 (2kg × 2개, 총 4kg) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 29230,
+          "note": "딜바다 국내핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "roroboa-pook-gomsot-12l",
+      "title": "로로보아 푹 스텐 저압 곰솥 12L",
+      "mall": "카카오톡딜",
+      "category": "주방용품",
+      "price": 29900,
+      "unit_price": "12L 1개",
+      "shipping": "무료배송 표기",
+      "score": 80,
+      "status": "active",
+      "published_at": "2026-12-28T17:38:53+09:00",
+      "updated_at": "2026-12-28T17:38:53+09:00",
+      "affiliate_url": "https://store.kakao.com/dealandgo/products/796458603",
+      "affiliate_label": "카카오톡딜에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573588&page=1",
+      "source_note": "딜바다 국내핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "딜바다 국내핫딜 조회 1,749회",
+        "12L 1개 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 29900,
+          "note": "딜바다 국내핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "handon-dwitgogi-500g-4",
+      "title": "한돈 뒷고기 500g x 4팩 (총 2kg)",
+      "mall": "G마켓",
+      "category": "식품/정육",
+      "price": 16980,
+      "unit_price": "팩당 4,245원 (500g × 4팩) · kg당 8,490원",
+      "shipping": "무료배송 표기",
+      "score": 79,
+      "status": "active",
+      "published_at": "2026-12-28T17:38:53+09:00",
+      "updated_at": "2026-12-28T17:38:53+09:00",
+      "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=4901909647",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573582&page=1",
+      "source_note": "딜바다 국내핫딜 기준 · 2026-12-28 확인",
+      "reasons": [
+        "딜바다 국내핫딜 조회 1,649회",
+        "팩당 4,245원 (500g × 4팩) · kg당 8,490원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 16980,
+          "note": "딜바다 국내핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "monocare-multitap-2gu-1-1",
+      "title": "모노케어 멀티탭 일반 2구 1.2m 1+1",
+      "mall": "옥션",
+      "category": "생활용품",
+      "price": 8920,
+      "unit_price": "개당 4,460원 (1+1, 총 2개)",
+      "shipping": "무료배송 표기",
+      "score": 72,
+      "status": "active",
+      "published_at": "2026-12-28T17:38:53+09:00",
+      "updated_at": "2026-12-28T17:38:53+09:00",
+      "affiliate_url": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=A597411837",
+      "affiliate_label": "옥션에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/217937112",
+      "source_note": "어미새 쇼핑정보 기준 · 2026-12-28 확인",
+      "reasons": [
+        "어미새 쇼핑정보 신규 핫딜",
+        "개당 4,460원 (1+1, 총 2개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 8920,
+          "note": "어미새 쇼핑정보 핫딜가"
+        }
+      ]
+    },
     {
       "id": "yonsei-soymilk-blackbean-190ml-72",
       "title": "연세두유 뼈를 생각한 고칼슘 두유 검은콩, 190ml, 72팩",
