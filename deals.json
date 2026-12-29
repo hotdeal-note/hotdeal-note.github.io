@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:37:00+09:00",
+  "updated_at": "2026-12-30T00:54:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,37 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "lg-monitor-24u421a-coupang",
+      "title": "LG전자 FHD PC모니터 24U421A, 60.4cm",
+      "mall": "쿠팡",
+      "category": "가전/디지털",
+      "price": 114000,
+      "unit_price": "와우할인가 114,000원",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-30T00:54:00+09:00",
+      "updated_at": "2026-12-30T00:54:00+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/8736172887",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573579&page=1",
+      "source_note": "딜바다 기준 · 쿠팡 와우할인가 · 2026-12-30 확인",
+      "reasons": [
+        "24인치 FHD 커브드 100Hz 모니터가 와우할인가 114,000원",
+        "쿠팡 캐시 적립 감안 체감가 약 110,830원 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 114000,
+          "note": "커뮤니티 핫딜가(와우할인가)"
+        }
+      ]
+    },
     {
       "id": "tupl-hanwoo-gukgeori-1kg",
       "title": "투쁠 한우 국거리, 1kg, 1봉",
@@ -575,9 +606,9 @@
       "unit_price": "팩당 6,250원 (600g × 2팩) · 100g당 1,042원",
       "shipping": "무료배송 표기",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T00:54:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/nIOUrjMi",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -595,7 +626,9 @@
           "price": 12500,
           "note": "이토랜드 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T00:54:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "ocook-cup-dosirak-300g-12",
