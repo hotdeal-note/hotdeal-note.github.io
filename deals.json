@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T12:40:00+09:00",
+  "updated_at": "2026-12-30T00:35:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,126 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "tupl-hanwoo-gukgeori-1kg",
+      "title": "투쁠 한우 국거리, 1kg, 1봉",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 24600,
+      "unit_price": "1kg 24,600원",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/njUnM3vw",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
+      "source_url": "https://eomisae.co.kr/rt/217773793",
+      "source_note": "어미새 기준 · 2026-12-30 확인",
+      "reasons": [
+        "1kg 24,600원 · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 24600,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "hellobio-kamut-enzyme-30-7",
+      "title": "헬로바이오 카무트 효소, 30포, 7개",
+      "mall": "토스쇼핑",
+      "category": "건강식품",
+      "price": 47600,
+      "unit_price": "개당 6,800원 (30포 × 7개, 총 210포)",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/zXL3Ab0f",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%97%AC%EB%A1%9C%EB%B0%94%EC%9D%B4%EC%98%A4-%EC%B9%B4%EB%AC%B4%ED%8A%B8-%ED%9A%A8%EC%86%8C-30%ED%8F%AC-7%EA%B0%9C-9696786",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "개당 6,800원 (30포 × 7개, 총 210포) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 47600,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "dunkin-americano-400ml-12",
+      "title": "던킨 아메리카노, 400ml, 12개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 11800,
+      "unit_price": "개당 약 983원 (400ml × 12개)",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/3D4ovFK8",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8D%98%ED%82%A8-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-400ml-12%EA%B0%9C-9696746",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "개당 약 983원 (400ml × 12개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 11800,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "milkart-plain-yogurt-2l-2",
+      "title": "밀크아트 플레인 요구르트, 무가당, 2L, 2개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 17240,
+      "unit_price": "개당 8,620원 (2L × 2개)",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/HEs502uz",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%B0%80%ED%81%AC%EC%95%84%ED%8A%B8-%ED%94%8C%EB%A0%88%EC%9D%B8-%EC%9A%94%EA%B5%AC%EB%A5%B4%ED%8A%B8-%EB%AC%B4%EA%B0%80%EB%8B%B9-2l-2%EA%B0%9C-9696828",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "개당 8,620원 (2L × 2개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 17240,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
     {
       "id": "dreamium-inositol-30-3",
       "title": "드림이음 콜린 미오 이노시톨 4000, 4.5g, 30개입, 3개",
@@ -19,11 +139,11 @@
       "score": 86,
       "status": "active",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-29T12:40:00+09:00",
-      "affiliate_url": "https://toss.shopping/t/280721059",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/JLkx3Tvm",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%93%9C%EB%A6%BC%EC%9D%B4%EC%9D%8C-%EC%BD%9C%EB%A6%B0-%EB%AF%B8%EC%98%A4-%EC%9D%B4%EB%85%B8%EC%8B%9C%ED%86%A8-4000-4-5g-30%EA%B0%9C%EC%9E%85-3%EA%B0%9C-9691814",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
       "reasons": [
@@ -50,11 +170,11 @@
       "score": 84,
       "status": "active",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-29T12:40:00+09:00",
-      "affiliate_url": "https://toss.shopping/t/144896461",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/LtRPTkZr",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%A0%84%ED%86%B5-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%9D%B8%EC%A0%88%EB%AF%B8-20g-75%EA%B0%9C-9691812",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
       "reasons": [
@@ -82,10 +202,10 @@
       "status": "active",
       "published_at": "2026-12-29T12:40:00+09:00",
       "updated_at": "2026-12-29T12:40:00+09:00",
-      "affiliate_url": "https://toss.shopping/t/2653222513",
+      "affiliate_url": "https://toss.shopping/_m/HorHh8V7",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%95%A0%EC%8A%90%EB%A6%AC-%EB%B3%B6%EC%9D%8C%EB%B0%A5-%ED%86%B5%EC%83%88%EC%9A%B0-230g-4%EA%B0%9C-43-%EB%9E%8D%EC%8A%A4%ED%84%B0-230g-4%EA%B0%9C-43-%EB%B2%84%ED%84%B0%EC%99%80%EA%B7%9C-230g-4%EA%B0%9C-12%EA%B0%9C-9696822",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
       "reasons": [
@@ -112,11 +232,11 @@
       "score": 88,
       "status": "active",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-29T12:40:00+09:00",
-      "affiliate_url": "https://toss.shopping/t/2188592667",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/FvZdEi2C",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%A7%8C%ED%86%A0%EB%B0%94-%EA%B3%A8%EB%93%A0-%EC%97%91%EC%8A%A4%ED%8A%B8%EB%9D%BC%EB%B2%84%EC%A7%84-%EB%83%89%EC%95%95%EC%B0%A9-%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%A4%EC%9D%BC-500ml-2%EB%B3%91-9696802",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
       "reasons": [
@@ -143,11 +263,11 @@
       "score": 90,
       "status": "active",
       "published_at": "2026-12-28T20:40:32+09:00",
-      "updated_at": "2026-12-28T20:40:32+09:00",
-      "affiliate_url": "https://toss.shopping/t/60536515",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/1s1WsQh1",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%95%9C%EB%AF%B8%EC%82%AC%EC%9D%B4%EC%96%B8%EC%8A%A4-%EC%99%84%EC%A0%84%EB%91%90%EC%9C%A0-%EB%8D%94%EC%A7%84%ED%95%9C-%EA%B5%AD%EC%82%B0%EC%BD%A9-%EB%AC%B4%EA%B0%80%EB%8B%B9-190ml-64%ED%8C%A9-9694256",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -175,10 +295,10 @@
       "status": "active",
       "published_at": "2026-12-28T20:40:32+09:00",
       "updated_at": "2026-12-28T20:40:32+09:00",
-      "affiliate_url": "https://toss.shopping/t/16644955",
+      "affiliate_url": "https://toss.shopping/_m/xxSUQ6vk",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EA%B0%9D%ED%9B%84%EB%A5%B4%EC%B8%A0-%EC%BD%94%EC%BD%94%EB%84%9B-%EC%B0%B8%EA%B9%A8-%ED%81%AC%EB%9E%98%EC%BB%A4-520g-2%EB%B0%95%EC%8A%A4-9694327",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -267,11 +387,11 @@
       "score": 82,
       "status": "active",
       "published_at": "2026-12-28T17:38:53+09:00",
-      "updated_at": "2026-12-28T17:38:53+09:00",
-      "affiliate_url": "https://toss.shopping/t/2708451119",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/53tEi7xc",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573581&page=1",
       "source_note": "딜바다 국내핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -389,9 +509,9 @@
       "unit_price": "팩당 415원 (190ml × 72팩)",
       "shipping": "무료배송 표기",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
       "affiliate_url": "https://toss.shopping/t/1448776723",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -409,7 +529,9 @@
           "price": 29900,
           "note": "이토랜드 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T00:35:00+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "hanmi-protein-master-190ml-48",
@@ -420,9 +542,9 @@
       "unit_price": "팩당 615원 (190ml × 48팩)",
       "shipping": "무료배송 표기",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
       "affiliate_url": "https://toss.shopping/t/864051249",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -440,7 +562,9 @@
           "price": 29500,
           "note": "이토랜드 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T00:35:00+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "gwangyang-pork-wanggui-600g-2",
@@ -453,11 +577,11 @@
       "score": 89,
       "status": "active",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-28T12:37:32+09:00",
-      "affiliate_url": "https://toss.shopping/t/174331261",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/nIOUrjMi",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EA%B4%91%EC%96%91-%EB%8F%BC%EC%A7%80-%EC%99%95%EA%B5%AC%EC%9D%B4-600g-2%ED%8C%A9-9694251",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -484,11 +608,11 @@
       "score": 87,
       "status": "active",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-28T12:37:32+09:00",
-      "affiliate_url": "https://toss.shopping/t/115159621",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/l8t405Mn",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%98%A4%EC%BF%A1-%ED%95%9C%EB%81%BC-%EC%BB%B5%EB%8F%84%EC%8B%9C%EB%9D%BD-%EA%B3%A0%EA%B8%B0-6%EC%A2%85-300g-12%EA%B0%9C-9694313",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -515,11 +639,11 @@
       "score": 84,
       "status": "active",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-28T12:37:32+09:00",
-      "affiliate_url": "https://toss.shopping/t/2406528499",
+      "updated_at": "2026-12-30T00:35:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/JSLQgZgq",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8B%A5%ED%84%B0%ED%95%98%EB%A5%B4-%EC%B9%AB%EC%86%94%EC%82%B4%EA%B7%A0%EA%B8%B0-2%EA%B5%AC-%EB%B8%94%EB%9E%99-1%EA%B0%9C-9694357",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -547,10 +671,10 @@
       "status": "active",
       "published_at": "2026-12-28T12:37:32+09:00",
       "updated_at": "2026-12-28T12:37:32+09:00",
-      "affiliate_url": "https://toss.shopping/t/2438308171",
+      "affiliate_url": "https://toss.shopping/_m/f6qn3Fw",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8F%84%ED%86%B0%ED%95%9C-%EC%8A%A4%ED%8F%AC%EC%B8%A0-%EB%93%B1%EC%82%B0-%EB%8B%AC%EB%A6%AC%EA%B8%B0-%EC%96%91%EB%A7%90-%EB%B8%94%EB%9E%99-%EC%A4%91%EB%AA%A9-10%EA%B0%9C-9694371",
       "source_note": "이토랜드 핫딜 기준 · 2026-12-28 확인",
       "reasons": [
@@ -689,9 +813,9 @@
       "unit_price": "팩당 2,117원 (250g × 10팩)",
       "shipping": "무료배송 표기",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
       "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=4905031351",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_status": "direct",
@@ -714,7 +838,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-30T00:35:00+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "bomnae-chuncheon-dakgalbi-2kg",
@@ -725,9 +851,9 @@
       "unit_price": "kg당 9,405원 (1kg × 2팩)",
       "shipping": "무료배송 표기",
       "score": 91,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-30T00:35:00+09:00",
       "affiliate_url": "https://item.gmarket.co.kr/Item?goodscode=1958826020",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_status": "direct",
@@ -750,7 +876,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-30T00:35:00+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "rapport-compression-pouch",

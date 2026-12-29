@@ -5853,7 +5853,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-27T04:38:38+09:00",
    "source_checked_at": "2026-12-27 04:38",
@@ -5863,7 +5863,8 @@
     "views": null,
     "posted": "Sun, 27 Dec 2026 03:01:38 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "tupl-hanwoo-gukgeori-1kg"
   },
   {
    "id": "etoland-9691814",
@@ -7797,7 +7798,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T12:56:54+09:00",
    "source_checked_at": "2026-12-29 12:56",
@@ -7807,7 +7808,8 @@
     "views": 280,
     "posted": "12시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "hellobio-kamut-enzyme-30-7"
   },
   {
    "id": "dealbada-573618",
@@ -7874,7 +7876,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T12:56:54+09:00",
    "source_checked_at": "2026-12-29 12:56",
@@ -7884,7 +7886,7 @@
     "views": null,
     "posted": "Tue, 29 Dec 2026 12:14:35 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "모음전 상품·가격 불일치로 제외"
   },
   {
    "id": "etoland-9696746",
@@ -7913,7 +7915,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T12:56:54+09:00",
    "source_checked_at": "2026-12-29 12:56",
@@ -7923,7 +7925,8 @@
     "views": 283,
     "posted": "12시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "dunkin-americano-400ml-12"
   },
   {
    "id": "dealbada-573607",
@@ -7952,7 +7955,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T12:56:54+09:00",
    "source_checked_at": "2026-12-29 12:56",
@@ -7962,7 +7965,7 @@
     "views": 893,
     "posted": "12-28"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "스마트스토어 가격 확인 불가로 보류 제외"
   },
   {
    "id": "eomisae-218091262",
@@ -8109,7 +8112,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T21:18:00+09:00",
    "source_checked_at": "2026-12-29 21:18",
@@ -8119,7 +8122,7 @@
     "views": 1332,
     "posted": "15:24"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "상품 페이지 가격 12,830원으로 후보 가격 9,740원과 불일치"
   },
   {
    "id": "eomisae-218156724",
@@ -8186,7 +8189,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T21:18:00+09:00",
    "source_checked_at": "2026-12-29 21:18",
@@ -8196,7 +8199,8 @@
     "views": 419,
     "posted": "20시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "milkart-plain-yogurt-2l-2"
   },
   {
    "id": "ppomppu-759577",
