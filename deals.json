@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:40:32+09:00",
+  "updated_at": "2026-12-29T12:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,130 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "dreamium-inositol-30-3",
+      "title": "드림이음 콜린 미오 이노시톨 4000, 4.5g, 30개입, 3개",
+      "mall": "토스쇼핑",
+      "category": "건강식품",
+      "price": 25500,
+      "unit_price": "박스당 8,500원 (30개입 × 3개)",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-29T12:40:00+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/280721059",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%93%9C%EB%A6%BC%EC%9D%B4%EC%9D%8C-%EC%BD%9C%EB%A6%B0-%EB%AF%B8%EC%98%A4-%EC%9D%B4%EB%85%B8%EC%8B%9C%ED%86%A8-4000-4-5g-30%EA%B0%9C%EC%9E%85-3%EA%B0%9C-9691814",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
+      "reasons": [
+        "이토랜드 핫딜 커뮤니티 추천 12건 · 댓글 16건",
+        "박스당 8,500원 (30개입 × 3개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 25500,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "traditional-injeolmi-20g-75",
+      "title": "전통 오리지널 인절미, 20g, 75개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 12900,
+      "unit_price": "개당 172원 (20g × 75개)",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-29T12:40:00+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/144896461",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%A0%84%ED%86%B5-%EC%98%A4%EB%A6%AC%EC%A7%80%EB%84%90-%EC%9D%B8%EC%A0%88%EB%AF%B8-20g-75%EA%B0%9C-9691812",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
+      "reasons": [
+        "이토랜드 핫딜 커뮤니티 추천 6건 · 댓글 9건",
+        "개당 172원 (20g × 75개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 12900,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "ashley-fried-rice-230g-12",
+      "title": "애슐리 볶음밥, 통새우 230g 4개 + 랍스터 230g 4개 + 버터와규 230g 4개, 12개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 23700,
+      "unit_price": "개당 1,975원 (230g × 12개)",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-29T12:40:00+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/2653222513",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%95%A0%EC%8A%90%EB%A6%AC-%EB%B3%B6%EC%9D%8C%EB%B0%A5-%ED%86%B5%EC%83%88%EC%9A%B0-230g-4%EA%B0%9C-43-%EB%9E%8D%EC%8A%A4%ED%84%B0-230g-4%EA%B0%9C-43-%EB%B2%84%ED%84%B0%EC%99%80%EA%B7%9C-230g-4%EA%B0%9C-12%EA%B0%9C-9696822",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
+      "reasons": [
+        "이토랜드 핫딜 커뮤니티 추천 10건 · 댓글 13건",
+        "개당 1,975원 (230g × 12개) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 23700,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "mantova-olive-oil-500ml-2",
+      "title": "만토바 골든 엑스트라버진 냉압착 올리브오일, 500ml, 2병",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 24700,
+      "unit_price": "병당 12,350원 (500ml × 2병)",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-29T12:40:00+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/2188592667",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%A7%8C%ED%86%A0%EB%B0%94-%EA%B3%A8%EB%93%A0-%EC%97%91%EC%8A%A4%ED%8A%B8%EB%9D%BC%EB%B2%84%EC%A7%84-%EB%83%89%EC%95%95%EC%B0%A9-%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%A4%EC%9D%BC-500ml-2%EB%B3%91-9696802",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-29 확인",
+      "reasons": [
+        "이토랜드 핫딜 커뮤니티 추천 10건 · 댓글 15건",
+        "병당 12,350원 (500ml × 2병) · 무료배송 표기",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 24700,
+          "note": "이토랜드 핫딜 핫딜가"
+        }
+      ]
+    },
     {
       "id": "hanmi-wanjeon-soymilk-190ml-64",
       "title": "한미사이언스 완전두유 더진한 국산콩 무가당, 190ml, 64팩",
@@ -451,9 +575,9 @@
       "unit_price": "개당 4,198원 (650g × 5개)",
       "shipping": "무료배송 표기",
       "score": 95,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/78828175",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -476,7 +600,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "pepebruno-avocado-oil-1l",
@@ -487,9 +613,9 @@
       "unit_price": "1L 15,900원",
       "shipping": "무료배송 표기",
       "score": 92,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/1190192943",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -512,7 +638,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "garak-dried-anchovy-1-5kg",
@@ -523,9 +651,9 @@
       "unit_price": "100g당 666원 (총 1.5kg)",
       "shipping": "무료배송 표기",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/2285226389",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -548,7 +676,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "myeongjang-kimchijjigae-10pack",
@@ -631,9 +761,9 @@
       "unit_price": "특대형 1개 7,400원",
       "shipping": "무료배송 표기",
       "score": 81,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/2138261355",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -656,7 +786,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "danpatppang-95g-10",
@@ -667,9 +799,9 @@
       "unit_price": "개당 1,090원 (95g × 10개)",
       "shipping": "무료배송 표기",
       "score": 76,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/684514509",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -692,7 +824,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "majang-hanwoo-gukgeori-600g",
@@ -769,9 +903,9 @@
       "unit_price": "L당 3,225원 (2L × 2개)",
       "shipping": "무료배송 표기",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/2664671199",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -794,7 +928,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "cheongnyeon-ttokbang-chalttok-2kg",
@@ -805,9 +941,9 @@
       "unit_price": "100g당 925원 (총 2kg)",
       "shipping": "무료배송 표기",
       "score": 95,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/1579522231",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -830,7 +966,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "okcheon-yujeongran-60",
@@ -841,9 +979,9 @@
       "unit_price": "개당 432원 (60구)",
       "shipping": "무료배송 표기",
       "score": 95,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T01:06:15+09:00",
-      "updated_at": "2026-12-28T01:33:48+09:00",
+      "updated_at": "2026-12-29T12:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/2670996223",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_status": "direct",
@@ -866,7 +1004,9 @@
           "note": "타인 쉐어링크에서 추출한 상품 직링크로 복구"
         }
       ],
-      "affiliate_provider": null
+      "affiliate_provider": null,
+      "ended_at": "2026-12-29T12:40:00+09:00",
+      "end_reason": "활성 총량 조정으로 종료 (2026-12-28 게시, 토스쇼핑 가격 재확인 불가)"
     },
     {
       "id": "pulmuone-natto-30",

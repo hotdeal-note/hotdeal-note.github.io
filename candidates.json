@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-29T06:03:23+09:00",
+ "updated_at": "2026-12-29T12:40:00+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -5814,7 +5814,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-27T04:38:38+09:00",
    "source_checked_at": "2026-12-27 04:38",
@@ -5824,7 +5824,8 @@
     "views": 175,
     "posted": "4시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "traditional-injeolmi-20g-75"
   },
   {
    "id": "eomisae-217773793",
@@ -5891,7 +5892,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-27T08:30:42+09:00",
    "source_checked_at": "2026-12-27 08:30",
@@ -5901,7 +5902,8 @@
     "views": 217,
     "posted": "8시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "dreamium-inositol-30-3"
   },
   {
    "id": "ppomppu-759075",
@@ -7558,7 +7560,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T06:03:22+09:00",
    "source_checked_at": "2026-12-29 06:03",
@@ -7568,7 +7570,8 @@
     "views": 177,
     "posted": "5시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "mantova-olive-oil-500ml-2"
   },
   {
    "id": "ppomppu-759417",
@@ -7637,7 +7640,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T06:03:22+09:00",
    "source_checked_at": "2026-12-29 06:03",
@@ -7647,7 +7650,7 @@
     "views": 2348,
     "posted": "00:09"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "2026-12-29 확인: 오늘의집 상품 페이지 가격 30,000원으로 후보가 13,500원과 달라 제외"
   },
   {
    "id": "eomisae-218050097",
@@ -7714,7 +7717,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T06:03:22+09:00",
    "source_checked_at": "2026-12-29 06:03",
@@ -7724,7 +7727,8 @@
     "views": 201,
     "posted": "5시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "ashley-fried-rice-230g-12"
   },
   {
    "id": "ppomppu-759420",
