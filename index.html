@@ -203,6 +203,37 @@
     font-size: 12.5px; line-height: 1.55; word-break: keep-all;
   }
   .ended-banner b { color: var(--ink); }
+
+  /* search */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+  .search-wrap { position: sticky; top: 0; z-index: 10; background: #fff; padding: 10px 0 12px; margin: -6px 0 4px; }
+  .search-box { position: relative; display: flex; align-items: center; background: #f6f8fb; border: 1.5px solid var(--line); border-radius: 14px; transition: border-color .15s, background .15s; }
+  .search-box:focus-within { border-color: var(--brand); background: #fff; }
+  .search-icon { position: absolute; left: 13px; color: var(--muted); pointer-events: none; display: flex; }
+  .search-input { width: 100%; border: 0; background: transparent; padding: 13px 40px 13px 40px; font-size: 16px; color: var(--ink); outline: none; -webkit-appearance: none; font-family: inherit; letter-spacing: -.3px; }
+  .search-input::placeholder { color: #a3adb9; }
+  .search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
+  .search-clear { position: absolute; right: 7px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: #e8ecf2; color: #566270; font-size: 13px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: inherit; }
+  .search-clear[hidden] { display: none; }
+  .search-meta { font-size: 12.5px; color: var(--muted); margin: 2px 2px 12px; }
+  .search-meta b { color: var(--ink2); }
+  .section-divider { display: flex; align-items: center; gap: 8px; margin: 22px 0 12px; font-size: 13px; font-weight: 800; color: #566270; letter-spacing: -.3px; }
+  .section-divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .empty-state { background: #f6f8fb; border: 1px solid var(--line); border-radius: var(--radius); padding: 34px 20px; text-align: center; }
+  .empty-state b { display: block; font-size: 15px; font-weight: 800; letter-spacing: -.3px; margin-bottom: 6px; }
+  .empty-state p { margin: 0 0 14px; font-size: 12.5px; color: var(--muted); line-height: 1.55; word-break: keep-all; }
+  .btn-reset { border: 0; border-radius: 10px; padding: 10px 18px; font-size: 13px; font-weight: 800; background: var(--ink); color: #fff; cursor: pointer; font-family: inherit; }
+
+  /* price trend */
+  .trend { display: flex; align-items: center; gap: 9px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--line); }
+  .trend__spark { flex: none; display: flex; }
+  .trend__txt { font-size: 11.5px; color: #566270; line-height: 1.45; letter-spacing: -.2px; word-break: keep-all; }
+  .trend__txt b { color: var(--brand); }
+  .trend__txt b.up { color: var(--hot); }
+  .pastlist { list-style: none; margin: 10px 0 0; padding: 0; }
+  .pastlist li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 2px; border-top: 1px dashed var(--line); font-size: 12.5px; color: var(--ink2); }
+  .pastlist li span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pastlist li b { flex: none; color: var(--ink); }
 </style>
 </head>
 <body>
@@ -225,7 +256,8 @@
   var FONT = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif';
 
   var app = document.getElementById('app');
-  var state = { data: null, chart: null, showPast: false };
+  var state = { data: null, chart: null, showPast: false, query: '', trendCache: {} };
+  try { state.query = new URLSearchParams(window.location.search).get('q') || ''; } catch (e) { state.query = ''; }
 
   /* ---------- helpers ---------- */
 
@@ -330,14 +362,247 @@
     }
   }
 
+
+  /* ---------- search & price trend ---------- */
+
+  function normKey(v) { return String(v || '').toLowerCase().replace(/\s+/g, ''); }
+
+  function searchKey(deal) {
+    return [deal.title, deal.mall, deal.category, deal.brand].map(normKey).join('|');
+  }
+
+  /* 띄어쓰기 무시 + 다중 키워드 AND 부분 일치 */
+  function matchesQuery(deal, rawQuery) {
+    var tokens = String(rawQuery || '').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    if (!tokens.length) return true;
+    var key = searchKey(deal);
+    return tokens.every(function (t) { return key.indexOf(normKey(t)) !== -1; });
+  }
+
+  function syncQueryUrl() {
+    try {
+      var url = new URL(window.location.href);
+      var q = state.query.trim();
+      if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+      url.searchParams.delete('id');
+      window.history.replaceState(window.history.state, '', url.pathname + url.search);
+    } catch (e) { /* noop */ }
+  }
+
+  /* 같은 상품 판별: 용량·수량·등급이 다르면 다른 상품으로 본다 (오매칭 방지) */
+  function extractSpecs(rawTitle) {
+    var t = String(rawTitle || '').toLowerCase().replace(/,/g, '');
+    var measures = [], counts = [], tiers = [], m;
+    var reM = /(\d+(?:\.\d+)?)\s*(ml|l|g|kg|mg|gb|tb|inch|인치|mm|cm)/g;
+    while ((m = reM.exec(t))) measures.push(m[1] + m[2]);
+    var reC = /(\d+)\s*\+\s*(\d+)|(\d+)\s*(개|입|캔|병|팩|박스|롤|매|봉|ea|p|set|세트)|[x×*]\s*(\d+)/g;
+    while ((m = reC.exec(t))) counts.push(m[1] ? (m[1] + '+' + m[2]) : ((m[3] || m[5]) + 'qty'));
+    var reT = /(프로|pro|max|ultra|plus|mini|lite|air|제로|zero|디카페인|라이트|무선|유선)/g;
+    while ((m = reT.exec(t))) tiers.push(m[1]);
+    var core = t.replace(/\[.*?\]|\(.*?\)|특가|핫딜|무료배송|무배|역대가|최저가|할인|쿠폰|체감가|카드할인/g, ' ')
+      .replace(/(\d+(?:\.\d+)?)\s*(ml|l|g|kg|mg|gb|tb|inch|인치|mm|cm|개|입|캔|병|팩|박스|롤|매|봉)/g, ' ')
+      .replace(/[^a-z0-9가-힣\s]/g, ' ').split(/\s+/)
+      .filter(function (w) { return w.length >= 2; });
+    var tokenSet = {};
+    core.forEach(function (w) { tokenSet[w] = true; });
+    return {
+      specKey: JSON.stringify({ m: measures.sort(), c: counts.sort(), t: tiers.sort() }),
+      tokens: tokenSet
+    };
+  }
+
+  function jaccard(a, b) {
+    var ka = Object.keys(a), kb = Object.keys(b);
+    if (!ka.length || !kb.length) return 0;
+    var inter = ka.filter(function (w) { return b[w]; }).length;
+    return inter / (ka.length + kb.length - inter);
+  }
+
+  function isSameProduct(target, cand) {
+    var p1 = dealPrice(target), p2 = dealPrice(cand);
+    if (!p1 || !p2) return false;
+    var ratio = p2 / p1;
+    if (ratio < 0.45 || ratio > 2.2) return false;
+    var s1 = extractSpecs(target.title), s2 = extractSpecs(cand.title);
+    if (s1.specKey !== s2.specKey) return false;
+    return jaccard(s1.tokens, s2.tokens) >= 0.68;
+  }
+
+  /* 현재 딜 history + 같은 상품 과거 딜 history를 모아 시계열 구성.
+     관측된 값만 쓴다. 과거 비교점이 없으면 summary는 빈 문자열. */
+  function buildTrend(deal) {
+    if (state.trendCache[deal.id]) return state.trendCache[deal.id];
+    var all = (state.data && state.data.deals) || [];
+    var matched = all.filter(function (d) {
+      return d.id !== deal.id && d.status !== 'held' && isSameProduct(deal, d);
+    });
+    var byDate = {};
+    function addPoints(list) {
+      (list || []).forEach(function (h) {
+        var price = toNum(h && h.price);
+        var date = String((h && h.date) || '').slice(0, 10);
+        if (!price || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return;
+        if (!byDate[date] || price < byDate[date]) byDate[date] = price;
+      });
+    }
+    matched.forEach(function (d) { addPoints(d.history); });
+    /* 같은 딜의 이전 관측 가격도 과거 비교점에 포함 (최신 날짜 제외) */
+    var ownDates = (deal.history || []).map(function (h) {
+      return String((h && h.date) || '').slice(0, 10);
+    }).filter(function (d) { return /^\d{4}-\d{2}-\d{2}$/.test(d); }).sort();
+    var latestOwn = ownDates.length ? ownDates[ownDates.length - 1] : '';
+    addPoints((deal.history || []).filter(function (h) {
+      return String((h && h.date) || '').slice(0, 10) < latestOwn;
+    }));
+    var pastDates = Object.keys(byDate).sort();
+    var pastLow = pastDates.length
+      ? Math.min.apply(null, pastDates.map(function (d) { return byDate[d]; })) : null;
+    addPoints(deal.history);
+    var series = Object.keys(byDate).sort().map(function (d) {
+      return { date: d, price: byDate[d] };
+    });
+    var cur = dealPrice(deal);
+    var summary = '';
+    if (pastLow !== null && cur) {
+      if (cur <= pastLow) {
+        summary = '이전 관측 최저가(' + won(pastLow) + ') 수준이에요';
+      } else {
+        var pct = Math.round((cur / pastLow - 1) * 100);
+        summary = '이전 최저 ' + won(pastLow) + '보다 ' + pct + '% 비싸요';
+      }
+    }
+    var trend = { series: series, matched: matched, pastLow: pastLow, summary: summary };
+    state.trendCache[deal.id] = trend;
+    return trend;
+  }
+
+  function sparkline(series, w, h) {
+    if (!series || series.length < 2) return '';
+    var prices = series.map(function (p) { return p.price; });
+    var min = Math.min.apply(null, prices), max = Math.max.apply(null, prices);
+    var range = (max - min) || 1;
+    var pts = series.map(function (p, i) {
+      var x = 2 + (w - 4) * (i / (series.length - 1));
+      var y = 2 + (h - 4) * (1 - (p.price - min) / range);
+      return x.toFixed(1) + ',' + y.toFixed(1);
+    }).join(' ');
+    var last = pts.split(' ').pop().split(',');
+    return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true">'
+      + '<polyline points="' + pts + '" fill="none" stroke="#1f8a52" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>'
+      + '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="2.4" fill="#1f8a52"/></svg>';
+  }
+
+  function trendHtml(deal) {
+    var trend = buildTrend(deal);
+    if (!trend.summary) {
+      /* 추이 데이터가 없으면 검증된 비교 필드만 한 줄로 (없는 값은 표시 안 함) */
+      var bits = [];
+      if (toNum(deal.avg_30d) !== null) bits.push('30일 평균 ' + won(deal.avg_30d));
+      if (toNum(deal.official_low) !== null) bits.push('공식 역대최저 ' + won(deal.official_low));
+      if (toNum(deal.danawa_low) !== null) bits.push('타사 최저 ' + won(deal.danawa_low));
+      if (!bits.length) return '';
+      return '<div class="trend"><span class="trend__txt">' + esc(bits.join(' · ')) + '</span></div>';
+    }
+    var up = dealPrice(deal) > trend.pastLow;
+    var spark = sparkline(trend.series, 64, 22);
+    return '<div class="trend">'
+      + (spark ? '<span class="trend__spark">' + spark + '</span>' : '')
+      + '<span class="trend__txt"><b' + (up ? ' class="up"' : '') + '>' + esc(trend.summary) + '</b>'
+      + ' · 수집 기준 ' + trend.series.length + '개 시점</span></div>';
+  }
+
   /* ---------- list ---------- */
+
+  function cardHtml(deal) {
+    var price = dealPrice(deal);
+    var ended = !isActive(deal);
+    var html = '<li><a class="card' + (ended ? ' card--ended' : '') + '" href="?id=' + encodeURIComponent(deal.id) + '" data-deal="' + esc(deal.id) + '">';
+    html += '<div class="card__top">';
+    if (ended) html += '<span class="chip chip--ended">종료</span>';
+    if (deal.brand) html += '<span class="chip chip--brand">' + esc(deal.brand) + '</span>';
+    if (deal.mall) html += '<span class="chip chip--ship">' + esc(deal.mall) + '</span>';
+    else if (deal.shipping) html += '<span class="chip chip--ship">' + esc(deal.shipping) + '</span>';
+    if (!ended && deal.badge) html += '<span class="badge">' + esc(deal.badge) + '</span>';
+    html += '</div>';
+    html += '<p class="card__title">' + esc(deal.title) + '</p>';
+    html += '<div class="card__row">';
+    html += '<span class="card__price">' + (price === null ? '—' : comma(price)) + '<span>원</span></span>';
+    var dt = discountText(deal);
+    if (dt) {
+      html += '<span class="card__off">' + esc(dt) + '</span>';
+    } else if (deal.danawa_low !== null && deal.danawa_low !== undefined) {
+      html += '<span class="card__off card__off--muted">타사 최저 ' + won(deal.danawa_low) + '</span>';
+    }
+    html += '</div>';
+    if (!ended && deal.deadline) html += '<p class="card__dead">' + esc(deal.deadline) + '</p>';
+    html += '<div class="card__foot"><span>' + esc(ended ? dots(dealDate(deal)) + ' 종료된 딜' : dealPriceLabel(deal)) + '</span><span class="card__go">시세 보기 →</span></div>';
+    html += trendHtml(deal);
+    html += '</a></li>';
+    return html;
+  }
+
+  function renderResults() {
+    var box = document.getElementById('deal-results');
+    if (!box) return;
+    var deals = (state.data && state.data.deals) || [];
+    var active = deals.filter(isActive).sort(byNewest);
+    var past = deals.filter(function (d) { return d.status === 'ended'; }).sort(byNewest);
+    var q = state.query.trim();
+    var html = '';
+    var visible = [];
+
+    if (q) {
+      var matchedActive = active.filter(function (d) { return matchesQuery(d, q); });
+      var matchedPast = past.filter(function (d) { return matchesQuery(d, q); });
+      visible = matchedActive.concat(matchedPast);
+      if (!visible.length) {
+        html += '<div class="empty-state"><b>‘' + esc(q) + '’ 딜이 아직 없어요</b>'
+          + '<p>상품명을 조금 짧게 검색해 보세요.<br>새 딜이 올라오면 이곳에서 바로 찾을 수 있어요.</p>'
+          + '<button type="button" class="btn-reset" data-reset-search>전체 목록 보기</button></div>';
+        if (active.length) {
+          html += '<div class="section-divider">지금 핫딜</div>';
+          html += '<ul class="list">' + active.slice(0, 5).map(cardHtml).join('') + '</ul>';
+          visible = active.slice(0, 5);
+        }
+      } else {
+        html += '<p class="search-meta">‘<b>' + esc(q) + '</b>’ 검색 결과 <b>' + visible.length + '</b>건'
+          + (matchedActive.length ? ' · 지금 살 수 있는 딜 ' + matchedActive.length + '건' : ' · 지금은 종료된 딜만 있어요')
+          + '</p>';
+        if (matchedActive.length) {
+          html += '<ul class="list">' + matchedActive.map(cardHtml).join('') + '</ul>';
+        }
+        if (matchedPast.length) {
+          html += '<div class="section-divider">지난 딜 · 가격 참고용 (' + matchedPast.length + ')</div>';
+          html += '<ul class="list">' + matchedPast.map(cardHtml).join('') + '</ul>';
+        }
+      }
+    } else {
+      var shown = state.showPast ? past : active;
+      visible = shown;
+      if (!shown.length) {
+        html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : '아직 등록된 딜이 없어요')
+          + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
+      } else {
+        html += '<ul class="list">' + shown.map(cardHtml).join('') + '</ul>';
+      }
+      if (past.length) {
+        html += '<button class="past-toggle" type="button" data-past-toggle>'
+          + (state.showPast ? '지금 핫딜로 돌아가기' : '지난 딜 ' + past.length + '건 보기 (가격 참고용)')
+          + '</button>';
+      }
+    }
+
+    if (visible.some(isAffiliate)) {
+      html += '<p class="disc">' + esc(site().disclosure || DISCLOSURE) + '</p>';
+    }
+    box.innerHTML = html;
+  }
 
   function renderList(notice) {
     destroyChart();
     var deals = (state.data && state.data.deals) || [];
     var active = deals.filter(isActive).sort(byNewest);
     var past = deals.filter(function (d) { return d.status === 'ended'; }).sort(byNewest);
-    var shown = state.showPast ? past : active;
     var latest = active.reduce(function (acc, d) {
       var u = dealDate(d);
       return u > acc ? u : acc;
@@ -347,60 +612,56 @@
     html += '<header class="top">';
     html += '<div class="top__row"><h1 class="top__title">' + esc(siteTitle()) + '</h1></div>';
     html += '<p class="top__sub">' + (latest ? dots(latest) + ' 기준 · ' : '')
-      + (state.showPast
-        ? '지난 딜 <b>' + past.length + '</b>건 (종료된 가격이에요)'
-        : '오늘의 핫딜 <b>' + active.length + '</b>건')
-      + '</p>';
+      + '오늘의 핫딜 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
     html += '</header>';
 
     if (notice) html += '<p class="notice">' + esc(notice) + '</p>';
 
-    if (!shown.length) {
-      html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : '아직 등록된 딜이 없어요')
-        + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
-    } else {
-      html += '<ul class="list">';
-      shown.forEach(function (deal) {
-        var price = dealPrice(deal);
-        var ended = !isActive(deal);
-        html += '<li><a class="card' + (ended ? ' card--ended' : '') + '" href="?id=' + encodeURIComponent(deal.id) + '" data-deal="' + esc(deal.id) + '">';
-        html += '<div class="card__top">';
-        if (ended) html += '<span class="chip chip--ended">종료</span>';
-        if (deal.brand) html += '<span class="chip chip--brand">' + esc(deal.brand) + '</span>';
-        if (deal.mall) html += '<span class="chip chip--ship">' + esc(deal.mall) + '</span>';
-        else if (deal.shipping) html += '<span class="chip chip--ship">' + esc(deal.shipping) + '</span>';
-        if (!ended && deal.badge) html += '<span class="badge">' + esc(deal.badge) + '</span>';
-        html += '</div>';
-        html += '<p class="card__title">' + esc(deal.title) + '</p>';
-        html += '<div class="card__row">';
-        html += '<span class="card__price">' + (price === null ? '—' : comma(price)) + '<span>원</span></span>';
-        var dt = discountText(deal);
-        if (dt) {
-          html += '<span class="card__off">' + esc(dt) + '</span>';
-        } else if (deal.danawa_low !== null && deal.danawa_low !== undefined) {
-          html += '<span class="card__off card__off--muted">타사 최저 ' + won(deal.danawa_low) + '</span>';
-        }
-        html += '</div>';
-        if (!ended && deal.deadline) html += '<p class="card__dead">' + esc(deal.deadline) + '</p>';
-        html += '<div class="card__foot"><span>' + esc(ended ? dots(dealDate(deal)) + ' 종료된 딜' : dealPriceLabel(deal)) + '</span><span class="card__go">시세 보기 →</span></div>';
-        html += '</a></li>';
-      });
-      html += '</ul>';
-    }
-
-    if (past.length) {
-      html += '<button class="past-toggle" type="button" data-past-toggle>'
-        + (state.showPast ? '지금 핫딜로 돌아가기' : '지난 딜 ' + past.length + '건 보기 (가격 참고용)')
-        + '</button>';
-    }
-
-    if (shown.some(isAffiliate)) {
-      html += '<p class="disc">' + esc(site().disclosure || DISCLOSURE) + '</p>';
-    }
+    html += '<div class="search-wrap" role="search">'
+      + '<label class="sr-only" for="deal-search">상품명, 브랜드, 쇼핑몰 검색</label>'
+      + '<div class="search-box">'
+      + '<span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></span>'
+      + '<input id="deal-search" class="search-input" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"'
+      + ' placeholder="찾는 물품 검색 (예: 모니터, 쿠팡 두유)" value="' + esc(state.query) + '">'
+      + '<button type="button" id="search-clear" class="search-clear" aria-label="검색어 지우기"'
+      + (state.query ? '' : ' hidden') + '>✕</button>'
+      + '</div></div>';
+    html += '<div id="deal-results" aria-live="polite"></div>';
 
     app.innerHTML = html;
     document.title = siteTitle();
     window.scrollTo(0, 0);
+
+    var input = document.getElementById('deal-search');
+    var clearBtn = document.getElementById('search-clear');
+    var timer = null;
+    function applySearch(val) {
+      state.query = val;
+      state.showPast = false;
+      syncQueryUrl();
+      renderResults();
+    }
+    input.addEventListener('input', function () {
+      clearBtn.hidden = !input.value;
+      clearTimeout(timer);
+      timer = setTimeout(function () { applySearch(input.value); }, 160);
+    });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        clearTimeout(timer);
+        applySearch(input.value);
+        input.blur();
+      }
+    });
+    clearBtn.addEventListener('click', function () {
+      input.value = '';
+      clearBtn.hidden = true;
+      applySearch('');
+      input.focus();
+    });
+
+    renderResults();
   }
 
   /* ---------- detail ---------- */
@@ -500,6 +761,21 @@
       html += '<section class="why"><h3>왜 지금 사도 될까?</h3><ul>';
       deal.reasons.forEach(function (r) { html += '<li>' + esc(r) + '</li>'; });
       html += '</ul></section>';
+    }
+
+    /* 같은 상품 과거 딜 가격 (수집 기준, 매칭된 것만) */
+    var trend = buildTrend(deal);
+    if (trend.matched.length && trend.summary) {
+      html += '<section class="why"><h3>가격 추이 · 과거 딜과 비교</h3>';
+      var sparkBig = sparkline(trend.series, 120, 36);
+      if (sparkBig) html += '<div class="trend" style="border-top:0;margin-top:2px;padding-top:0"><span class="trend__spark">' + sparkBig + '</span>'
+        + '<span class="trend__txt"><b' + (dPrice > trend.pastLow ? ' class="up"' : '') + '>' + esc(trend.summary) + '</b>'
+        + ' · 수집 기준 ' + trend.series.length + '개 시점</span></div>';
+      html += '<ul class="pastlist">';
+      trend.matched.slice().sort(byNewest).slice(0, 5).forEach(function (d) {
+        html += '<li><span>' + esc(dots(dealDate(d))) + ' · ' + esc(d.title) + '</span><b>' + won(dealPrice(d)) + '</b></li>';
+      });
+      html += '</ul><p class="note">같은 상품으로 보이는 과거 딜만 모아 비교했어요. 구성·옵션이 다르면 가격이 다를 수 있습니다.</p></section>';
     }
 
     /* cta */
@@ -857,7 +1133,8 @@
   }
 
   function go(path, id) {
-    var url = id ? (path + '?id=' + encodeURIComponent(id)) : path;
+    var url = id ? (path + '?id=' + encodeURIComponent(id))
+      : (state.query.trim() ? path + '?q=' + encodeURIComponent(state.query.trim()) : path);
     try {
       if (window.history && window.history.pushState) {
         window.history.pushState({ id: id || null }, '', url);
@@ -887,11 +1164,20 @@
       return;
     }
 
+    var reset = t.closest('[data-reset-search]');
+    if (reset) {
+      e.preventDefault();
+      state.query = '';
+      syncQueryUrl();
+      renderList('');
+      return;
+    }
+
     var toggle = t.closest('[data-past-toggle]');
     if (toggle) {
       e.preventDefault();
       state.showPast = !state.showPast;
-      renderList('');
+      renderResults();
     }
   });
 
