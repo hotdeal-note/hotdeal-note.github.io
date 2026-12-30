@@ -6388,5 +6388,59 @@
   "lowest_price": 17600,
   "last_price": 17600,
   "observations": 1
+ },
+ "etoland-9701609": {
+  "title": "리프레쉬 맥반석오징어, 1kg, 42-90미 내외, 1개",
+  "source": "etoland",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "lowest_price": 40900,
+  "last_price": 40900,
+  "observations": 1
+ },
+ "dealbada-573637": {
+  "title": "아디다스 풀핑거 겨울방한 러닝장갑",
+  "source": "dealbada",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "lowest_price": 21230,
+  "last_price": 21230,
+  "observations": 1
+ },
+ "eomisae-218338089": {
+  "title": "백설 찹쌀호떡믹스 400g 2박스",
+  "source": "eomisae",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "lowest_price": 3980,
+  "last_price": 3980,
+  "observations": 1
+ },
+ "etoland-9701688": {
+  "title": "지노바 OpenRide 오픈형 블루투스 무선 이어폰, 블랙, 1개",
+  "source": "etoland",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "lowest_price": 39900,
+  "last_price": 39900,
+  "observations": 1
+ },
+ "dealbada-573636": {
+  "title": "필립스 1200시리즈 전자동 커피머신 라떼클래식 EP1220/19",
+  "source": "dealbada",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "lowest_price": 296670,
+  "last_price": 296670,
+  "observations": 1
+ },
+ "eomisae-218337051": {
+  "title": "바프 카라멜 앤 치즈 팝콘, 80g, 4개",
+  "source": "eomisae",
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31",
+  "lowest_price": 3960,
+  "last_price": 3960,
+  "observations": 1
  }
 }
