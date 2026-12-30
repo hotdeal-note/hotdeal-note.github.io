@@ -7523,7 +7523,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T19:15:08+09:00",
    "source_checked_at": "2026-12-28 19:15",
@@ -7533,7 +7533,8 @@
     "views": null,
     "posted": "Mon, 28 Dec 2026 18:49:22 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "lotte-abc-choco-cookie-apple-130g-2"
   },
   {
    "id": "etoland-9696802",
@@ -8746,7 +8747,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T18:12:24+09:00",
    "source_checked_at": "2026-12-30 18:12",
@@ -8756,7 +8757,8 @@
     "views": 340,
     "posted": "17시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "dongwha-sodahwal-lemonlime-500ml-24"
   },
   {
    "id": "ppomppu-759722",
@@ -8825,7 +8827,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T18:12:24+09:00",
    "source_checked_at": "2026-12-30 18:12",
@@ -8835,7 +8837,8 @@
     "views": 1592,
     "posted": "00:19"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "sosorak-osaek-tteokguk-tteok-600g-3"
   },
   {
    "id": "eomisae-218273275",
@@ -8863,7 +8866,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T18:12:24+09:00",
    "source_checked_at": "2026-12-30 18:12",
@@ -8873,7 +8876,8 @@
     "views": null,
     "posted": "Wed, 30 Dec 2026 17:41:20 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "pulmuone-mozzarella-hotdog-9"
   },
   {
    "id": "etoland-9699020",
@@ -8902,7 +8906,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T18:12:24+09:00",
    "source_checked_at": "2026-12-30 18:12",
@@ -8912,7 +8916,8 @@
     "views": 343,
     "posted": "17시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "farmboss-busa-apple-4kg"
   },
   {
    "id": "ppomppu-759724",

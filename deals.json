@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T17:39:15+09:00",
+  "updated_at": "2026-12-30T22:58:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,163 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "dongwha-sodahwal-lemonlime-500ml-24",
+      "title": "동화약품 부채표 소다활 레몬라임맛 제로탄산, 500ml, 24개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 18200,
+      "unit_price": "개당 약 758원",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/2692677785",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%8F%99%ED%99%94%EC%95%BD%ED%92%88-%EB%B6%84%EC%B1%84%ED%91%9C-%EC%86%8C%EB%8B%A4%ED%99%9C-%EB%A0%88%EB%AA%BC%EB%9D%BC%EC%9E%84%EB%A7%9B-%EC%A0%9C%EB%A1%9C%ED%83%84%EC%82%B0-500ml-24%EA%B0%9C-9699021",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "500ml 24개 18,200원 · 개당 약 758원 · 무료배송 표기",
+        "동화약품 공식 브랜드스토어 22,600원 대비 저렴",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 18200,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "official_low": 22600
+    },
+    {
+      "id": "farmboss-busa-apple-4kg",
+      "title": "팜보스 국내산 세척 부사 사과 가정용, 4kg내외, 1박스",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 10900,
+      "unit_price": "4kg내외 10,900원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/2689712311",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%8C%9C%EB%B3%B4%EC%8A%A4-%EA%B5%AD%EB%82%B4%EC%82%B0-%EC%84%B8%EC%B2%99-%EB%B6%80%EC%82%AC-%EC%82%AC%EA%B3%BC-%EA%B0%9C%EB%B3%84%ED%8F%AC%EC%9E%A5-%EA%B0%80%EC%A0%95%EC%9A%A9-4kg%EB%82%B4%EC%99%B8-30%EA%B3%AC%EB%82%B4%EC%99%B8-1%EB%B0%95%EC%8A%A4-9699020",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "국내산 세척 부사 4kg내외 10,900원 · 무료배송 표기",
+        "가정용이라 모양보다 맛·양 위주로 볼 때 괜찮은 구성",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 10900,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "sosorak-osaek-tteokguk-tteok-600g-3",
+      "title": "소소락 오색 수라상 떡국떡, 600g, 3개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 8500,
+      "unit_price": "600g 3봉 총 1.8kg 8,500원",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/81725935",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573632&page=1",
+      "source_note": "딜바다 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "국내산 오색떡국떡 600g 3봉 총 1.8kg 8,500원 · 무료배송 표기",
+        "새해 떡국 시즌 앞두고 미리 챙기기 좋은 가격",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 8500,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "pulmuone-mozzarella-hotdog-9",
+      "title": "풀무원 모짜렐라 핫도그, 80g, 9개입",
+      "mall": "쿠팡",
+      "category": "식품/음료",
+      "price": 9980,
+      "unit_price": "개당 약 1,109원",
+      "shipping": "배송 조건 확인 필요",
+      "score": 85,
+      "status": "active",
+      "published_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/2449079?itemId=20856920187&vendorItemId=71212009920",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218273275",
+      "source_note": "어미새 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "80g 9개입 9,980원 · 개당 약 1,109원",
+        "풀무원 공식몰 정가 16,440원 대비 저렴",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 9980,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "official_low": 16440
+    },
+    {
+      "id": "lotte-abc-choco-cookie-apple-130g-2",
+      "title": "롯데웰푸드 ABC초코쿠키 군위 사과, 130g, 2개",
+      "mall": "쿠팡",
+      "category": "식품/음료",
+      "price": 3790,
+      "unit_price": "130g 2개 3,790원",
+      "shipping": "배송 조건 확인 필요",
+      "score": 78,
+      "status": "active",
+      "published_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/9708699575?itemId=29052213790&vendorItemId=95978973376",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/217995435",
+      "source_note": "어미새 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "130g 2개 3,790원",
+        "군위 사과 맛 한정 구성으로 보이는 딜",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 3790,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
     {
       "id": "woongjin-prune-booster-200ml-12",
       "title": "웅진 푸른 부스터, 200ml x 12개",
@@ -481,9 +638,9 @@
       "unit_price": "팩당 408원 (190ml × 64팩)",
       "shipping": "무료배송 표기",
       "score": 90,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T20:40:32+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/1s1WsQh1",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -501,7 +658,9 @@
           "price": 26100,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T22:58:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "gaekfruits-coconut-sesame-cracker-520g-2",
@@ -512,9 +671,9 @@
       "unit_price": "박스당 4,950원 (520g × 2박스)",
       "shipping": "무료배송 표기",
       "score": 89,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T20:40:32+09:00",
-      "updated_at": "2026-12-28T20:40:32+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/xxSUQ6vk",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -532,7 +691,9 @@
           "price": 9900,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T22:58:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "letsclean-wet-mop-cloth-150",
@@ -543,9 +704,9 @@
       "unit_price": "매당 45원 (총 150매)",
       "shipping": "무료배송",
       "score": 84,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T20:40:32+09:00",
-      "updated_at": "2026-12-30T00:36:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
       "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3FgoodsCode%3D4892121855",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_provider": "linkprice",
@@ -563,7 +724,9 @@
           "price": 6800,
           "note": "어미새 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T22:58:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "healthfriend-probiotics-4months",
@@ -574,9 +737,9 @@
       "unit_price": "개월당 5,755원 (4개월분)",
       "shipping": "무료배송",
       "score": 82,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T20:40:32+09:00",
-      "updated_at": "2026-12-30T00:37:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
       "affiliate_url": "https://linkmoa.kr/click.php?m=auction&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3FItemNo%3DB477928532",
       "affiliate_label": "옥션에서 구매하기",
       "affiliate_provider": "linkprice",
@@ -594,7 +757,9 @@
           "price": 23020,
           "note": "딜바다 국내핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T22:58:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "seohaean-ganjang-gejang-2kg-2",
@@ -704,9 +869,9 @@
       "unit_price": "개당 4,460원 (1+1, 총 2개)",
       "shipping": "무료배송 표기",
       "score": 72,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T17:38:53+09:00",
-      "updated_at": "2026-12-30T00:37:00+09:00",
+      "updated_at": "2026-12-30T22:58:00+09:00",
       "affiliate_url": "https://linkmoa.kr/click.php?m=auction&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitempage3.auction.co.kr%2FDetailView.aspx%3Fitemno%3DA597411837",
       "affiliate_label": "옥션에서 구매하기",
       "affiliate_provider": "linkprice",
@@ -724,7 +889,9 @@
           "price": 8920,
           "note": "어미새 쇼핑정보 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T22:58:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "yonsei-soymilk-blackbean-190ml-72",
