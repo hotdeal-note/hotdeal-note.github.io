@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-30T10:30:25+09:00",
+ "updated_at": "2026-12-30T17:39:15+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -7680,7 +7680,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T06:03:23+09:00",
    "source_checked_at": "2026-12-29 06:03",
@@ -7690,7 +7690,8 @@
     "views": null,
     "posted": "Tue, 29 Dec 2026 03:32:12 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "ottogi-meat-bolognese-pasta-1292g-2"
   },
   {
    "id": "etoland-9696822",
@@ -8151,7 +8152,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T21:18:00+09:00",
    "source_checked_at": "2026-12-29 21:18",
@@ -8161,7 +8162,8 @@
     "views": null,
     "posted": "Tue, 29 Dec 2026 21:08:38 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "paldo-birak-sikhye-zero-238ml-36"
   },
   {
    "id": "etoland-9696828",
@@ -8426,7 +8428,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T05:22:43+09:00",
    "source_checked_at": "2026-12-30 05:22",
@@ -8436,7 +8438,8 @@
     "views": 159,
     "posted": "4시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "nutsgreen-low-sugar-choco-crunch-22"
   },
   {
    "id": "ppomppu-759612",
@@ -8466,7 +8469,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T05:22:42+09:00",
    "source_checked_at": "2026-12-30 05:22",
@@ -8476,7 +8479,8 @@
     "views": 1889,
     "posted": "Tue, 29 Dec 2026 15:07:31 GMT"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "뽐뿌 원글 403으로 구매 링크 확인 불가"
   },
   {
    "id": "etoland-9699032",
@@ -8505,7 +8509,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T10:30:24+09:00",
    "source_checked_at": "2026-12-30 10:30",
@@ -8515,7 +8519,8 @@
     "views": 237,
     "posted": "10시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "kitchenflower-double-black-kettle-18l"
   },
   {
    "id": "dealbada-573629",
@@ -8581,7 +8586,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T10:30:25+09:00",
    "source_checked_at": "2026-12-30 10:30",
@@ -8591,7 +8596,8 @@
     "views": null,
     "posted": "Wed, 30 Dec 2026 10:20:00 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "fanta-zero-orange-350ml-24"
   },
   {
    "id": "etoland-9699626",
@@ -8620,7 +8626,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T10:30:25+09:00",
    "source_checked_at": "2026-12-30 10:30",
@@ -8630,7 +8636,8 @@
     "views": 193,
     "posted": "4시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "woongjin-prune-booster-200ml-12"
   },
   {
    "id": "dealbada-573622",
@@ -8659,7 +8666,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T10:30:25+09:00",
    "source_checked_at": "2026-12-30 10:30",
@@ -8669,7 +8676,8 @@
     "views": 1482,
     "posted": "12-29"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "가격 상승 확인: G마켓 쿠폰가 17,380원 (후보 표기 16,990원, 2026-12-30 확인)"
   },
   {
    "id": "eomisae-218214639",
@@ -8698,7 +8706,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T10:30:25+09:00",
    "source_checked_at": "2026-12-30 10:30",
@@ -8708,7 +8716,8 @@
     "views": null,
     "posted": "Wed, 30 Dec 2026 09:54:22 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "원글 404로 구매 링크 확인 불가"
   }
  ]
 }

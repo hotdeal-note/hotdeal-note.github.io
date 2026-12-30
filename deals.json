@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T00:56:00+09:00",
+  "updated_at": "2026-12-30T17:39:15+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,195 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "woongjin-prune-booster-200ml-12",
+      "title": "웅진 푸른 부스터, 200ml x 12개",
+      "mall": "네이버쇼핑",
+      "category": "식품/음료",
+      "price": 12900,
+      "unit_price": "개당 1,075원 (200ml × 12개)",
+      "shipping": "무료배송 표기",
+      "score": 90,
+      "status": "active",
+      "published_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
+      "affiliate_url": "https://m.smartstore.naver.com/salim84/products/13983159661",
+      "affiliate_label": "네이버쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%9B%85%EC%A7%84-%ED%91%B8%EB%A5%B8-%EB%B6%80%EC%8A%A4%ED%84%B0-200ml-x-12%EA%B0%9C-9699626",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "200ml 12개 12,900원 · 무료배송 표기",
+        "쿠팡 관측가 26,000원(12개 구성) 대비 절반 수준",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 12900,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "danawa_low": 26000
+    },
+    {
+      "id": "ottogi-meat-bolognese-pasta-1292g-2",
+      "title": "오뚜기 미트 볼로냐 파스타4인, 1.292kg, 2개",
+      "mall": "쿠팡",
+      "category": "식품/간편식",
+      "price": 12890,
+      "unit_price": "4인분 × 2개, 1인분당 약 1,611원",
+      "shipping": "배송 조건 구매 페이지 확인",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/111244699?itemId=22126124347&vendorItemId=89172959070",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218050097",
+      "source_note": "어미새 기준 · 2026-12-30 확인",
+      "reasons": [
+        "4인분 1.292kg 2개(총 8인분) 12,890원",
+        "1개 구성 관측가 9,790원 대비 2개 구성이 유리한 가격",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 12890,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "paldo-birak-sikhye-zero-238ml-36",
+      "title": "팔도 비락식혜 제로, 238ml, 36개",
+      "mall": "쿠팡",
+      "category": "식품/음료",
+      "price": 15480,
+      "unit_price": "캔당 430원 (238ml × 36개)",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/8017247014?itemId=22392860117&vendorItemId=89437800768",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218156724",
+      "source_note": "어미새 기준 · 2026-12-30 확인",
+      "reasons": [
+        "238ml 36캔 15,480원 · 캔당 430원",
+        "같은 구성 타사 관측가 18,300원보다 저렴",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 15480,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "danawa_low": 18300
+    },
+    {
+      "id": "kitchenflower-double-black-kettle-18l",
+      "title": "키친플라워 더블 블랙 전기포트, 1.8L, 1개",
+      "mall": "토스쇼핑",
+      "category": "주방용품",
+      "price": 15200,
+      "unit_price": "1.8L 1개 15,200원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
+      "affiliate_url": "https://toss.shopping/t/379047145",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%82%A4%EC%B9%9C%ED%94%8C%EB%9D%BC%EC%9B%8C-%EB%8D%94%EB%B8%94-%EB%B8%94%EB%9E%99-%EC%A0%84%EA%B8%B0%ED%8F%AC%ED%8A%B8-1-8l-1%EA%B0%9C-9699032",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "1.8L 대용량 전기포트 15,200원 · 무료배송 표기",
+        "상품평 169개 · 평점 4.4점",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 15200,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "nutsgreen-low-sugar-choco-crunch-22",
+      "title": "넛츠그린 저당 마일드 초콜릿 크런치, 22개입, 1개",
+      "mall": "토스쇼핑",
+      "category": "식품/간식",
+      "price": 10730,
+      "unit_price": "개당 약 488원 (22개입)",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
+      "affiliate_url": "https://toss.shopping/t/1186691271",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%84%9B%EC%B8%A0%EA%B7%B8%EB%A6%B0-%EC%A0%80%EB%8B%B9-%EB%A7%88%EC%9D%BC%EB%93%9C-%EC%B4%88%EC%BD%9C%EB%A6%BF-%ED%81%AC%EB%9F%B0%EC%B9%98-22%EA%B0%9C%EC%9E%85-1%EA%B0%9C-9699156",
+      "source_note": "이토랜드 핫딜 기준 · 2026-12-30 확인",
+      "reasons": [
+        "22개입 10,730원 · 무료배송 표기",
+        "최근 평균 관측가 12,761원보다 저렴",
+        "상품평 143개 · 평점 4.7점",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 10730,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "avg_30d": 12761
+    },
+    {
+      "id": "fanta-zero-orange-350ml-24",
+      "title": "환타 제로 오렌지, 350ml, 24개",
+      "mall": "쿠팡",
+      "category": "식품/음료",
+      "price": 12560,
+      "unit_price": "캔당 약 523원 (350ml × 24개)",
+      "shipping": "배송 조건 구매 페이지 확인",
+      "score": 80,
+      "status": "active",
+      "published_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/7854756118",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218217362",
+      "source_note": "어미새 기준 · 2026-12-30 확인",
+      "reasons": [
+        "350ml 24캔 12,560원 · 캔당 약 523원",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 12560,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
     {
       "id": "lg-monitor-24u421a-coupang",
       "title": "LG전자 FHD PC모니터 24U421A, 60.4cm",
@@ -416,9 +605,9 @@
       "unit_price": "kg당 7,308원 (2kg × 2개, 총 4kg)",
       "shipping": "무료배송 표기",
       "score": 82,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T17:38:53+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/53tEi7xc",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -436,7 +625,9 @@
           "price": 29230,
           "note": "딜바다 국내핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T17:39:15+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "roroboa-pook-gomsot-12l",
@@ -447,9 +638,9 @@
       "unit_price": "12L 1개",
       "shipping": "무료배송 표기",
       "score": 80,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T17:38:53+09:00",
-      "updated_at": "2026-12-28T17:38:53+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
       "affiliate_url": "https://store.kakao.com/dealandgo/products/796458603",
       "affiliate_label": "카카오톡딜에서 구매하기",
       "affiliate_provider": null,
@@ -467,7 +658,9 @@
           "price": 29900,
           "note": "딜바다 국내핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T17:39:15+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "handon-dwitgogi-500g-4",
@@ -478,9 +671,9 @@
       "unit_price": "팩당 4,245원 (500g × 4팩) · kg당 8,490원",
       "shipping": "무료배송 표기",
       "score": 79,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T17:38:53+09:00",
-      "updated_at": "2026-12-30T00:36:00+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
       "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4901909647",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_provider": "linkprice",
@@ -498,7 +691,9 @@
           "price": 16980,
           "note": "딜바다 국내핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T17:39:15+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "monocare-multitap-2gu-1-1",
@@ -639,9 +834,9 @@
       "unit_price": "개당 3,483원 (300g × 12개)",
       "shipping": "무료배송 표기",
       "score": 87,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/l8t405Mn",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -659,7 +854,9 @@
           "price": 41800,
           "note": "이토랜드 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T17:39:15+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "drhar-toothbrush-sterilizer-2",
@@ -670,9 +867,9 @@
       "unit_price": "2구 1개",
       "shipping": "무료배송 표기",
       "score": 84,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/JSLQgZgq",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -690,7 +887,9 @@
           "price": 27300,
           "note": "이토랜드 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T17:39:15+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "sports-socks-black-10",
@@ -701,9 +900,9 @@
       "unit_price": "개당 933원 (10개)",
       "shipping": "무료배송 표기",
       "score": 83,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-28T12:37:32+09:00",
-      "updated_at": "2026-12-28T12:37:32+09:00",
+      "updated_at": "2026-12-30T17:39:15+09:00",
       "affiliate_url": "https://toss.shopping/_m/f6qn3Fw",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -721,7 +920,9 @@
           "price": 9330,
           "note": "이토랜드 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-30T17:39:15+09:00",
+      "end_reason": "활성 상한(20건) 유지 위한 오래된 딜 교체"
     },
     {
       "id": "oegatjip-galbitang-650g-5",
