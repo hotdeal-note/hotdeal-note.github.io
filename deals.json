@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T12:50:00+09:00",
+  "updated_at": "2026-12-31T12:49:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -47,9 +47,9 @@
       "unit_price": "600g 2개 11,780원 · 개당 5,890원",
       "shipping": "무료배송 표기",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T12:50:00+09:00",
-      "updated_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:49:00+09:00",
       "affiliate_url": "https://www.coupang.com/vp/products/8830227246?itemId=19224731547&vendorItemId=86341401184",
       "affiliate_label": "쿠팡에서 구매하기",
       "affiliate_provider": null,
@@ -68,7 +68,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "danawa_low": 19800
+      "danawa_low": 19800,
+      "ended_at": "2026-12-31T12:49:00+09:00",
+      "end_reason": "품절(사용자 확인)"
     },
     {
       "id": "purutdam-cabbage-juice-100ml-60",
