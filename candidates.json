@@ -8986,7 +8986,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T02:14:28+09:00",
    "source_checked_at": "2026-12-31 02:14",
@@ -8996,7 +8996,8 @@
     "views": 98,
     "posted": "1시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "cheongdam-sobulgogi-japchae-500g-2"
   },
   {
    "id": "ppomppu-759783",
@@ -9103,7 +9104,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T02:14:28+09:00",
    "source_checked_at": "2026-12-31 02:14",
@@ -9113,7 +9114,8 @@
     "views": null,
     "posted": "Thu, 31 Dec 2026 01:00:00 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "dahyang-smoked-duck-600g-2"
   },
   {
    "id": "etoland-9701674",
@@ -9142,7 +9144,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T02:14:28+09:00",
    "source_checked_at": "2026-12-31 02:14",
@@ -9152,7 +9154,8 @@
     "views": 100,
     "posted": "1시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "nuldam-protein-slab-600g-2"
   },
   {
    "id": "ppomppu-759784",
@@ -9298,7 +9301,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T07:53:42+09:00",
    "source_checked_at": "2026-12-31 07:53",
@@ -9308,7 +9311,8 @@
     "views": null,
     "posted": "Thu, 31 Dec 2026 07:33:37 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "beksul-hotteok-mix-400g-2"
   },
   {
    "id": "etoland-9701688",
@@ -9337,7 +9341,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T07:53:42+09:00",
    "source_checked_at": "2026-12-31 07:53",
@@ -9347,7 +9351,8 @@
     "views": 238,
     "posted": "7시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "jinova-openride-earphone"
   },
   {
    "id": "dealbada-573636",
@@ -9454,7 +9459,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T12:34:01+09:00",
    "source_checked_at": "2026-12-31 12:34",
@@ -9464,7 +9469,8 @@
     "views": 258,
     "posted": "12시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "purutdam-cabbage-juice-100ml-60"
   },
   {
    "id": "ppomppu-759823",
@@ -9620,7 +9626,7 @@
     "views": 293,
     "posted": "5시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "G마켓 게이트 링크 직링크 추출 실패로 보류"
   },
   {
    "id": "ppomppu-759820",

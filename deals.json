@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T22:58:00+09:00",
+  "updated_at": "2026-12-31T12:50:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,192 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "beksul-hotteok-mix-400g-2",
+      "title": "백설 찹쌀호떡믹스, 400g, 2박스",
+      "mall": "쿠팡",
+      "category": "식품/음료",
+      "price": 3980,
+      "unit_price": "400g 2박스 3,980원 · 박스당 1,990원",
+      "shipping": "무료배송 표기",
+      "score": 80,
+      "status": "active",
+      "published_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/1369157?itemId=24271700854&vendorItemId=91288208750",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218338089",
+      "source_note": "어미새 기준 · 2026-12-31 확인",
+      "reasons": [
+        "400g 2박스 3,980원 · 박스당 1,990원",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 3980,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "dahyang-smoked-duck-600g-2",
+      "title": "다향 1등급 훈제 오리 슬라이스, 600g, 2개",
+      "mall": "쿠팡",
+      "category": "식품/음료",
+      "price": 11780,
+      "unit_price": "600g 2개 11,780원 · 개당 5,890원",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/8830227246?itemId=19224731547&vendorItemId=86341401184",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218322436",
+      "source_note": "어미새 기준 · 2026-12-31 확인",
+      "reasons": [
+        "600g 2개 11,780원 · 개당 5,890원",
+        "쿠팡 1개 관측가 9,900원 기준 2개 환산 19,800원보다 저렴",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 11780,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "danawa_low": 19800
+    },
+    {
+      "id": "purutdam-cabbage-juice-100ml-60",
+      "title": "푸릇담 젊은농부 양배추즙, 100ml, 60팩",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 20990,
+      "unit_price": "100ml 60팩 20,990원 · 팩당 약 350원",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/2658004207",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%ED%91%B8%EB%A6%87%EB%8B%B4-%EC%A0%8A%EC%9D%80%EB%86%8D%EB%B6%80-%EC%96%91%EB%B0%B0%EC%B6%94%EC%A6%99-100ml-60%ED%8C%A9-1%EA%B0%9C-9701686",
+      "source_note": "이토랜드 기준 · 2026-12-31 확인",
+      "reasons": [
+        "100ml 60팩 20,990원 · 팩당 약 350원 · 무료배송 표기",
+        "네이버 스마트스토어 관측가 29,800원보다 저렴",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 20990,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "danawa_low": 29800
+    },
+    {
+      "id": "jinova-openride-earphone",
+      "title": "지노바 OpenRide 오픈형 블루투스 무선 이어폰, 블랙",
+      "mall": "토스쇼핑",
+      "category": "가전/디지털",
+      "price": 39900,
+      "unit_price": "39,900원",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/198561251",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%A7%80%EB%85%B8%EB%B0%94-openride-%EC%98%A4%ED%94%88%ED%98%95-%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%EB%AC%B4%EC%84%A0-%EC%9D%B4%EC%96%B4%ED%8F%B0-%EB%B8%94%EB%9E%99-1%EA%B0%9C-9701688",
+      "source_note": "이토랜드 기준 · 2026-12-31 확인",
+      "reasons": [
+        "39,900원 · 무료배송 표기",
+        "G마켓 관측가 48,850원보다 저렴",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 39900,
+          "note": "커뮤니티 핫딜가"
+        }
+      ],
+      "danawa_low": 48850
+    },
+    {
+      "id": "nuldam-protein-slab-600g-2",
+      "title": "널담 고단백 저당 슬랩, 600g, 2개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 13420,
+      "unit_price": "600g 2개 13,420원 · 개당 6,710원",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/261096235",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%84%90%EB%8B%B4-%EA%B3%A0%EB%8B%A8%EB%B0%B1-%EC%A0%80%EB%8B%B9-%EC%8A%AC%EB%9E%A9-600g-2%EA%B0%9C-9701674",
+      "source_note": "이토랜드 기준 · 2026-12-31 확인",
+      "reasons": [
+        "600g 2개 13,420원 · 개당 6,710원",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 13420,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
+    {
+      "id": "cheongdam-sobulgogi-japchae-500g-2",
+      "title": "청담새벽집 소불고기잡채, 500g, 2개",
+      "mall": "토스쇼핑",
+      "category": "식품/음료",
+      "price": 10900,
+      "unit_price": "500g 2개 10,900원 · 개당 5,450원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
+      "affiliate_url": "https://toss.shopping/t/839914269",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%B2%AD%EB%8B%B4%EC%83%88%EB%B2%BD%EC%A7%91-%EC%86%8C%EB%B6%88%EA%B3%A0%EA%B8%B0%EC%9E%A1%EC%B1%84-500g-2%EA%B0%9C-9701672",
+      "source_note": "이토랜드 기준 · 2026-12-31 확인",
+      "reasons": [
+        "500g 2개 10,900원 · 개당 5,450원",
+        "커뮤니티 핫딜 기준 가격이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 10900,
+          "note": "커뮤니티 핫딜가"
+        }
+      ]
+    },
     {
       "id": "dongwha-sodahwal-lemonlime-500ml-24",
       "title": "동화약품 부채표 소다활 레몬라임맛 제로탄산, 500ml, 24개",
@@ -394,9 +580,9 @@
       "unit_price": "1kg 24,600원",
       "shipping": "무료배송 표기",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-30T00:35:00+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/njUnM3vw",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -413,7 +599,9 @@
           "price": 24600,
           "note": "커뮤니티 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-31T12:50:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "hellobio-kamut-enzyme-30-7",
@@ -424,9 +612,9 @@
       "unit_price": "개당 6,800원 (30포 × 7개, 총 210포)",
       "shipping": "무료배송 표기",
       "score": 82,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-30T00:35:00+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/zXL3Ab0f",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -443,7 +631,9 @@
           "price": 47600,
           "note": "커뮤니티 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-31T12:50:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "dunkin-americano-400ml-12",
@@ -514,9 +704,9 @@
       "unit_price": "박스당 8,500원 (30개입 × 3개)",
       "shipping": "무료배송 표기",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/JLkx3Tvm",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -534,7 +724,9 @@
           "price": 25500,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-31T12:50:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "traditional-injeolmi-20g-75",
@@ -545,9 +737,9 @@
       "unit_price": "개당 172원 (20g × 75개)",
       "shipping": "무료배송 표기",
       "score": 84,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/LtRPTkZr",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -565,7 +757,9 @@
           "price": 12900,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-31T12:50:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "ashley-fried-rice-230g-12",
@@ -576,9 +770,9 @@
       "unit_price": "개당 1,975원 (230g × 12개)",
       "shipping": "무료배송 표기",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-29T12:40:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/HorHh8V7",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -596,7 +790,9 @@
           "price": 23700,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-31T12:50:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "mantova-olive-oil-500ml-2",
@@ -607,9 +803,9 @@
       "unit_price": "병당 12,350원 (500ml × 2병)",
       "shipping": "무료배송 표기",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-29T12:40:00+09:00",
-      "updated_at": "2026-12-30T00:35:00+09:00",
+      "updated_at": "2026-12-31T12:50:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/FvZdEi2C",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -627,7 +823,9 @@
           "price": 24700,
           "note": "이토랜드 핫딜 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2026-12-31T12:50:00+09:00",
+      "end_reason": "활성 상한 유지 위한 오래된 딜 교체"
     },
     {
       "id": "hanmi-wanjeon-soymilk-190ml-64",
