@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T17:39:08+09:00",
+  "updated_at": "2027-01-01T20:40:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -49,9 +49,9 @@
       "unit_price": "1kg 40,900원 · 100g당 4,090원",
       "shipping": "무료배송 표기",
       "score": 82,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T20:40:00+09:00",
-      "updated_at": "2026-12-31T20:40:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
       "affiliate_url": "https://toss.shopping/_m/vtoxSbLw",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": "toss_sharelink",
@@ -70,7 +70,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/taca/ai/MGJmOTM3/RjhkT1cxcXgxQjlKY0NtOWFPbGE0YXhDdEtWMW9CM1dNd1Izb1pLSCtFcz0.png"
+      "image_url": "https://shopping.toss.im/live/taca/ai/MGJmOTM3/RjhkT1cxcXgxQjlKY0NtOWFPbGE0YXhDdEtWMW9CM1dNd1Izb1pLSCtFcz0.png",
+      "ended_at": "2027-01-01T20:40:00+09:00",
+      "end_reason": "게시 기간 경과·신규 딜 교체로 종료"
     },
     {
       "id": "jeju-blackpork-gochujang-1p5kg-6",
@@ -313,9 +315,9 @@
       "unit_price": "39,900원",
       "shipping": "무료배송 표기",
       "score": 86,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T12:50:00+09:00",
-      "updated_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/198561251",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -335,7 +337,9 @@
         }
       ],
       "danawa_low": 48850,
-      "image_url": "https://shopping.toss.im/live/temp/2025-09-07/350c88f7-e917-46e5-8f1c-3fa86680eded.jpeg"
+      "image_url": "https://shopping.toss.im/live/temp/2025-09-07/350c88f7-e917-46e5-8f1c-3fa86680eded.jpeg",
+      "ended_at": "2027-01-01T20:40:00+09:00",
+      "end_reason": "게시 기간 경과·신규 딜 교체로 종료"
     },
     {
       "id": "nuldam-protein-slab-600g-2",
@@ -378,9 +382,9 @@
       "unit_price": "500g 2개 10,900원 · 개당 5,450원",
       "shipping": "무료배송 표기",
       "score": 84,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T12:50:00+09:00",
-      "updated_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/839914269",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -398,7 +402,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/taca/ai/OTRmMzY4/TTh6bk0rVWNrdE9uR0R4N2h5elNjejQwcHRuWTlBOGNnZksyT0IrQ21EMD0.png"
+      "image_url": "https://shopping.toss.im/live/taca/ai/OTRmMzY4/TTh6bk0rVWNrdE9uR0R4N2h5elNjejQwcHRuWTlBOGNnZksyT0IrQ21EMD0.png",
+      "ended_at": "2027-01-01T20:40:00+09:00",
+      "end_reason": "게시 기간 경과·신규 딜 교체로 종료"
     },
     {
       "id": "dongwha-sodahwal-lemonlime-500ml-24",
@@ -677,9 +683,9 @@
       "unit_price": "1.8L 1개 15,200원",
       "shipping": "무료배송 표기",
       "score": 84,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-30T17:39:15+09:00",
-      "updated_at": "2026-12-30T17:39:15+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
       "affiliate_url": "https://toss.shopping/t/379047145",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -698,7 +704,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/taca/ai/Mzc3YTg2/QU5Iai8zblp4bHB3Wkl5YmN5Nlk2YWMrT2NXSGttdHNuc1BrUGh5clVMUGg.png"
+      "image_url": "https://shopping.toss.im/live/taca/ai/Mzc3YTg2/QU5Iai8zblp4bHB3Wkl5YmN5Nlk2YWMrT2NXSGttdHNuc1BrUGh5clVMUGg.png",
+      "ended_at": "2027-01-01T20:40:00+09:00",
+      "end_reason": "게시 기간 경과·신규 딜 교체로 종료"
     },
     {
       "id": "nutsgreen-low-sugar-choco-crunch-22",
@@ -8962,6 +8970,169 @@
         }
       ],
       "image_url": "https://eomisae.co.kr/files/attach/images/138/680/190/218/fad7edb8ed0d71c1a52ceeded8037cb8.jpg"
+    },
+    {
+      "id": "lactofit-gold-140-plus-30",
+      "title": "락토핏 골드 140포 1통+코어 30포 증정 (170일분)",
+      "mall": "G마켓",
+      "category": "건강식품",
+      "price": 25900,
+      "unit_price": "총 170포 · 포당 약 152원",
+      "shipping": "무료배송 표기",
+      "score": 90,
+      "status": "active",
+      "published_at": "2027-01-01T20:40:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
+      "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4724185620",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": "linkprice",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/12%EA%B2%B0%EC%A0%9C%ED%95%A0%EC%9D%B8%EB%9D%BD%ED%86%A0%ED%95%8F-%EA%B3%A8%EB%93%9C-140%ED%8F%AC-1%ED%86%B543%EA%B3%A8%EB%93%9C30%ED%8F%AC-%EC%A6%9D%EC%A0%95170%EC%9D%BC%EB%B6%84all-new-%EB%A6%AC%EB%89%B4%EC%96%BC-%EB%B3%B4%EC%9E%A5%EA%B7%A0%EC%88%98-40%EC%96%B5cfu-9705110",
+      "source_note": "이토랜드 기준 · 2027-01-01 수집 가격 대조",
+      "reasons": [
+        "지마켓 판매 · 커뮤니티 추천 24건 · 댓글 27건",
+        "이전 관측가 26,900원보다 저렴 · 포당 약 152원",
+        "무료배송 표기 · 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 25900,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2027/0101/d3b4f9c1-2e8d-46ff-81a6-0eacbf74ff9f_2027-01-01092122.png",
+      "avg_30d": 26900
+    },
+    {
+      "id": "ds-wireless-arcade-game-64g",
+      "title": "DS 무선 오락실 게임기 20000종 HDMI 레트로 게임기 64G",
+      "mall": "쿠팡",
+      "category": "가전/디지털",
+      "price": 24890,
+      "unit_price": "64G · 한국어 지원",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2027-01-01T20:40:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/7905887148?itemId=21679749500&vendorItemId=96040858789",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/ds-%EB%AC%B4%EC%84%A0-%EC%98%A4%EB%9D%BD%EC%8B%A4-%EA%B2%8C%EC%9E%84%EA%B8%B0-20000%EC%A2%85-hdmi-%EB%A0%88%ED%8A%B8%EB%A1%9C-%EA%B2%8C%EC%9E%84%EA%B8%B0-%EA%B0%80%EC%A0%95%EC%9A%A9-%EA%B3%A0%EC%A0%84-%EA%B2%8C%EC%9E%84%EA%B8%B0-64g-%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%A7%80%EC%9B%90-9705194",
+      "source_note": "이토랜드 기준 · 2027-01-01 수집 가격 대조",
+      "reasons": [
+        "쿠팡 판매 · 커뮤니티 추천 22건 · 댓글 27건",
+        "무료배송 표기 · 24,890원",
+        "구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 24890,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2027/0101/6d57baa8-422b-42fc-b881-fd3e4bed7647_3ca03ee08fad458f588b.jpg"
+    },
+    {
+      "id": "maniker-cajun-chicken-tender-1kg-2",
+      "title": "마니커 케이준 치킨텐더 1kg+1kg",
+      "mall": "G마켓",
+      "category": "식품/간편식",
+      "price": 16900,
+      "unit_price": "총 2kg · 100g당 845원",
+      "shipping": "무료배송 표기",
+      "score": 87,
+      "status": "active",
+      "published_at": "2027-01-01T20:40:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
+      "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D1520877168",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": "linkprice",
+      "affiliate_status": "affiliate",
+      "source_url": "https://eomisae.co.kr/rt/218541429",
+      "source_note": "어미새 기준 · 2027-01-01 원글 가격 대조",
+      "reasons": [
+        "쿠폰 적용 16,900원 · 무료배송 (원글 안내)",
+        "이전 관측가 19,610원보다 저렴 · 100g당 845원",
+        "1월 5일 출발 예정 안내 · 구매 전 쿠폰 적용 가격 확인"
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 16900,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "avg_30d": 19610
+    },
+    {
+      "id": "busa-apple-5kg",
+      "title": "국내산 부사사과 5kg",
+      "mall": "G마켓",
+      "category": "식품/과일",
+      "price": 9920,
+      "unit_price": "5kg · kg당 1,984원",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2027-01-01T20:40:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
+      "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4928048676",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": "linkprice",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573645&page=1",
+      "source_note": "딜바다 기준 · 2027-01-01 수집 가격 대조",
+      "reasons": [
+        "지마켓 판매 · 조회 1,985회",
+        "무료배송 표기 · 9,920원",
+        "단하루 특가 표기라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 9920,
+          "note": "발행"
+        }
+      ],
+      "image_url": "http://cdn.dealbada.com/data/editor/2612/33ca9d0ce94d05f059b3c08c9cd307aa_1798680983_4869.png",
+      "avg_30d": 9990
+    },
+    {
+      "id": "soopsoop-low-sugar-rice-soup-15",
+      "title": "숲숩 저당 쌀 수프 180g x 15개",
+      "mall": "토스쇼핑",
+      "category": "식품/간편식",
+      "price": 9900,
+      "unit_price": "15개 · 개당 660원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-01T20:40:00+09:00",
+      "updated_at": "2027-01-01T20:40:00+09:00",
+      "affiliate_url": "https://toss.shopping/s/deals?k=bbc33a04-9b42-4b30-a460-3f04013ac10c&_minDeployedAt=20261222000000&_minVerAos=5.256.1&_minVerIos=5.255.0",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218422096",
+      "source_note": "어미새 기준 · 2027-01-01 수집 가격 대조",
+      "reasons": [
+        "임박 판매 · 소비기한 2027.01.18 (원글 안내)",
+        "15개 9,900원 · 개당 660원",
+        "구매 전 최종 가격과 소비기한을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 9900,
+          "note": "발행"
+        }
+      ],
+      "image_url": ""
     }
   ]
 }
