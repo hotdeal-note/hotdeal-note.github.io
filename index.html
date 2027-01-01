@@ -91,7 +91,7 @@
   .card__media { position: relative; aspect-ratio: 4 / 3; background: #eef1f5; overflow: hidden; }
   .card__media img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
   .card__media--empty { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#eef1f8,#e3e8f5); }
-  .card__media--empty span { font-size: 44px; font-weight: 800; color: var(--brand); opacity: .55; }
+  .card__media--empty > span { font-size: 44px; font-weight: 800; color: var(--brand); opacity: .55; }
   .card__overlay { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: baseline; gap: 7px;
     background: rgba(17,22,34,.82); color: #fff; padding: 7px 12px; border-radius: 12px; backdrop-filter: blur(4px); }
   .card__overlay-price { font-size: 21px; font-weight: 800; letter-spacing: -.6px; font-variant-numeric: tabular-nums; }
@@ -106,7 +106,7 @@
   .card__top .badge { margin-left: auto; }
   .chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; letter-spacing: -.2px; padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
   .chip--brand { background: #f2f4f6; color: var(--ink2); }
-  .chip--ship { background: var(--ship-bg); color: var(--ship); }
+  .chip--ship { max-width: 100%; white-space: normal; overflow-wrap: anywhere; background: var(--ship-bg); color: var(--ship); }
   .chip--mall { background: #f6f7f9; color: var(--ink2); }
   .chip--mall::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #b9c1cb; flex: none; }
   .chip--mall-coupang::before { background: #e8a13a; }
@@ -139,11 +139,11 @@
   .pname { margin: 0 0 14px; font-size: 19.5px; font-weight: 800; letter-spacing: -.6px; line-height: 1.4; word-break: keep-all; }
 
   .pricebox {
-    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
     background: var(--price-bg); border: 0; box-shadow: var(--shadow);
     border-radius: var(--radius); padding: 18px; margin-bottom: 12px;
   }
-  .pricebox__left { min-width: 0; }
+  .pricebox__left { min-width: min-content; }
   .pricebox__label { font-size: 12px; font-weight: 800; color: var(--muted); margin-bottom: 3px; letter-spacing: -.2px; }
   .pricebox__price { font-size: clamp(30px, 8.8vw, 36px); font-variant-numeric: tabular-nums; font-weight: 800; color: var(--price); letter-spacing: -1.2px; line-height: 1.06; white-space: nowrap; }
   .pricebox__price span { font-size: 15px; font-weight: 800; margin-left: 2px; letter-spacing: -.4px; }
@@ -151,7 +151,7 @@
   .pill {
     display: inline-block; background: var(--brand); color: #fff;
     font-size: 12px; font-weight: 800; letter-spacing: -.3px;
-    padding: 6px 10px; border-radius: 8px; white-space: nowrap;
+    padding: 6px 10px; border-radius: 8px; max-width: 100%; white-space: normal; overflow-wrap: anywhere;
   }
   .pricebox__sub { margin-top: 6px; font-size: 11.5px; color: var(--ink2); white-space: normal; word-break: keep-all; }
   .pricebox__sub--muted { color: var(--muted); margin-top: 1px; font-size: 10.5px; }
