@@ -3,12 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>실시간 핫딜 시세</title>
-<meta name="description" content="오늘의 핫딜을 30일 평균·역대 최저가와 비교해 보여 주는 실시간 핫딜 시세 페이지입니다.">
+<title>오늘의 핫딜·꿀템 추천 | 가격 비교·시세 - 핫딜노트</title>
+<meta name="description" content="쿠팡·네이버쇼핑·토스쇼핑·G마켓 등의 핫딜과 생활용품 꿀템을 찾아보세요. 확인한 상품 가격, 단위 가격, 지난 핫딜 시세를 비교해 구매에 참고할 수 있습니다.">
 <meta name="theme-color" content="#f2f4f6">
-<meta property="og:title" content="실시간 핫딜 시세">
-<meta property="og:description" content="오늘의 핫딜을 30일 평균·역대 최저가와 비교해 한눈에. 가격 추이 그래프와 구매 링크까지.">
+<meta property="og:title" content="오늘의 핫딜·꿀템 추천 | 가격 비교·시세 - 핫딜노트">
+<meta property="og:description" content="쿠팡·네이버쇼핑·토스쇼핑·G마켓 등의 핫딜과 생활용품 꿀템을 찾아보세요. 확인한 상품 가격, 단위 가격, 지난 핫딜 시세를 비교해 구매에 참고할 수 있습니다.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="핫딜노트">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="오늘의 핫딜·꿀템 추천 | 가격 비교·시세 - 핫딜노트">
+<meta name="twitter:description" content="쿠팡·네이버쇼핑·토스쇼핑·G마켓 등의 핫딜과 생활용품 꿀템을 찾아보세요. 확인한 상품 가격, 단위 가격, 지난 핫딜 시세를 비교해 구매에 참고할 수 있습니다.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"핫딜노트","alternateName":"Hotdeal Note","url":"https://hotdeal-note.github.io/","inLanguage":"ko"}</script>
+<!-- All list/detail URLs share this HTML. Canonicals are set per route after rendering. -->
 <style>
   :root {
     --bg: #f2f4f6;
@@ -54,7 +61,7 @@
   .top__title {
     margin: 0; flex: 1 1 auto; min-width: 0;
     font-size: 25px; font-weight: 800; letter-spacing: -.8px;
-    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    white-space: normal; overflow-wrap: anywhere; line-height: 1.25;
   }
   .top__sub { margin: 6px 0 0; font-size: 13px; color: var(--muted); letter-spacing: -.2px; }
   .top__sub b { color: var(--ink2); }
@@ -174,7 +181,7 @@
   .fb__v { flex: none; font-weight: 800; color: #333d4a; }
 
   .why { background: #fff; box-shadow: var(--shadow); border-radius: var(--radius); padding: 17px 18px 15px; margin: 18px 0 0; }
-  .why h3 { margin: 0 0 7px; font-size: 14px; font-weight: 800; letter-spacing: -.3px; }
+  .why h2 { margin: 0 0 7px; font-size: 14px; font-weight: 800; letter-spacing: -.3px; }
   .why ul { margin: 0; padding-left: 15px; }
   .why li { font-size: 12.5px; color: var(--ink2); line-height: 1.6; margin: 3px 0; word-break: keep-all; }
 
@@ -264,15 +271,47 @@
   .pastlist li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 2px; border-top: 1px dashed var(--line); font-size: 12.5px; color: var(--ink2); }
   .pastlist li span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pastlist li b { flex: none; color: var(--ink); }
+  .tab, .past-toggle { text-decoration: none; text-align: center; }
+  .site-footer { max-width: 480px; margin: 0 auto; padding: 0 18px 30px; color: var(--ink2); font-size: 12px; }
+  .site-footer nav, .intro-links { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+  .site-footer a, .intro-links a, .intro-copy a { color: var(--brand-deep); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .site-footer p, .intro-copy { line-height: 1.65; }
+  .site-footer p { margin: 12px 0 0; }
+  .intro-copy { margin: 8px 0 12px; font-size: 13px; color: var(--ink2); }
+  .intro-links { padding: 12px 0; font-size: 13px; }
+  .fallback-intro { background: #fff; border-radius: var(--radius); padding: 16px; margin: 12px 0; }
+  .fallback-intro h2 { margin: 0 0 7px; font-size: 16px; }
+  .meta { flex-wrap: wrap; }
 </style>
 </head>
 <body>
 <main id="app" class="app">
-  <div class="state"><b>시세를 불러오는 중…</b>잠시만 기다려 주세요.</div>
+  <header class="top">
+    <h1 class="top__title">핫딜노트 – 오늘의 핫딜·꿀템 추천</h1>
+    <p class="intro-copy">온라인 쇼핑몰의 핫딜과 생활·주방·가전 꿀템을 모아 상품별 확인 가격과 단위 가격, 지난 가격 기록을 비교합니다.</p>
+  </header>
+  <nav class="intro-links" aria-label="핫딜 목록">
+    <a href="/">오늘의 핫딜</a><a href="/?tab=kkultem">꿀템 추천</a><a href="/?past=1">지난 핫딜 가격 기록</a>
+  </nav>
+  <section class="fallback-intro">
+    <h2>핫딜 가격 비교 방법</h2>
+    <p class="intro-copy">가격은 확인 시점의 기록이며 판매처의 쿠폰, 배송비, 회원 조건에 따라 달라질 수 있습니다. 구매 전 상품 구성과 최종 결제 금액을 확인하세요.</p>
+    <a href="/guide/price-comparison/">핫딜 시세·최저가 확인 가이드</a>
+  </section>
+  <p class="note" role="status">상품 시세를 불러오는 중입니다.</p>
+  <noscript><p class="intro-copy">상품 목록과 가격 그래프를 보려면 자바스크립트를 켜 주세요. 아래 쇼핑 가이드는 바로 읽을 수 있습니다.</p></noscript>
 </main>
-<noscript>
-  <div class="state"><b>자바스크립트가 꺼져 있어요</b>브라우저 설정에서 자바스크립트를 켜면 시세를 볼 수 있습니다.</div>
-</noscript>
+<footer class="site-footer">
+  <nav aria-label="쇼핑 가이드">
+    <a href="/">오늘의 핫딜</a>
+    <a href="/?tab=kkultem">꿀템 추천</a>
+    <a href="/?past=1">지난 핫딜</a>
+    <a href="/guide/price-comparison/">핫딜 가격 비교법</a>
+    <a href="/guide/household-deals/">생활용품·살림템 구매 가이드</a>
+    <a href="/guide/food-deals/">식품·생수 핫딜 구매 가이드</a>
+  </nav>
+  <p>핫딜노트는 확인된 가격 정보를 바탕으로 쇼핑을 돕는 서비스입니다. 가격과 재고는 변동될 수 있으며, 일부 구매 링크로 수수료를 제공받을 수 있습니다.</p>
+</footer>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" onerror="window.__chartLoadFailed = true;"></script>
 <script>
 (function () {
@@ -295,7 +334,8 @@
       var p = new URLSearchParams(window.location.search);
       state.query = p.get('q') || '';
       state.tab = p.get('tab') === 'kkultem' ? 'kkultem' : 'all';
-    } catch (e) { state.query = ''; state.tab = 'all'; }
+      state.showPast = p.get('past') === '1' && !state.query.trim();
+    } catch (e) { state.query = ''; state.tab = 'all'; state.showPast = false; }
   }
   readUrlState();
   function mallClass(mall) {
@@ -395,7 +435,64 @@
   }
 
   function site() { return (state.data && state.data.site) || {}; }
-  function siteTitle() { return site().title || '실시간 핫딜 시세'; }
+  function siteTitle() { return '핫딜노트'; }
+
+  // SEO metadata follows the displayed view, including internal navigation.
+  var SEO_BASE = 'https://hotdeal-note.github.io';
+  var SEO_HOME_TITLE = '오늘의 핫딜·꿀템 추천 | 가격 비교·시세 - 핫딜노트';
+  var SEO_HOME_DESC = '쿠팡·네이버쇼핑·토스쇼핑·G마켓 등의 핫딜과 생활용품 꿀템을 찾아보세요. 확인한 상품 가격, 단위 가격, 지난 핫딜 시세를 비교해 구매에 참고할 수 있습니다.';
+  function setMeta(key, value, property) {
+    var attr = property ? 'property' : 'name';
+    var node = document.head.querySelector('meta[' + attr + '="' + key + '"]');
+    if (!node) { node = document.createElement('meta'); node.setAttribute(attr, key); document.head.appendChild(node); }
+    node.setAttribute('content', value);
+  }
+  function updateSeo(deal, unavailable) {
+    var title = SEO_HOME_TITLE, description = SEO_HOME_DESC, path = '/', noindex = !!unavailable;
+    if (deal) {
+      var active = isActive(deal);
+      title = deal.title + (active ? ' 핫딜 가격·시세' : ' 지난 핫딜 가격 기록') + ' | 핫딜노트';
+      var date = dealDate(deal), price = dealPrice(deal);
+      description = deal.title + (deal.mall ? ' · ' + deal.mall : '') + (date ? ' · ' + date + ' 확인' : '')
+        + (price !== null ? ' · 기록 가격 ' + won(price) : '')
+        + (active ? '. 상품 구성과 확인 가격을 비교하세요. 구매 전 판매처에서 최종 가격을 확인해 주세요.'
+          : '. 종료된 할인 기록입니다. 과거 가격 참고용이며 현재 판매 가격과 다를 수 있습니다.');
+      path = '/?id=' + encodeURIComponent(deal.id);
+      if (deal.status !== 'active' && deal.status !== 'ended') noindex = true;
+    } else if (state.query.trim()) {
+      title = state.query.trim() + ' 검색 결과 | 핫딜노트';
+      description = '핫딜노트 상품 검색 결과입니다.';
+      noindex = true;
+    } else if (state.showPast) {
+      title = '지난 핫딜 가격 기록·할인 시세 | 핫딜노트';
+      description = '종료된 핫딜 상품의 확인 가격과 구성, 가격 이력을 찾아보세요. 현재 판매 가격과 다를 수 있으며 재구매 시세 비교에 참고할 수 있습니다.';
+      path = '/?past=1';
+    } else if (state.tab === 'kkultem') {
+      title = '오늘의 꿀템 추천 | 생활용품·주방용품·가전 핫딜 - 핫딜노트';
+      description = '생활용품, 살림템, 주방용품, 가전·디지털 꿀템의 핫딜 가격과 상품 정보를 모았습니다. 단위 가격과 이전 할인 기록을 확인하세요.';
+      path = '/?tab=kkultem';
+    }
+    document.title = title;
+    setMeta('description', description);
+    setMeta('og:title', title, true);
+    setMeta('og:description', description, true);
+    setMeta('twitter:title', title);
+    setMeta('twitter:description', description);
+    setMeta('robots', noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large');
+    var canonical = document.head.querySelector('link[rel="canonical"]');
+    if (noindex) {
+      if (canonical) canonical.remove();
+    } else {
+      if (!canonical) { canonical = document.createElement('link'); canonical.rel = 'canonical'; document.head.appendChild(canonical); }
+      canonical.href = SEO_BASE + path;
+    }
+    setMeta('og:url', SEO_BASE + (noindex ? window.location.pathname + window.location.search : path), true);
+    var image = deal && String(deal.image_url || '');
+    var ogImage = document.head.querySelector('meta[property="og:image"]');
+    if (image && (/^https?:\/\//i.test(image) || /^\/?downloads\//.test(image))) {
+      setMeta('og:image', new URL(image, SEO_BASE + '/').href, true);
+    } else if (ogImage) ogImage.remove();
+  }
 
   function findByParam(id) {
     var list = (state.data && state.data.deals) || [];
@@ -436,6 +533,7 @@
       if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
       if (state.tab === 'kkultem') url.searchParams.set('tab', 'kkultem');
       else url.searchParams.delete('tab');
+      if (state.showPast && !q) url.searchParams.set('past', '1'); else url.searchParams.delete('past');
       url.searchParams.delete('id');
       window.history.replaceState(window.history.state, '', url.pathname + url.search);
     } catch (e) { /* noop */ }
@@ -651,9 +749,9 @@
         html += '<ul class="list">' + shown.map(cardHtml).join('') + '</ul>';
       }
       if (past.length) {
-        html += '<button class="past-toggle" type="button" data-past-toggle>'
+        html += '<a class="past-toggle" href="' + (state.showPast ? (state.tab === 'kkultem' ? '/?tab=kkultem' : '/') : '/?past=1') + '" data-past-toggle>'
           + (state.showPast ? '지금 핫딜로 돌아가기' : '지난 딜 ' + past.length + '건 보기 (가격 참고용)')
-          + '</button>';
+          + '</a>';
       }
     }
 
@@ -675,9 +773,10 @@
 
     var html = '';
     html += '<header class="top">';
-    html += '<div class="top__row"><h1 class="top__title">' + esc(siteTitle()) + '</h1></div>';
+    html += '<div class="top__row"><h1 class="top__title">' + (state.showPast ? '지난 핫딜 가격 기록' : state.tab === 'kkultem' ? '핫딜노트 · 꿀템 추천' : '핫딜노트 · 오늘의 핫딜') + '</h1></div>';
     html += '<p class="top__sub">' + (latest ? dots(latest) + ' 기준 · ' : '')
       + '오늘의 핫딜 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
+    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '생활용품·주방·가전 꿀템의 확인 가격을 모았습니다.' : '온라인 핫딜의 확인 가격과 지난 시세를 비교해 보세요.') + '</p>';
     html += '</header>';
 
     if (notice) html += '<p class="notice">' + esc(notice) + '</p>';
@@ -691,14 +790,14 @@
       + '<button type="button" id="search-clear" class="search-clear" aria-label="검색어 지우기"'
       + (state.query ? '' : ' hidden') + '>✕</button>'
       + '</div></div>';
-    html += '<div class="tabs" role="tablist">'
-      + '<button type="button" class="tab' + (state.tab === 'all' ? ' tab--on' : '') + '" data-tab="all">오늘의 핫딜 ' + active.length + '</button>'
-      + '<button type="button" class="tab' + (state.tab === 'kkultem' ? ' tab--on' : '') + '" data-tab="kkultem">꿀템 추천 ' + active.filter(isKkultem).length + '</button>'
-      + '</div>';
+    html += '<nav class="tabs" aria-label="핫딜 카테고리">'
+      + '<a href="/" class="tab' + (state.tab === 'all' && !state.showPast ? ' tab--on' : '') + '" data-tab="all">오늘의 핫딜 ' + active.length + '</a>'
+      + '<a href="/?tab=kkultem" class="tab' + (state.tab === 'kkultem' && !state.showPast ? ' tab--on' : '') + '" data-tab="kkultem">꿀템 추천 ' + active.filter(isKkultem).length + '</a>'
+      + '</nav>';
     html += '<div id="deal-results" aria-live="polite"></div>';
 
     app.innerHTML = html;
-    document.title = siteTitle();
+    updateSeo(null, !!notice);
     window.scrollTo(0, 0);
 
     var input = document.getElementById('deal-search');
@@ -708,6 +807,7 @@
       state.query = val;
       state.showPast = false;
       syncQueryUrl();
+      updateSeo();
       renderResults();
     }
     input.addEventListener('input', function () {
@@ -749,7 +849,7 @@
     html += '<a class="back" href="./" data-back aria-label="목록으로">'
       + '<svg viewBox="0 0 10 18" width="9" height="16" aria-hidden="true"><path d="M8.5 1.5 2 9l6.5 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
       + '</a>';
-    html += '<h1 class="top__title">' + esc(siteTitle()) + '</h1>';
+    html += '<p class="top__title">' + esc(siteTitle()) + '</p>';
     if (deal.badge) html += '<span class="badge">' + esc(deal.badge) + '</span>';
     html += '</div></header>';
 
@@ -771,7 +871,7 @@
     }
 
     if (deal.image_url) html += '<div class="detail__media"><img src="' + esc(deal.image_url) + '" alt="' + esc(deal.title) + '" referrerpolicy="no-referrer" onerror="this.parentNode.remove();"></div>';
-    html += '<h2 class="pname">' + esc(deal.title) + '</h2>';
+    html += '<h1 class="pname">' + esc(deal.title) + '</h1>';
 
     /* price box */
     html += '<div class="pricebox">';
@@ -817,7 +917,7 @@
     var chartable = lineMode ? hist.length : pts.length;
     if (chartable) {
       html += '<section class="sect">';
-      html += '<div class="sect__head"><h3 class="sect__t">' + (lineMode ? '일별 최저가 추이' : '가격 비교 · 시세 추이') + '</h3>'
+      html += '<div class="sect__head"><h2 class="sect__t">' + (lineMode ? '일별 최저가 추이' : '가격 비교 · 시세 추이') + '</h2>'
         + '<span class="sect__s">' + dots(dealDate(deal)) + ' 기준</span></div>';
       html += '<div class="chartbox"><canvas id="priceChart" role="img" aria-label="가격 비교 그래프"></canvas></div>';
       html += '<p class="note">' + (lineMode
@@ -828,7 +928,7 @@
 
     /* reasons */
     if (deal.reasons && deal.reasons.length) {
-      html += '<section class="why"><h3>왜 지금 사도 될까?</h3><ul>';
+      html += '<section class="why"><h2>왜 지금 사도 될까?</h2><ul>';
       deal.reasons.forEach(function (r) { html += '<li>' + esc(r) + '</li>'; });
       html += '</ul></section>';
     }
@@ -836,7 +936,7 @@
     /* 같은 상품 과거 딜 가격 (수집 기준, 매칭된 것만) */
     var trend = buildTrend(deal);
     if (trend.matched.length && trend.summary) {
-      html += '<section class="why"><h3>가격 추이 · 과거 딜과 비교</h3>';
+      html += '<section class="why"><h2>가격 추이 · 과거 딜과 비교</h2>';
       var sparkBig = sparkline(trend.series, 120, 36);
       if (sparkBig) html += '<div class="trend" style="border-top:0;margin-top:2px;padding-top:0"><span class="trend__spark">' + sparkBig + '</span>'
         + '<span class="trend__txt"><b' + (dPrice > trend.pastLow ? ' class="up"' : '') + '>' + esc(trend.summary) + '</b>'
@@ -859,12 +959,12 @@
       html += '<p class="pending">같은 상품이 다시 싸게 나오면 목록에 새로 올라옵니다.</p>';
       html += '<a class="btn" href="./" data-back style="margin-top:10px">지금 핫딜 보러 가기 →</a>';
     } else if (buyUrl) {
-      html += '<a class="btn" href="' + esc(buyUrl) + '" target="_blank" rel="noopener sponsored">최저가 구매하기 →</a>';
+      html += '<a class="btn" href="' + esc(buyUrl) + '" target="_blank" rel="noopener sponsored">판매처에서 가격 확인 →</a>';
       if (deal.affiliate_label) {
         html += '<p class="pending">' + esc(deal.affiliate_label) + ' 링크로 이동합니다.</p>';
       }
     } else {
-      html += '<button class="btn btn--off" type="button" disabled>최저가 구매하기 →<span class="btn__tag">준비 중</span></button>';
+      html += '<button class="btn btn--off" type="button" disabled>판매처에서 가격 확인 →<span class="btn__tag">준비 중</span></button>';
       html += '<p class="pending">' + esc(site().pending_note || '구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다.') + '</p>';
     }
     if (isAffiliate(deal)) {
@@ -873,10 +973,13 @@
     html += '</div>';
 
     /* meta */
-    html += '<div class="meta"><span>' + esc(deal.source_note || '') + '</span><a href="./" data-back>목록으로</a></div>';
+    var sourceUrl = String(deal.source_url || '').trim();
+    html += '<div class="meta"><span>' + esc(deal.source_note || '') + '</span>'
+      + (/^https?:\/\//i.test(sourceUrl) ? '<a href="' + esc(sourceUrl) + '" target="_blank" rel="noopener">출처 원문</a>' : '')
+      + '<a href="./" data-back>목록으로</a></div>';
 
     app.innerHTML = html;
-    document.title = deal.title + ' · ' + siteTitle();
+    updateSeo(deal);
     window.scrollTo(0, 0);
 
     drawChart(deal, lineMode, pts, hist);
@@ -1193,9 +1296,7 @@
     if (id) {
       var deal = findByParam(id);
       if (deal) { renderDetail(deal); return; }
-      if (window.history && window.history.replaceState) {
-        window.history.replaceState({}, '', window.location.pathname);
-      }
+      // Keep the invalid URL so its noindex signal cannot be confused with the home page.
       renderList('요청하신 딜을 찾지 못했어요. 지금 올라와 있는 핫딜 목록을 보여드릴게요.');
       return;
     }
@@ -1206,6 +1307,7 @@
     var params = [];
     if (state.tab === 'kkultem') params.push('tab=kkultem');
     if (state.query.trim()) params.push('q=' + encodeURIComponent(state.query.trim()));
+    if (state.showPast && !state.query.trim()) params.push('past=1');
     var url = id ? (path + '?id=' + encodeURIComponent(id))
       : (params.length ? path + '?' + params.join('&') : path);
     try {
@@ -1220,7 +1322,7 @@
 
   document.addEventListener('click', function (e) {
     var t = e.target;
-    if (!t || !t.closest) return;
+    if (!t || !t.closest || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
 
     var card = t.closest('[data-deal]');
     if (card) {
@@ -1260,7 +1362,8 @@
     if (toggle) {
       e.preventDefault();
       state.showPast = !state.showPast;
-      renderResults();
+      syncQueryUrl();
+      renderList('');
     }
   });
 
@@ -1281,7 +1384,7 @@
   }
 
   function load() {
-    app.innerHTML = '<div class="state"><b>시세를 불러오는 중…</b>잠시만 기다려 주세요.</div>';
+    // Retain useful HTML and navigation while data is loading.
     fetch('./deals.json', { cache: 'no-store' })
       .then(function (res) {
         if (!res.ok) throw new Error('deals.json HTTP ' + res.status);
