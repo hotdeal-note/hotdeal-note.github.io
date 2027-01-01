@@ -336,7 +336,7 @@
   var app = document.getElementById('app');
   var state = { data: null, chart: null, showPast: false, query: '', tab: 'all', trendCache: {} };
   function isKkultem(d) {
-    return d.kkultem_group === 'stockup' || /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납/.test(d.category || '');
+    return d.kkultem_group === 'stockup' || /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납|식품|간식/.test(d.category || '');
   }
   function readUrlState() {
     try {
@@ -477,8 +477,8 @@
       description = '종료된 핫딜 상품의 확인 가격과 구성, 가격 이력을 찾아보세요. 현재 판매 가격과 다를 수 있으며 재구매 시세 비교에 참고할 수 있습니다.';
       path = '/?past=1';
     } else if (state.tab === 'kkultem') {
-      title = '오늘의 꿀템 추천 | 생활용품·주방용품·가전 핫딜 - 핫딜노트';
-      description = '생활용품, 살림템, 주방용품, 가전·디지털 꿀템의 핫딜 가격과 상품 정보를 모았습니다. 단위 가격과 이전 할인 기록을 확인하세요.';
+      title = '오늘의 꿀템 추천 | 생활용품·식품·가전 핫딜 - 핫딜노트';
+      description = '생활용품, 살림템, 식품·간식, 주방용품, 가전·디지털 꿀템의 핫딜 가격과 상품 정보를 모았습니다. 단위 가격과 이전 할인 기록을 확인하세요.';
       path = '/?tab=kkultem';
     }
     document.title = title;
@@ -753,7 +753,7 @@
       visible = shown;
       if (!shown.length) {
         html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : state.tab === 'kkultem' ? '지금은 꿀템 딜이 없어요' : '아직 등록된 딜이 없어요')
-          + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : state.tab === 'kkultem' ? '생활용품·살림템 딜이 올라오면 이곳에 모입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
+          + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : state.tab === 'kkultem' ? '생활용품·식품 꿀템 딜이 올라오면 이곳에 모입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
       } else {
         html += '<ul class="list">' + shown.map(cardHtml).join('') + '</ul>';
       }
@@ -785,7 +785,7 @@
     html += '<div class="top__row"><h1 class="top__title">' + (state.showPast ? '지난 핫딜 가격 기록' : state.tab === 'kkultem' ? '핫딜노트 · 꿀템 추천' : '핫딜노트 · 오늘의 핫딜') + '</h1></div>';
     html += '<p class="top__sub">' + (latest ? dots(latest) + ' 기준 · ' : '')
       + '오늘의 핫딜 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
-    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '생활용품·주방·가전 꿀템의 확인 가격을 모았습니다.' : '온라인 핫딜의 확인 가격과 지난 시세를 비교해 보세요.') + '</p>';
+    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '생활용품·식품·주방·가전 꿀템의 확인 가격을 모았습니다.' : '온라인 핫딜의 확인 가격과 지난 시세를 비교해 보세요.') + '</p>';
     html += '</header>';
 
     if (notice) html += '<p class="notice">' + esc(notice) + '</p>';
