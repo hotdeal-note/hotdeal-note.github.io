@@ -74,12 +74,27 @@
   .card {
     display: block; text-decoration: none; color: inherit;
     border: 0; border-radius: var(--radius);
-    padding: 18px 18px 15px; background: #fff;
+    padding: 0; overflow: hidden; background: #fff;
     box-shadow: var(--shadow);
     transition: transform .12s ease, box-shadow .12s ease;
   }
   .card:active { transform: scale(.985); box-shadow: 0 2px 10px rgba(25,31,40,.07); }
   @media (hover: hover) { .card:hover { box-shadow: 0 2px 4px rgba(25,31,40,.05), 0 14px 34px rgba(25,31,40,.09); } }
+
+  .card__media { position: relative; aspect-ratio: 4 / 3; background: #eef1f5; overflow: hidden; }
+  .card__media img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+  .card__media--empty { display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#eef1f8,#e3e8f5); }
+  .card__media--empty span { font-size: 44px; font-weight: 800; color: var(--brand); opacity: .55; }
+  .card__overlay { position: absolute; left: 12px; bottom: 12px; display: flex; align-items: baseline; gap: 7px;
+    background: rgba(17,22,34,.82); color: #fff; padding: 7px 12px; border-radius: 12px; backdrop-filter: blur(4px); }
+  .card__overlay-price { font-size: 21px; font-weight: 800; letter-spacing: -.6px; font-variant-numeric: tabular-nums; }
+  .card__overlay-price span { font-size: 11.5px; font-weight: 700; margin-left: 1px; }
+  .card__overlay-off { font-size: 12px; font-weight: 800; color: #ffb3b3; }
+  .card__mall-overlay { position: absolute; top: 12px; left: 12px; }
+  .card__mall-overlay .chip { background: rgba(255,255,255,.92); box-shadow: 0 1px 6px rgba(25,31,40,.14); }
+  .card__body { padding: 14px 18px 15px; }
+  .detail__media { border-radius: var(--radius); overflow: hidden; margin: 0 0 14px; background: #eef1f5; aspect-ratio: 4 / 3; }
+  .detail__media img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .card__top { display: flex; align-items: center; gap: 6px; margin-bottom: 9px; }
   .card__top .badge { margin-left: auto; }
   .chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; letter-spacing: -.2px; padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
@@ -554,11 +569,21 @@
     var price = dealPrice(deal);
     var ended = !isActive(deal);
     var html = '<li><a class="card' + (ended ? ' card--ended' : '') + '" href="?id=' + encodeURIComponent(deal.id) + '" data-deal="' + esc(deal.id) + '">';
+    var dt0 = discountText(deal);
+    if (deal.image_url) {
+      html += '<div class="card__media"><img src="' + esc(deal.image_url) + '" alt="' + esc(deal.title) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'card__media--empty\');this.remove();">';
+    } else {
+      html += '<div class="card__media card__media--empty"><span>' + esc((deal.title || '?').trim().charAt(0)) + '</span>';
+    }
+    if (deal.mall) html += '<div class="card__mall-overlay"><span class="chip chip--mall' + mallClass(deal.mall) + '">' + esc(deal.mall) + '</span></div>';
+    html += '<div class="card__overlay"><span class="card__overlay-price">' + (price === null ? '—' : comma(price)) + '<span>원</span></span>';
+    if (dt0) html += '<span class="card__overlay-off">' + esc(dt0) + '</span>';
+    html += '</div></div>';
+    html += '<div class="card__body">';
     html += '<div class="card__top">';
     if (ended) html += '<span class="chip chip--ended">종료</span>';
     if (deal.brand) html += '<span class="chip chip--brand">' + esc(deal.brand) + '</span>';
-    if (deal.mall) html += '<span class="chip chip--mall' + mallClass(deal.mall) + '">' + esc(deal.mall) + '</span>';
-    else if (deal.shipping) html += '<span class="chip chip--ship">' + esc(deal.shipping) + '</span>';
+    if (deal.shipping) html += '<span class="chip chip--ship">' + esc(deal.shipping) + '</span>';
     if (!ended && deal.badge) html += '<span class="badge">' + esc(deal.badge) + '</span>';
     html += '</div>';
     html += '<p class="card__title">' + esc(deal.title) + '</p>';
@@ -577,7 +602,7 @@
       : [dealPriceLabel(deal), deal.shipping].filter(Boolean).join(' · ');
     html += '<div class="card__foot"><span>' + esc(footLeft) + '</span><span class="card__go">시세 보기 →</span></div>';
     html += trendHtml(deal);
-    html += '</a></li>';
+    html += '</div></a></li>';
     return html;
   }
 
@@ -745,6 +770,7 @@
           + '가격 참고용으로만 봐 주세요.</p>';
     }
 
+    if (deal.image_url) html += '<div class="detail__media"><img src="' + esc(deal.image_url) + '" alt="' + esc(deal.title) + '" referrerpolicy="no-referrer" onerror="this.parentNode.remove();"></div>';
     html += '<h2 class="pname">' + esc(deal.title) + '</h2>';
 
     /* price box */
