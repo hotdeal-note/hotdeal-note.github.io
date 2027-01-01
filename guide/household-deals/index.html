@@ -28,30 +28,47 @@
 <meta name="twitter:description" content="휴지, 세제, 주방용품, 생활가전 등 살림템 핫딜을 단위 가격, 구성, 내구성 및 사용 조건으로 비교하는 구매 가이드입니다.">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f2f4f6;color:#191f28;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;line-height:1.7}a{color:#312e81;text-underline-offset:3px}header,main,footer{max-width:720px;margin:0 auto;padding:18px 20px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header a{font-weight:750;text-decoration:none}header>a{font-size:20px;color:#191f28}nav{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}main{padding-top:4px}article{background:#fff;border-radius:20px;padding:clamp(20px,5vw,38px);box-shadow:0 8px 24px rgba(25,31,40,.05)}h1{line-height:1.35;font-size:clamp(24px,5vw,34px);letter-spacing:-.7px;margin:0 0 15px;word-break:keep-all}h2{font-size:20px;line-height:1.4;margin:0 0 10px;word-break:keep-all}h3{font-size:16px;line-height:1.5;margin:0 0 8px}p{margin:0 0 12px;color:#3f4a57}section{padding-top:22px;margin-top:22px;border-top:1px solid #e8ebef}.lead{font-size:16px;line-height:1.8}.formula,.example{background:#f4f5fb;border-radius:12px;padding:16px;margin:12px 0;font-size:14px}.formula{color:#312e81;font-weight:700}.example p:last-of-type{margin-bottom:8px}table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 14px;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:9px 8px;border-bottom:1px solid #dfe3eb;overflow-wrap:anywhere}th{background:#eef0fe}th:first-child{width:38%}ul{padding-left:22px;color:#3f4a57}li{margin:5px 0}.cta{display:block;text-align:center;background:#4338ca;color:#fff;text-decoration:none;border-radius:12px;padding:14px;font-weight:800;margin-top:24px}footer{font-size:13px;padding-bottom:36px}footer nav{margin-bottom:12px}footer p{font-size:12px}
+
+#calc{display:grid;gap:10px}#calc label{display:flex;justify-content:space-between;align-items:center}
+#calc input{width:42%;padding:10px;font-size:16px;border:1px solid #8993ad;border-radius:8px}
+#calc output{font-weight:bold;color:#312e81}
 </style>
 </head>
 <body>
 <header><a href="/">핫딜노트</a><nav aria-label="핫딜 목록"><a href="/">오늘의 핫딜</a><a href="/?tab=kkultem">꿀템 추천</a><a href="/?past=1">지난 핫딜</a></nav></header>
 <main><article>
 <h1>생활용품·살림템 꿀템 추천: 핫딜 고르는 법</h1>
+<section aria-labelledby="current">
+<h2 id="current">화장지·키친타월 진행 상품</h2>
+<div id="offers" aria-live="polite">진행 상품은 오늘의 핫딜에서 확인하세요.</div>
+<p><a href="/?tab=kkultem">다른 진행 중인 꿀템 보기</a></p>
+</section>
+<section><h2>화장지 10m당 가격 계산</h2>
+<p>배송비와 할인을 반영한 총액과 전체 롤 수를 넣어 보세요.</p>
+<div id="calc">
+<label>결제 금액(원) <input type="number" min="1" inputmode="numeric"></label>
+<label>한 롤 길이(m) <input type="number" min="0.01" step="any" inputmode="decimal"></label>
+<label>전체 롤 수 <input type="number" min="1" inputmode="numeric"></label>
+<output></output>
+</div></section>
 <p class="lead">생활용품은 반복해서 구매하는 품목이 많아 구성과 단위 가격을 비교하기 좋습니다. 할인 숫자보다 우리 집에서 실제로 쓰는 양과 사용 조건에 맞는 상품인지를 먼저 살펴보세요.</p>
 <section><h2>생활용품 꿀템 비교 기준</h2><table><thead><tr><th>품목</th><th>확인할 기준</th></tr></thead><tbody><tr><td>휴지·키친타월</td><td>롤 수, 롤 길이, 겹수, 매수</td></tr><tr><td>세제·청소용품</td><td>용량, 사용 횟수, 리필 여부</td></tr><tr><td>위생장갑·수납용품</td><td>매수, 크기, 소재, 구성</td></tr><tr><td>주방·생활가전</td><td>모델명, 규격, 소비전력, 보증 조건</td></tr></tbody></table><p>같은 브랜드여도 구성·용량이 다르면 단순 총액 비교는 어렵습니다. 한 번 사용할 때 드는 비용을 기준으로 비교하면 여러 묶음 상품의 차이를 파악하기 쉽습니다.</p></section>
-<section><h2>묶음 할인은 매당·개당 가격으로</h2><div class="example"><h3>실제 가격 기록: 한예지 클린터치 위생장갑 200매 × 4팩</h3><p>핫딜노트에 기록된 2026년 12월 15일 가격은 7,900원입니다. 총 800매 기준으로 약 9.9원/매, 1,975원/팩입니다. 2026년 12월 3일 기록은 8,890원이었습니다.</p><p>이는 과거 확인 가격으로 현재 가격이나 재고를 보장하지 않습니다.</p><a href="/?id=hanyejee-gloves-4p">위생장갑 가격 기록 보기</a></div></section>
+<section><h2>묶음 할인은 매당·개당 가격으로</h2><div class="example"><h3>실제 가격 기록: 한예지 클린터치 위생장갑 200매 × 4팩</h3><p>핫딜노트에 기록된 2026년 12월 15일 가격은 7,900원입니다. 총 800매 기준으로 약 9.9원/매, 1,975원/팩입니다. 2026년 12월 3일 기록은 8,890원이었습니다.</p><p>이는 과거 확인 가격으로 현재 가격이나 재고를 보장하지 않습니다.</p>종료된 위생장갑 가격 기록</div></section>
 <section><h2>3겹 화장지 가격 비교: 롤당과 10m당 단가의 차이</h2>
 <p>롤당 가격이 낮다고 무조건 경제적인 것은 아닙니다. 길이가 다른 화장지는 롤 수에 롤당 길이를 곱한 다음 같은 길이로 환산해 보세요.</p>
 <div class="formula">10m당 가격 = 기록 가격 ÷ 총길이(m) × 10</div>
 <table><thead><tr><th scope="col">상품·관측일</th><th scope="col">구성·기록 가격</th><th scope="col">롤당 / 10m당</th></tr></thead><tbody>
-<tr><td><a href="/?id=soom-daily-tissue-60">숨 데일리 3겹</a><br>2026.12.09.</td><td>30m × 60롤<br>16,500원</td><td>275원 / 약 92원</td></tr>
-<tr><td><a href="/?id=haengundream-tissue-30">행운드림 순수 데코 3겹</a><br>2026.12.03.</td><td>18m × 30롤<br>7,540원</td><td>약 251원 / 약 140원</td></tr>
+<tr><td>숨 데일리 3겹 (종료)<br>2026.12.09.</td><td>30m × 60롤<br>16,500원</td><td>275원 / 약 92원</td></tr>
+<tr><td>행운드림 순수 데코 3겹 (종료)<br>2026.12.03.</td><td>18m × 30롤<br>7,540원</td><td>약 251원 / 약 140원</td></tr>
 </tbody></table>
 <p>기록상 숨 데일리는 롤당 가격이 더 높지만 10m당 가격은 더 낮았습니다. 폭·재질·겹수·강도 등 품질 조건도 함께 확인하세요.</p>
 </section>
 <section><h2>키친타월 매당 가격 비교: 특가와 마감가 구분</h2>
 <p>뽑아쓰는 키친타월은 총매수를 기준으로 비교하면 묶음 구성 차이를 파악하기 쉽습니다.</p>
 <table><thead><tr><th scope="col">상품·관측일</th><th scope="col">구성·기록 가격</th><th scope="col">매당</th></tr></thead><tbody>
-<tr><td><a href="/?id=olchallenge-kitchen-towel-9">올챌린지 3겹</a><br>2026.12.07. 특가</td><td>100매 × 9팩<br>6,900원</td><td>약 7.7원</td></tr>
+<tr><td>올챌린지 3겹 (종료)<br>2026.12.07. 특가</td><td>100매 × 9팩<br>6,900원</td><td>약 7.7원</td></tr>
 <tr><td>같은 올챌린지<br>2026.12.07. 마감</td><td>100매 × 9팩<br>11,900원</td><td>약 13.2원</td></tr>
-<tr><td><a href="/?id=bera-kitchen-towel-18">베라 4ZERO 3겹</a><br>2026.12.03.</td><td>100매 × 18팩<br>10,900원</td><td>약 6.1원</td></tr>
+<tr><td>베라 4ZERO 3겹 (종료)<br>2026.12.03.</td><td>100매 × 18팩<br>10,900원</td><td>약 6.1원</td></tr>
 </tbody></table>
 <p>출처: 핫딜노트 과거 상품별 가격 기록. 위 화장지와 키친타월은 종료된 딜이며 모두 무료배송으로 표기됐습니다. 배송 상세 조건·쿠폰 적용 여부·현재 판매가와 재고는 확인되지 않았습니다. 화장지 길이당 가격과 키친타월 매당 가격은 서로 비교하지 않습니다.</p>
 </section>
@@ -60,5 +77,32 @@
 <a class="cta" href="/?tab=kkultem">지금 생활용품·살림템 꿀템 보기 →</a>
 </article></main>
 <footer><nav aria-label="다른 쇼핑 가이드"><a href="/guide/price-comparison/">핫딜 가격 비교 방법: 최저가·단위 가격·가격 이력 확인</a><a href="/guide/food-deals/">식품·생수 핫딜 비교 방법: 100g당·개당 가격 계산</a></nav><p>핫딜노트의 가격 정보는 확인 시점의 기록입니다. 현재 판매가와 재고는 판매처에서 확인해 주세요. 일부 구매 링크로 수수료를 제공받을 수 있습니다.</p></footer>
+<script>
+const calc = document.querySelector('#calc');
+calc.oninput = () => {
+  const fields = [...calc.querySelectorAll('input')];
+  const [price, length, count] = fields.map(f => f.valueAsNumber);
+  calc.querySelector('output').value = fields.every(f => f.value && f.validity.valid)
+    ? '10m당 약 ' + Math.round(price * 10 / length / count).toLocaleString('ko-KR') + '원' : '';
+};
+const offers = document.querySelector('#offers');
+fetch('/deals.json', {cache:'no-store'}).then(r => {
+  if (!r.ok) throw Error();
+  return r.json();
+}).then(({deals}) => {
+  const items = document.createDocumentFragment();
+  for (const d of deals) {
+    if (d.status !== 'active' || !d.id || !/화장지|롤휴지|두루마리|키친타[월올]/.test(d.title)
+        || /물티슈|거치대|케이스|홀더/.test(d.title) || !/^https?:\/\//.test(d.affiliate_url)) continue;
+    const price = Number(d.effective_price ?? d.current_price ?? d.price);
+    if (!(price > 0 && Number.isFinite(price))) continue;
+    const link = document.createElement('a');
+    link.href = '/?id=' + encodeURIComponent(d.id);
+    link.textContent = [d.title,price.toLocaleString('ko-KR')+'원',d.unit_price,d.shipping,(d.updated_at||'').slice(0,10),d.affiliate_status==='affiliate'?'제휴':'', '조건 확인'].filter(Boolean).join(' · ');
+    items.append(link, document.createElement('br'));
+  }
+  offers.replaceChildren(items.childElementCount ? items : '현재 확인된 화장지·키친타월 딜이 없습니다. 아래 계산기로 다른 판매처의 가격을 비교해 보세요.');
+}).catch(() => { offers.textContent = '진행 상품을 불러오지 못했습니다.'; });
+</script>
 </body>
 </html>
