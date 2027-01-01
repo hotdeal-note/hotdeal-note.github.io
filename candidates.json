@@ -4901,7 +4901,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2026-12-26T06:30:12+09:00",
    "source_checked_at": "2026-12-26 06:30",
@@ -4911,7 +4911,7 @@
     "views": 250,
     "posted": "5시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "2027-01-01 확인: 오늘의집 상품 페이지 기본가 25,600원으로 후보 가격 16,295원과 달라 제외 클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
   },
   {
    "id": "ppomppu-758965",
@@ -8390,7 +8390,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T05:22:43+09:00",
    "source_checked_at": "2026-12-30 05:22",
@@ -8400,7 +8400,8 @@
     "views": null,
     "posted": "Wed, 30 Dec 2026 02:03:40 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "couque-choco-cake-121g-2"
   },
   {
    "id": "etoland-9699156",
@@ -9861,7 +9862,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T21:06:37+09:00",
    "source_checked_at": "2026-12-31 21:06",
@@ -9871,7 +9872,8 @@
     "views": 341,
     "posted": "13시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "baeksansu-2l-12"
   },
   {
    "id": "ppomppu-759885",
@@ -10058,7 +10060,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T05:07:52+09:00",
    "source_checked_at": "2027-01-01 05:07",
@@ -10068,7 +10070,8 @@
     "views": null,
     "posted": "Fri, 01 Jan 2027 02:11:59 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "bornier-wholegrain-mustard-210g-2"
   },
   {
    "id": "etoland-9704280",
@@ -10177,7 +10180,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T10:34:53+09:00",
    "source_checked_at": "2027-01-01 10:34",
@@ -10187,7 +10190,8 @@
     "views": 227,
     "posted": "10시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "ilyang-lutein-astaxanthin-60"
   },
   {
    "id": "ppomppu-759947",
@@ -10333,7 +10337,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T10:34:53+09:00",
    "source_checked_at": "2027-01-01 10:34",
@@ -10343,7 +10347,8 @@
     "views": 212,
     "posted": "10시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "yuhan-dangcare-ntop-30x12"
   },
   {
    "id": "dealbada-573643",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T12:44:05+09:00",
+  "updated_at": "2027-01-01T17:39:08+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -207,9 +207,9 @@
       "unit_price": "400g 2박스 3,980원 · 박스당 1,990원",
       "shipping": "무료배송 표기",
       "score": 80,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T12:50:00+09:00",
-      "updated_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
       "affiliate_url": "https://www.coupang.com/vp/products/1369157?itemId=24271700854&vendorItemId=91288208750",
       "affiliate_label": "쿠팡에서 구매하기",
       "affiliate_provider": null,
@@ -226,7 +226,9 @@
           "price": 3980,
           "note": "커뮤니티 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2027-01-01T17:39:08+09:00",
+      "end_reason": "활성 상한 유지 위해 오래된 딜 교체"
     },
     {
       "id": "dahyang-smoked-duck-600g-2",
@@ -271,9 +273,9 @@
       "unit_price": "100ml 60팩 20,990원 · 팩당 약 350원",
       "shipping": "무료배송 표기",
       "score": 85,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T12:50:00+09:00",
-      "updated_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
       "affiliate_url": "https://toss.shopping/t/2658004207",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -292,7 +294,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "danawa_low": 29800
+      "danawa_low": 29800,
+      "ended_at": "2027-01-01T17:39:08+09:00",
+      "end_reason": "활성 상한 유지 위해 오래된 딜 교체"
     },
     {
       "id": "jinova-openride-earphone",
@@ -335,9 +339,9 @@
       "unit_price": "600g 2개 13,420원 · 개당 6,710원",
       "shipping": "무료배송 표기",
       "score": 82,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T12:50:00+09:00",
-      "updated_at": "2026-12-31T12:50:00+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
       "affiliate_url": "https://toss.shopping/t/261096235",
       "affiliate_label": "토스쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -354,7 +358,9 @@
           "price": 13420,
           "note": "커뮤니티 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2027-01-01T17:39:08+09:00",
+      "end_reason": "활성 상한 유지 위해 오래된 딜 교체"
     },
     {
       "id": "cheongdam-sobulgogi-japchae-500g-2",
@@ -495,9 +501,9 @@
       "unit_price": "개당 약 1,109원",
       "shipping": "배송 조건 확인 필요",
       "score": 85,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-30T22:58:00+09:00",
-      "updated_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
       "affiliate_url": "https://www.coupang.com/vp/products/2449079?itemId=20856920187&vendorItemId=71212009920",
       "affiliate_label": "쿠팡에서 구매하기",
       "affiliate_provider": null,
@@ -516,7 +522,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "official_low": 16440
+      "official_low": 16440,
+      "ended_at": "2027-01-01T17:39:08+09:00",
+      "end_reason": "활성 상한 유지 위해 오래된 딜 교체"
     },
     {
       "id": "lotte-abc-choco-cookie-apple-130g-2",
@@ -527,9 +535,9 @@
       "unit_price": "130g 2개 3,790원",
       "shipping": "배송 조건 확인 필요",
       "score": 78,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-30T22:58:00+09:00",
-      "updated_at": "2026-12-30T22:58:00+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
       "affiliate_url": "https://www.coupang.com/vp/products/9708699575?itemId=29052213790&vendorItemId=95978973376",
       "affiliate_label": "쿠팡에서 구매하기",
       "affiliate_provider": null,
@@ -547,7 +555,9 @@
           "price": 3790,
           "note": "커뮤니티 핫딜가"
         }
-      ]
+      ],
+      "ended_at": "2027-01-01T17:39:08+09:00",
+      "end_reason": "활성 상한 유지 위해 오래된 딜 교체"
     },
     {
       "id": "woongjin-prune-booster-200ml-12",
@@ -8770,6 +8780,166 @@
         {
           "date": "2027-01-01",
           "price": 6500,
+          "note": "발행"
+        }
+      ]
+    },
+    {
+      "id": "baeksansu-2l-12",
+      "title": "백산수 2L 12병",
+      "mall": "G마켓",
+      "category": "식품/생수",
+      "price": 10080,
+      "unit_price": "2L 12병 · 병당 840원",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2027-01-01T17:39:08+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
+      "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4468826702",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": "linkprice",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EB%B0%B1%EC%82%B0%EC%88%98-2l-12%EB%B3%91-9702373",
+      "source_note": "이토랜드 기준 · 2027-01-01 G마켓 상품 페이지 가격 확인",
+      "reasons": [
+        "지마켓 판매 · 커뮤니티 추천 28건 · 댓글 29건",
+        "G마켓 상품 페이지에서 10,080원(기존가 15,000원) 확인 · 병당 840원",
+        "무료배송 표기 · 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "avg_30d": 12000,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 10080,
+          "note": "발행"
+        }
+      ]
+    },
+    {
+      "id": "ilyang-lutein-astaxanthin-60",
+      "title": "일양약품 눈건강 루테인 지아잔틴 아스타잔틴 골드, 250mg, 60캡슐, 1박스",
+      "mall": "토스쇼핑",
+      "category": "건강식품",
+      "price": 14900,
+      "unit_price": "60캡슐 · 캡슐당 약 248원",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-01T17:39:08+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
+      "affiliate_url": "https://toss.shopping/_m/LmQxZaKq",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%9D%BC%EC%96%91%EC%95%BD%ED%92%88-%EB%88%88%EA%B1%B4%EA%B0%95-%EB%A3%A8%ED%85%8C%EC%9D%B8-%EC%A7%80%EC%95%84%EC%9E%94%ED%8B%B4-%EC%95%84%EC%8A%A4%ED%83%80%EC%9E%94%ED%8B%B4-%EA%B3%A8%EB%93%9C-250mg-60%EC%BA%A1%EC%8A%90-1%EB%B0%95%EC%8A%A4-9704253",
+      "source_note": "커뮤니티 핫딜 수집, 상품 페이지 제목 대조·품절 표기 없음",
+      "reasons": [
+        "토스 판매 · 커뮤니티 추천 13건 · 댓글 15건",
+        "공식몰 관측가 21,900원보다 저렴",
+        "무료배송 표기 · 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "danawa_low": 21900,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 14900,
+          "note": "발행"
+        }
+      ]
+    },
+    {
+      "id": "yuhan-dangcare-ntop-30x12",
+      "title": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 12개",
+      "mall": "토스쇼핑",
+      "category": "건강식품",
+      "price": 55860,
+      "unit_price": "30캡슐 12개 · 개당 4,655원",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2027-01-01T17:39:08+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
+      "affiliate_url": "https://toss.shopping/_m/rhu6mvL6",
+      "affiliate_label": "토스쇼핑에서 구매하기",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
+      "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EC%9C%A0%ED%95%9C%EB%A9%94%EB%94%94%EC%B9%B4-%EB%8B%B9%EC%BC%80%EC%96%B4-%EC%97%94-%ED%83%91-%ED%98%88%EB%8B%B9amp%EC%9C%A0%EC%82%B0%EA%B7%A0-350mg-30%EC%BA%A1%EC%8A%90-12%EA%B0%9C-9704252",
+      "source_note": "커뮤니티 핫딜 수집, 상품 페이지 제목 대조·품절 표기 없음",
+      "reasons": [
+        "토스 판매 · 커뮤니티 추천 12건 · 댓글 16건",
+        "GS샵 6박스 35,900원 기준 12박스 환산 71,800원보다 저렴",
+        "무료배송 표기 · 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "danawa_low": 71800,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 55860,
+          "note": "발행"
+        }
+      ]
+    },
+    {
+      "id": "bornier-wholegrain-mustard-210g-2",
+      "title": "보르니에르 홀그레인 머스타드 210g 2개",
+      "mall": "쿠팡",
+      "category": "식품/조미료",
+      "price": 5880,
+      "unit_price": "210g 2개 · 개당 2,940원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-01T17:39:08+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/41491186?itemId=18797589369&vendorItemId=85928461816",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218465217",
+      "source_note": "어미새 기준 · 2027-01-01 확인",
+      "reasons": [
+        "210g 2개 5,880원 · 개당 2,940원",
+        "가격 추적 평균가 10,597원보다 저렴",
+        "구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "avg_30d": 10597,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 5880,
+          "note": "발행"
+        }
+      ]
+    },
+    {
+      "id": "couque-choco-cake-121g-2",
+      "title": "쿠크다스 초코케이크 121g 2개",
+      "mall": "쿠팡",
+      "category": "식품/간식",
+      "price": 4060,
+      "unit_price": "121g 2개 · 개당 2,030원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 82,
+      "status": "active",
+      "published_at": "2027-01-01T17:39:08+09:00",
+      "updated_at": "2027-01-01T17:39:08+09:00",
+      "affiliate_url": "https://www.coupang.com/vp/products/9678344877?itemId=29028879483&vendorItemId=95956399199",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/218190680",
+      "source_note": "어미새 기준 · 최근 관측가 대조",
+      "reasons": [
+        "121g 2개 4,060원 · 개당 2,030원",
+        "이전 관측가 4,780원보다 저렴",
+        "구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "avg_30d": 4780,
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 4060,
           "note": "발행"
         }
       ]
