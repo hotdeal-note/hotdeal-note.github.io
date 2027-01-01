@@ -18,20 +18,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/cache/restore@v4
-        with:
-          path: .indexnow-state
-          key: indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: indexnow-v1-
       - id: notify
         run: python3 scripts/indexnow.py
         env:
           GH_TOKEN: ${{ github.token }}
-      - uses: actions/cache/save@v4
-        if: steps.notify.outputs.sent == 'yes'
-        with:
-          path: .indexnow-state
-          key: indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
