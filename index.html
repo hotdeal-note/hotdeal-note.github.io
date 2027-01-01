@@ -341,7 +341,20 @@
   var app = document.getElementById('app');
   var state = { data: null, chart: null, showPast: false, query: '', tab: 'all', trendCache: {} };
   function isKkultem(d) {
-    return d.kkultem_group === 'stockup' || /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납|식품|간식/.test(d.category || '');
+    if (d.primary_tab === 'hotdeal' || d.primary_tab === 'kkultem') {
+      return d.primary_tab === 'kkultem';
+    }
+    // Compatibility for older records until editorial classification.
+    if (/쇼킹딜|한정특가|타임딜/.test([d.badge, (d.reasons || [])[0]].join(' '))) return false;
+    return d.kkultem_group === 'stockup' || /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납/.test(d.category || '');
+  }
+  function tabItems(active, tab) {
+    var picks = tab === 'kkultem';
+    var items = active.filter(function (d) { return isKkultem(d) === picks; });
+    if (picks) items.sort(function (a, b) {
+      return Number(b.score || 0) - Number(a.score || 0) || byNewest(a, b);
+    });
+    return items;
   }
   function readUrlState() {
     try {
@@ -715,6 +728,9 @@
     }
     html += '</div>';
     if (!ended && deal.deadline) html += '<p class="card__dead">' + esc(deal.deadline) + '</p>';
+    if (!ended && isKkultem(deal) && deal.recommend_reason) {
+      html += '<p class="card__unit">추천 이유 · ' + esc(deal.recommend_reason) + '</p>';
+    }
     if (deal.unit_price) html += '<p class="card__unit">' + esc(deal.unit_price) + '</p>';
     var footLeft = ended ? dots(dealDate(deal)) + ' 종료된 딜'
       : [dealPriceLabel(deal), deal.shipping].filter(Boolean).join(' · ');
@@ -743,7 +759,7 @@
           + '<p>상품명을 조금 짧게 검색해 보세요.<br>새 딜이 올라오면 이곳에서 바로 찾을 수 있어요.</p>'
           + '<button type="button" class="btn-reset" data-reset-search>전체 목록 보기</button></div>';
         if (active.length) {
-          html += '<div class="section-divider">지금 핫딜</div>';
+          html += '<div class="section-divider">최근 등록 상품</div>';
           html += '<ul class="list">' + active.slice(0, 5).map(cardHtml).join('') + '</ul>';
           visible = active.slice(0, 5);
         }
@@ -760,7 +776,7 @@
         }
       }
     } else {
-      var shown = state.showPast ? past : (state.tab === 'kkultem' ? active.filter(isKkultem) : active);
+      var shown = state.showPast ? past : tabItems(active, state.tab);
       visible = shown;
       if (!shown.length) {
         html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : state.tab === 'kkultem' ? '지금은 꿀템 딜이 없어요' : '아직 등록된 딜이 없어요')
@@ -770,7 +786,7 @@
       }
       if (past.length) {
         html += '<a class="past-toggle" href="' + (state.showPast ? (state.tab === 'kkultem' ? '/?tab=kkultem' : '/') : '/?past=1') + '" data-past-toggle>'
-          + (state.showPast ? '지금 핫딜로 돌아가기' : '지난 딜 ' + past.length + '건 보기 (가격 참고용)')
+          + (state.showPast ? '진행 상품으로 돌아가기' : '지난 딜 ' + past.length + '건 보기 (가격 참고용)')
           + '</a>';
       }
     }
@@ -795,8 +811,8 @@
     html += '<header class="top">';
     html += '<div class="top__row"><h1 class="top__title">' + (state.showPast ? '지난 핫딜 가격 기록' : state.tab === 'kkultem' ? '핫딜노트 · 꿀템 추천' : '핫딜노트 · 오늘의 핫딜') + '</h1></div>';
     html += '<p class="top__sub">' + (latest ? dots(latest) + ' 기준 · ' : '')
-      + '오늘의 핫딜 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
-    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '생활용품·식품·주방·가전 꿀템의 확인 가격을 모았습니다.' : '온라인 핫딜의 확인 가격과 지난 시세를 비교해 보세요.') + '</p>';
+      + '전체 진행 상품 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
+    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '생활용품·가전과 자주 사는 묶음 상품을 추천 점수순으로 모았습니다.' : '최근 등록한 핫딜부터 가격과 할인 조건을 확인하세요.') + '</p>';
     html += '</header>';
 
     if (notice) html += '<p class="notice">' + esc(notice) + '</p>';
@@ -811,8 +827,8 @@
       + (state.query ? '' : ' hidden') + '>✕</button>'
       + '</div></div>';
     html += '<nav class="tabs" aria-label="핫딜 카테고리">'
-      + '<a href="/" class="tab' + (state.tab === 'all' && !state.showPast ? ' tab--on' : '') + '" data-tab="all">오늘의 핫딜 ' + active.length + '</a>'
-      + '<a href="/?tab=kkultem" class="tab' + (state.tab === 'kkultem' && !state.showPast ? ' tab--on' : '') + '" data-tab="kkultem">꿀템 추천 ' + active.filter(isKkultem).length + '</a>'
+      + '<a href="/" class="tab' + (state.tab === 'all' && !state.showPast ? ' tab--on' : '') + '" data-tab="all">오늘의 핫딜 ' + tabItems(active, 'all').length + '</a>'
+      + '<a href="/?tab=kkultem" class="tab' + (state.tab === 'kkultem' && !state.showPast ? ' tab--on' : '') + '" data-tab="kkultem">꿀템 추천 ' + tabItems(active, 'kkultem').length + '</a>'
       + '</nav>';
     html += '<div id="deal-results" aria-live="polite"></div>';
 
