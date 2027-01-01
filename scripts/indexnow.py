@@ -9,7 +9,7 @@ from urllib.request import Request, urlopen
 HOST = "hotdeal-note.github.io"
 BASE = "https://" + HOST + "/"
 KEY = "5b8baa3d197a41ed9b395e6785a9e299"
-STATE = Path(".indexnow-state")
+
 PATHS = ["", "guide/food-deals/", "guide/household-deals/", "guide/price-comparison/"]
 
 
@@ -32,8 +32,20 @@ def snapshot(read):
 
 def main():
     current = snapshot(lambda p: Path(p).read_bytes())
-    previous = json.loads(STATE.read_text()) if STATE.exists() else snapshot(
-        lambda p: subprocess.check_output(["git", "show", "c59678f:" + p]))
+    head = subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip()
+    remote = subprocess.check_output(["git", "rev-parse", "origin/main"], text=True).strip()
+    if head != remote:
+        raise RuntimeError("Superseded deployment")
+    url = f"https://api.github.com/repos/hotdeal-note/{HOST}/actions/workflows/indexnow.yml/runs?status=success&per_page=30"
+    history = json.loads(fetch(Request(url, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})))
+    baseline = "c6f196ccd5898cc5eaebbdd0ed7f3aef89072690"
+    for run in history["workflow_runs"]:
+        candidate = run["head_sha"]
+        if subprocess.run(["git", "merge-base", "--is-ancestor", candidate, head]).returncode == 0:
+            baseline = candidate
+            break
+    previous = snapshot(lambda p: subprocess.check_output(["git", "show", baseline + ":" + p]))
+    print("Baseline", baseline)
     changed = [p for p in current if previous.get(p) != current[p]]
     if not changed:
         print("No HTML changes")
@@ -43,8 +55,7 @@ def main():
     runs = json.loads(fetch(Request(api, headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})))
     if not any(r["name"] == "pages build and deployment" and r["conclusion"] == "success"
                for r in runs["workflow_runs"]):
-        print("Waiting for successful Pages deployment")
-        return
+        raise RuntimeError("Pages deployment not yet successful")
     if fetch(BASE + KEY + ".txt").decode().strip() != KEY:
         raise ValueError("Ownership check failed")
     for p in changed:
@@ -57,9 +68,6 @@ def main():
         print(response.status, payload["urlList"])
         if response.status not in (200, 202):
             raise ValueError("Unexpected response")
-    STATE.write_text(json.dumps(current))
-    with open(os.environ["GITHUB_OUTPUT"], "a") as output:
-        print("sent=yes", file=output)
 
 
 if __name__ == "__main__":
