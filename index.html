@@ -5,29 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>실시간 핫딜 시세</title>
 <meta name="description" content="오늘의 핫딜을 30일 평균·역대 최저가와 비교해 보여 주는 실시간 핫딜 시세 페이지입니다.">
-<meta name="theme-color" content="#eef2f7">
+<meta name="theme-color" content="#f2f4f6">
 <meta property="og:title" content="실시간 핫딜 시세">
 <meta property="og:description" content="오늘의 핫딜을 30일 평균·역대 최저가와 비교해 한눈에. 가격 추이 그래프와 구매 링크까지.">
 <meta property="og:type" content="website">
 <style>
   :root {
-    --bg: #eef2f7;
+    --bg: #f2f4f6;
     --ink: #191f28;
     --ink2: #3f4a57;
     --muted: #8b95a1;
-    --line: #e8ecf2;
-    --brand: #1f8a52;
-    --brand-bg: #e7f5ec;
-    --ship: #2f6fd0;
-    --ship-bg: #e9f1fd;
-    --hot: #f04452;
-    --hot-bg: #ffe9ed;
-    --price: #f4590f;
-    --price-bg: #fff7ea;
-    --price-line: #f4cfa0;
-    --radius: 16px;
-  }
-  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    --line: #eef1f5;
+    --brand: #4338ca;
+    --brand-deep: #312e81;
+    --brand-bg: #eef0fe;
+    --ship: #4338ca;
+    --ship-bg: #eef0fe;
+    --hot: #e0314b;
+    --hot-bg: #ffeef1;
+    --price: #191f28;
+    --price-bg: #ffffff;
+    --price-line: #eef1f5;
+    --radius: 20px;
+    --shadow: 0 1px 2px rgba(25,31,40,.04), 0 8px 24px rgba(25,31,40,.05);
+  }  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; padding: 0; }
   body {
     background: var(--bg);
@@ -37,25 +38,25 @@
     line-height: 1.45;
   }
   .app {
-    max-width: 460px;
+    max-width: 480px;
     margin: 0 auto;
-    background: #fff;
+    background: transparent;
     min-height: 100vh;
-    padding: 18px 16px calc(30px + env(safe-area-inset-bottom));
+    padding: 22px 16px calc(34px + env(safe-area-inset-bottom));
   }
-  @media (min-width: 520px) {
-    .app { margin: 22px auto; border-radius: 26px; min-height: 0; box-shadow: 0 14px 44px rgba(20, 30, 50, .1); padding-bottom: 24px; }
+  @media (min-width: 560px) {
+    .app { padding: 34px 20px 40px; }
   }
 
   /* header */
-  .top { border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+  .top { padding: 2px 2px 0; margin-bottom: 16px; }
   .top__row { display: flex; align-items: center; gap: 8px; }
   .top__title {
     margin: 0; flex: 1 1 auto; min-width: 0;
-    font-size: clamp(13px, 3.7vw, 15.5px); font-weight: 700; letter-spacing: -.3px;
+    font-size: 25px; font-weight: 800; letter-spacing: -.8px;
     white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
-  .top__sub { margin: 7px 0 0; font-size: 12px; color: var(--muted); }
+  .top__sub { margin: 6px 0 0; font-size: 13px; color: var(--muted); letter-spacing: -.2px; }
   .top__sub b { color: var(--ink2); }
   .back {
     flex: none; width: 26px; height: 26px; margin-left: -6px;
@@ -72,24 +73,34 @@
   .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
   .card {
     display: block; text-decoration: none; color: inherit;
-    border: 1px solid var(--line); border-radius: var(--radius);
-    padding: 14px 15px 12px; background: #fff;
+    border: 0; border-radius: var(--radius);
+    padding: 18px 18px 15px; background: #fff;
+    box-shadow: var(--shadow);
     transition: transform .12s ease, box-shadow .12s ease;
   }
-  .card:active { transform: scale(.985); box-shadow: 0 2px 10px rgba(20, 30, 50, .06); }
+  .card:active { transform: scale(.985); box-shadow: 0 2px 10px rgba(25,31,40,.07); }
+  @media (hover: hover) { .card:hover { box-shadow: 0 2px 4px rgba(25,31,40,.05), 0 14px 34px rgba(25,31,40,.09); } }
   .card__top { display: flex; align-items: center; gap: 6px; margin-bottom: 9px; }
   .card__top .badge { margin-left: auto; }
-  .chip { font-size: 11px; font-weight: 700; letter-spacing: -.2px; padding: 4px 8px; border-radius: 7px; white-space: nowrap; }
-  .chip--brand { background: var(--brand-bg); color: var(--brand); }
+  .chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 700; letter-spacing: -.2px; padding: 4px 9px; border-radius: 999px; white-space: nowrap; }
+  .chip--brand { background: #f2f4f6; color: var(--ink2); }
   .chip--ship { background: var(--ship-bg); color: var(--ship); }
+  .chip--mall { background: #f6f7f9; color: var(--ink2); }
+  .chip--mall::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #b9c1cb; flex: none; }
+  .chip--mall-coupang::before { background: #e8a13a; }
+  .chip--mall-toss::before { background: #4a7dd6; }
+  .chip--mall-gmarket::before { background: #57a773; }
+  .chip--mall-naver::before { background: #3fae6a; }
+  .chip--mall-auction::before { background: #c65b5b; }
+  .chip--mall-11st::before { background: #d66a8a; }
   .chip--dead { background: var(--hot-bg); color: var(--hot); }
   .card__dead { margin: 7px 0 0; font-size: 11.5px; font-weight: 800; color: var(--hot); letter-spacing: -.2px; }
   .card__title {
-    margin: 0 0 10px; font-size: 14.5px; font-weight: 600; letter-spacing: -.3px; line-height: 1.45;
+    margin: 0 0 12px; font-size: 15.5px; font-weight: 700; letter-spacing: -.3px; line-height: 1.45;
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .card__row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-  .card__price { font-size: 21px; font-weight: 800; letter-spacing: -.7px; }
+  .card__price { font-size: 25px; font-weight: 800; letter-spacing: -.9px; font-variant-numeric: tabular-nums; }
   .card__price span { font-size: 12.5px; font-weight: 700; margin-left: 1px; letter-spacing: 0; }
   .card__off { font-size: 12px; font-weight: 800; color: var(--hot); letter-spacing: -.2px; }
   .card__off--muted { color: var(--muted); font-weight: 700; }
@@ -99,6 +110,7 @@
     font-size: 11.5px; color: var(--muted);
   }
   .card__go { color: var(--brand); font-weight: 800; white-space: nowrap; }
+  .card__unit { margin: 5px 0 0; font-size: 12px; color: var(--muted); letter-spacing: -.2px; word-break: keep-all; }
 
   /* detail */
   .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
@@ -106,27 +118,27 @@
 
   .pricebox {
     display: flex; align-items: center; justify-content: space-between; gap: 10px;
-    background: var(--price-bg); border: 1px solid var(--price-line);
-    border-radius: var(--radius); padding: 13px 15px 14px; margin-bottom: 13px;
+    background: var(--price-bg); border: 0; box-shadow: var(--shadow);
+    border-radius: var(--radius); padding: 18px; margin-bottom: 12px;
   }
   .pricebox__left { min-width: 0; }
-  .pricebox__label { font-size: 12px; font-weight: 800; color: #8a6134; margin-bottom: 3px; letter-spacing: -.2px; }
-  .pricebox__price { font-size: clamp(27px, 8.4vw, 33px); font-weight: 800; color: var(--price); letter-spacing: -1.2px; line-height: 1.06; white-space: nowrap; }
+  .pricebox__label { font-size: 12px; font-weight: 800; color: var(--muted); margin-bottom: 3px; letter-spacing: -.2px; }
+  .pricebox__price { font-size: clamp(30px, 8.8vw, 36px); font-variant-numeric: tabular-nums; font-weight: 800; color: var(--price); letter-spacing: -1.2px; line-height: 1.06; white-space: nowrap; }
   .pricebox__price span { font-size: 15px; font-weight: 800; margin-left: 2px; letter-spacing: -.4px; }
   .pricebox__right { flex: 0 1 auto; min-width: 0; text-align: right; }
   .pill {
-    display: inline-block; background: #e8402f; color: #fff;
+    display: inline-block; background: var(--brand); color: #fff;
     font-size: 12px; font-weight: 800; letter-spacing: -.3px;
     padding: 6px 10px; border-radius: 8px; white-space: nowrap;
   }
-  .pricebox__sub { margin-top: 6px; font-size: 11.5px; color: #7d6450; white-space: normal; word-break: keep-all; }
-  .pricebox__sub--muted { color: #a08a76; margin-top: 1px; font-size: 10.5px; }
-  .pricebox__was { margin-top: 3px; font-size: 11.5px; color: #a08a76; text-decoration: line-through; }
+  .pricebox__sub { margin-top: 6px; font-size: 11.5px; color: var(--ink2); white-space: normal; word-break: keep-all; }
+  .pricebox__sub--muted { color: var(--muted); margin-top: 1px; font-size: 10.5px; }
+  .pricebox__was { margin-top: 3px; font-size: 11.5px; color: var(--muted); text-decoration: line-through; }
 
   .sumgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 20px; }
-  .sum { background: #f6f8fb; border: 1px solid #e9edf3; border-radius: 12px; padding: 10px 7px; text-align: center; min-width: 0; }
+  .sum { background: #fff; border: 0; box-shadow: var(--shadow); border-radius: 16px; padding: 13px 7px; text-align: center; min-width: 0; }
   .sum__k { display: block; font-size: 10.5px; color: #7c8794; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .sum__v { font-size: 14px; font-weight: 800; letter-spacing: -.5px; white-space: nowrap; }
+  .sum__v { font-size: 15px; font-variant-numeric: tabular-nums; font-weight: 800; letter-spacing: -.5px; white-space: nowrap; }
   .sum__v--none { color: #b3bcc6; }
 
   .sect { margin-bottom: 6px; }
@@ -146,7 +158,7 @@
   .fb__track i { display: block; height: 100%; background: #93a1b5; border-radius: 5px; }
   .fb__v { flex: none; font-weight: 800; color: #333d4a; }
 
-  .why { background: #f3f5f8; border-radius: 14px; padding: 14px 15px 13px; margin: 18px 0 0; }
+  .why { background: #fff; box-shadow: var(--shadow); border-radius: var(--radius); padding: 17px 18px 15px; margin: 18px 0 0; }
   .why h3 { margin: 0 0 7px; font-size: 14px; font-weight: 800; letter-spacing: -.3px; }
   .why ul { margin: 0; padding-left: 15px; }
   .why li { font-size: 12.5px; color: var(--ink2); line-height: 1.6; margin: 3px 0; word-break: keep-all; }
@@ -155,11 +167,11 @@
   .btn {
     display: flex; align-items: center; justify-content: center; gap: 6px;
     width: 100%; min-height: 55px; padding: 0 16px;
-    border: 0; border-radius: 14px;
-    background: linear-gradient(180deg, #17c15c, #0ea94e);
+    border: 0; border-radius: 16px;
+    background: linear-gradient(180deg, #4f46e5, var(--brand-deep));
     color: #fff; font-size: 16.5px; font-weight: 800; letter-spacing: -.4px;
     text-decoration: none; text-align: center;
-    box-shadow: 0 8px 18px rgba(14, 169, 78, .22);
+    box-shadow: 0 10px 22px rgba(49, 46, 129, .25);
     font-family: inherit; cursor: pointer;
   }
   .btn:active { transform: translateY(1px); }
@@ -194,20 +206,20 @@
   .chip--ended { background: #eef1f6; color: #7c8794; }
   .past-toggle {
     display: block; width: 100%; margin-top: 14px; padding: 12px 16px;
-    border: 1px solid var(--line); border-radius: 12px; background: #f6f8fb;
+    border: 0; box-shadow: var(--shadow); border-radius: 16px; background: #fff;
     color: #4e5968; font-size: 13px; font-weight: 800; font-family: inherit; cursor: pointer;
   }
   .ended-banner {
     margin: 0 0 14px; padding: 11px 13px; border-radius: 12px;
-    background: #f3f5f8; border: 1px solid var(--line); color: var(--ink2);
+    background: #fff; box-shadow: var(--shadow); border: 0; color: var(--ink2);
     font-size: 12.5px; line-height: 1.55; word-break: keep-all;
   }
   .ended-banner b { color: var(--ink); }
 
   /* search */
   .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
-  .search-wrap { position: sticky; top: 0; z-index: 10; background: #fff; padding: 10px 0 12px; margin: -6px 0 4px; }
-  .search-box { position: relative; display: flex; align-items: center; background: #f6f8fb; border: 1.5px solid var(--line); border-radius: 14px; transition: border-color .15s, background .15s; }
+  .search-wrap { position: sticky; top: 0; z-index: 10; background: var(--bg); padding: 10px 0 12px; margin: -6px 0 2px; }
+  .search-box { position: relative; display: flex; align-items: center; background: #fff; border: 1.5px solid transparent; box-shadow: var(--shadow); border-radius: 16px; transition: border-color .15s, background .15s; }
   .search-box:focus-within { border-color: var(--brand); background: #fff; }
   .search-icon { position: absolute; left: 13px; color: var(--muted); pointer-events: none; display: flex; }
   .search-input { width: 100%; border: 0; background: transparent; padding: 13px 40px 13px 40px; font-size: 16px; color: var(--ink); outline: none; -webkit-appearance: none; font-family: inherit; letter-spacing: -.3px; }
@@ -215,17 +227,17 @@
   .search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
   .search-clear { position: absolute; right: 7px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: #e8ecf2; color: #566270; font-size: 13px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: inherit; }
   .search-clear[hidden] { display: none; }
-  .tabs { display: flex; gap: 8px; margin: 2px 0 14px; }
-  .tab { flex: 1; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: #f6f8fb; color: #4e5968; font-size: 13.5px; font-weight: 800; font-family: inherit; cursor: pointer; }
-  .tab--on { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .tabs { display: flex; gap: 4px; margin: 2px 0 16px; background: #e8ebef; border-radius: 14px; padding: 4px; }
+  .tab { flex: 1; padding: 10px 12px; border: 0; border-radius: 11px; background: transparent; color: #6b7684; font-size: 13.5px; font-weight: 800; font-family: inherit; cursor: pointer; letter-spacing: -.3px; }
+  .tab--on { background: #fff; color: var(--brand-deep); box-shadow: 0 1px 4px rgba(25,31,40,.12); }
   .search-meta { font-size: 12.5px; color: var(--muted); margin: 2px 2px 12px; }
   .search-meta b { color: var(--ink2); }
   .section-divider { display: flex; align-items: center; gap: 8px; margin: 22px 0 12px; font-size: 13px; font-weight: 800; color: #566270; letter-spacing: -.3px; }
   .section-divider::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-  .empty-state { background: #f6f8fb; border: 1px solid var(--line); border-radius: var(--radius); padding: 34px 20px; text-align: center; }
+  .empty-state { background: #fff; border: 0; box-shadow: var(--shadow); border-radius: var(--radius); padding: 36px 20px; text-align: center; }
   .empty-state b { display: block; font-size: 15px; font-weight: 800; letter-spacing: -.3px; margin-bottom: 6px; }
   .empty-state p { margin: 0 0 14px; font-size: 12.5px; color: var(--muted); line-height: 1.55; word-break: keep-all; }
-  .btn-reset { border: 0; border-radius: 10px; padding: 10px 18px; font-size: 13px; font-weight: 800; background: var(--ink); color: #fff; cursor: pointer; font-family: inherit; }
+  .btn-reset { border: 0; border-radius: 12px; padding: 11px 18px; font-size: 13px; font-weight: 800; background: var(--brand-deep); color: #fff; cursor: pointer; font-family: inherit; }
 
   /* price trend */
   .trend { display: flex; align-items: center; gap: 9px; margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--line); }
@@ -263,7 +275,24 @@
   function isKkultem(d) {
     return /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납/.test(d.category || '');
   }
-  try { state.query = new URLSearchParams(window.location.search).get('q') || ''; } catch (e) { state.query = ''; }
+  function readUrlState() {
+    try {
+      var p = new URLSearchParams(window.location.search);
+      state.query = p.get('q') || '';
+      state.tab = p.get('tab') === 'kkultem' ? 'kkultem' : 'all';
+    } catch (e) { state.query = ''; state.tab = 'all'; }
+  }
+  readUrlState();
+  function mallClass(mall) {
+    var m = String(mall || '');
+    if (/쿠팡/.test(m)) return ' chip--mall-coupang';
+    if (/토스/.test(m)) return ' chip--mall-toss';
+    if (/G마켓|지마켓/i.test(m)) return ' chip--mall-gmarket';
+    if (/네이버/.test(m)) return ' chip--mall-naver';
+    if (/옥션/.test(m)) return ' chip--mall-auction';
+    if (/11번가/.test(m)) return ' chip--mall-11st';
+    return '';
+  }
 
   /* ---------- helpers ---------- */
 
@@ -390,6 +419,8 @@
       var url = new URL(window.location.href);
       var q = state.query.trim();
       if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+      if (state.tab === 'kkultem') url.searchParams.set('tab', 'kkultem');
+      else url.searchParams.delete('tab');
       url.searchParams.delete('id');
       window.history.replaceState(window.history.state, '', url.pathname + url.search);
     } catch (e) { /* noop */ }
@@ -494,8 +525,8 @@
     }).join(' ');
     var last = pts.split(' ').pop().split(',');
     return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + ' ' + h + '" aria-hidden="true">'
-      + '<polyline points="' + pts + '" fill="none" stroke="#1f8a52" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>'
-      + '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="2.4" fill="#1f8a52"/></svg>';
+      + '<polyline points="' + pts + '" fill="none" stroke="#4338ca" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>'
+      + '<circle cx="' + last[0] + '" cy="' + last[1] + '" r="2.4" fill="#4338ca"/></svg>';
   }
 
   function trendHtml(deal) {
@@ -526,7 +557,7 @@
     html += '<div class="card__top">';
     if (ended) html += '<span class="chip chip--ended">종료</span>';
     if (deal.brand) html += '<span class="chip chip--brand">' + esc(deal.brand) + '</span>';
-    if (deal.mall) html += '<span class="chip chip--ship">' + esc(deal.mall) + '</span>';
+    if (deal.mall) html += '<span class="chip chip--mall' + mallClass(deal.mall) + '">' + esc(deal.mall) + '</span>';
     else if (deal.shipping) html += '<span class="chip chip--ship">' + esc(deal.shipping) + '</span>';
     if (!ended && deal.badge) html += '<span class="badge">' + esc(deal.badge) + '</span>';
     html += '</div>';
@@ -541,7 +572,10 @@
     }
     html += '</div>';
     if (!ended && deal.deadline) html += '<p class="card__dead">' + esc(deal.deadline) + '</p>';
-    html += '<div class="card__foot"><span>' + esc(ended ? dots(dealDate(deal)) + ' 종료된 딜' : dealPriceLabel(deal)) + '</span><span class="card__go">시세 보기 →</span></div>';
+    if (deal.unit_price) html += '<p class="card__unit">' + esc(deal.unit_price) + '</p>';
+    var footLeft = ended ? dots(dealDate(deal)) + ' 종료된 딜'
+      : [dealPriceLabel(deal), deal.shipping].filter(Boolean).join(' · ');
+    html += '<div class="card__foot"><span>' + esc(footLeft) + '</span><span class="card__go">시세 보기 →</span></div>';
     html += trendHtml(deal);
     html += '</a></li>';
     return html;
@@ -874,10 +908,10 @@
 
   function barColor(label) {
     var l = String(label || '');
-    if (/체감|최종/.test(l)) return '#f2545b';
-    if (/오늘|특가|한정/.test(l)) return '#f79f3c';
+    if (/체감|최종/.test(l)) return '#4338ca';
+    if (/오늘|특가|한정/.test(l)) return '#818cf8';
     if (/평균/.test(l)) return '#95a3b7';
-    return '#55637a';
+    return '#a5b4fc';
   }
 
   function axisMoney(v) {
@@ -992,8 +1026,8 @@
     if (lineMode) {
       var ctx = canvas.getContext('2d');
       var grad = ctx.createLinearGradient(0, 0, 0, 210);
-      grad.addColorStop(0, 'rgba(242, 84, 91, .20)');
-      grad.addColorStop(1, 'rgba(242, 84, 91, 0)');
+      grad.addColorStop(0, 'rgba(67, 56, 202, .18)');
+      grad.addColorStop(1, 'rgba(67, 56, 202, 0)');
 
       config = {
         type: 'line',
@@ -1001,7 +1035,7 @@
           labels: labels,
           datasets: [{
             data: values,
-            borderColor: '#f2545b',
+            borderColor: '#4338ca',
             borderWidth: 2.6,
             backgroundColor: grad,
             fill: true,
@@ -1009,7 +1043,7 @@
             pointRadius: 4.5,
             pointHoverRadius: 7,
             pointBackgroundColor: '#ffffff',
-            pointBorderColor: '#f2545b',
+            pointBorderColor: '#4338ca',
             pointBorderWidth: 2.2,
             pointHitRadius: 22
           }]
@@ -1143,8 +1177,11 @@
   }
 
   function go(path, id) {
+    var params = [];
+    if (state.tab === 'kkultem') params.push('tab=kkultem');
+    if (state.query.trim()) params.push('q=' + encodeURIComponent(state.query.trim()));
     var url = id ? (path + '?id=' + encodeURIComponent(id))
-      : (state.query.trim() ? path + '?q=' + encodeURIComponent(state.query.trim()) : path);
+      : (params.length ? path + '?' + params.join('&') : path);
     try {
       if (window.history && window.history.pushState) {
         window.history.pushState({ id: id || null }, '', url);
@@ -1188,6 +1225,7 @@
       e.preventDefault();
       state.tab = tabBtn.getAttribute('data-tab');
       state.showPast = false;
+      syncQueryUrl();
       renderList('');
       return;
     }
@@ -1200,7 +1238,7 @@
     }
   });
 
-  window.addEventListener('popstate', render);
+  window.addEventListener('popstate', function () { readUrlState(); render(); });
 
   /* ---------- boot ---------- */
 
