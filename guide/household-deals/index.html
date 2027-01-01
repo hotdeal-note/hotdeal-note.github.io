@@ -130,7 +130,7 @@ fetch('/deals.json', {cache:'no-store'}).then(r => {
     const details = parts.filter(v => v && v !== unit && !d.title.includes(v));
     add(card, 'small', [...details, d.shipping, d.affiliate_status === 'affiliate' ? '제휴' : ''].filter(Boolean).join(' · '));
     add(card, 'small', [d.updated_at && d.updated_at.slice(0, 10) + ' 기준', '쿠폰·최종 가격 확인 필요'].filter(Boolean).join(' · '));
-    link.textContent = '상품 상세 및 구매 조건 보기 →';
+    link.textContent = '상세·구매 조건 보기 →';
     link.setAttribute('aria-label', d.title + ' 상세 및 구매 조건 보기');
     card.append(link);
     items.append(card);
