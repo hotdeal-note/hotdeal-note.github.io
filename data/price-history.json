@@ -6604,5 +6604,59 @@
   "lowest_price": 44500,
   "last_price": 44500,
   "observations": 1
+ },
+ "etoland-9704253": {
+  "title": "일양약품 눈건강 루테인 지아잔틴 아스타잔틴 골드, 250mg, 60캡슐, 1박스",
+  "source": "etoland",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "lowest_price": 14900,
+  "last_price": 14900,
+  "observations": 1
+ },
+ "ppomppu-759947": {
+  "title": "호주산 냉장 소 찜갈비 100g",
+  "source": "ppomppu",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "lowest_price": 3000,
+  "last_price": 3000,
+  "observations": 1
+ },
+ "dealbada-573649": {
+  "title": "필립스 3000시리즈 에어프라이어 7.2L NA342/00",
+  "source": "dealbada",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "lowest_price": 157170,
+  "last_price": 157170,
+  "observations": 1
+ },
+ "eomisae-218489381": {
+  "title": "펩시콜라 제로슈거 라임 OR 제로카페인 210ml 60캔",
+  "source": "eomisae",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "lowest_price": 22870,
+  "last_price": 22870,
+  "observations": 1
+ },
+ "etoland-9704252": {
+  "title": "유한메디카 당케어 엔 탑 혈당&유산균, 350mg, 30캡슐, 12개",
+  "source": "etoland",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "lowest_price": 55860,
+  "last_price": 55860,
+  "observations": 1
+ },
+ "dealbada-573643": {
+  "title": "프로스핀 경락 디바이스",
+  "source": "dealbada",
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01",
+  "lowest_price": 299000,
+  "last_price": 299000,
+  "observations": 1
  }
 }
