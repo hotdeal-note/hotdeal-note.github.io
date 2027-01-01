@@ -336,7 +336,7 @@
   var app = document.getElementById('app');
   var state = { data: null, chart: null, showPast: false, query: '', tab: 'all', trendCache: {} };
   function isKkultem(d) {
-    return /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납/.test(d.category || '');
+    return d.kkultem_group === 'stockup' || /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납/.test(d.category || '');
   }
   function readUrlState() {
     try {

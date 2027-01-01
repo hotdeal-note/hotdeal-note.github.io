@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T20:40:00+09:00",
+  "updated_at": "2027-01-02T01:55:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,102 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "allstandard-tissue-3ply-30m-30roll-2pack",
+      "title": "올스탠다드 무형광 3겹 화장지 30m 30롤 2팩",
+      "mall": "11번가",
+      "category": "생활용품",
+      "price": 16830,
+      "unit_price": "10m당 93.5원 · 총 1,800m (60롤)",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-02T01:55:00+09:00",
+      "updated_at": "2027-01-02T01:55:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/5451161183",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/5451161183",
+      "source_note": "11번가 상품 페이지 직접 확인 · 2027-01-02 01:52",
+      "reasons": [
+        "15% 할인 모음가 16,830원 표기 (판매가 19,900원)",
+        "10m당 93.5원으로 화장지 가이드 비교 중 최저 단가",
+        "쿠폰 조건은 페이지에서 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 16830,
+          "note": "11번가 할인 모음가 확인"
+        }
+      ],
+      "image_url": ""
+    },
+    {
+      "id": "soom-black-tissue-3ply-30m-30roll-2pack",
+      "title": "숨 100% 천연펄프 소프트 블랙 3겹 화장지 30m 30롤 2팩",
+      "mall": "11번가",
+      "category": "생활용품",
+      "price": 17600,
+      "unit_price": "10m당 97.8원 · 총 1,800m (60롤)",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-02T01:55:00+09:00",
+      "updated_at": "2027-01-02T01:55:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/6379997227",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/6379997227",
+      "source_note": "11번가 상품 페이지 직접 확인 · 2027-01-02 01:52",
+      "reasons": [
+        "쇼킹딜가 19% 할인 모음가 17,600원 표기 (판매가 21,900원)",
+        "10m당 97.8원 · 100% 천연펄프",
+        "쿠폰 조건은 페이지에서 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 17600,
+          "note": "11번가 쇼킹딜 할인 모음가 확인"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/6379997227/B.jpg?100000000"
+    },
+    {
+      "id": "jalpulrineun-tissue-3ply-27m-30roll-2pack",
+      "title": "잘풀리는집 3겹 화장지 패밀리소프트 27m 30롤 2팩",
+      "mall": "11번가",
+      "category": "생활용품",
+      "price": 18900,
+      "unit_price": "10m당 116.7원 · 총 1,620m (60롤)",
+      "shipping": "무료배송 표기",
+      "score": 80,
+      "status": "active",
+      "published_at": "2027-01-02T01:55:00+09:00",
+      "updated_at": "2027-01-02T01:55:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/7923534333",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/7923534333",
+      "source_note": "11번가 상품 페이지 직접 확인 · 2027-01-02 01:52",
+      "reasons": [
+        "38% 할인 모음가 18,900원 표기 (판매가 30,900원)",
+        "10m당 116.7원 · 롤당 길이는 27m로 위 두 상품보다 짧아요",
+        "쿠폰 조건은 페이지에서 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 18900,
+          "note": "11번가 할인 모음가 확인"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/7923534333/B.jpg?140000000"
+    },
     {
       "id": "cold-jokbal-400g-3",
       "title": "냉장 순살족발 400g내외 x 3팩",
@@ -138,7 +234,8 @@
       ],
       "avg_30d": 7416,
       "avg_label": "가격추적 평균가",
-      "image_url": "https://eomisae.co.kr/files/attach/images/836685/017/368/218/245779481ab6c527c51cc171a3e0927c.jpg"
+      "image_url": "https://eomisae.co.kr/files/attach/images/836685/017/368/218/245779481ab6c527c51cc171a3e0927c.jpg",
+      "kkultem_group": "stockup"
     },
     {
       "id": "hbaf-caramel-cheese-popcorn-80g-4",
@@ -172,7 +269,8 @@
       ],
       "avg_30d": 5315,
       "avg_label": "가격추적 평균가",
-      "image_url": "https://eomisae.co.kr/files/attach/images/836685/051/337/218/d8c635582374945b080a8036042f6f1f.jpg"
+      "image_url": "https://eomisae.co.kr/files/attach/images/836685/051/337/218/d8c635582374945b080a8036042f6f1f.jpg",
+      "kkultem_group": "stockup"
     },
     {
       "id": "adidas-fullfinger-glove",
@@ -8837,7 +8935,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/d9a57912-dae9-4b42-be62-b55bbe95929e_Screenshot_20261231_.jpg"
+      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/d9a57912-dae9-4b42-be62-b55bbe95929e_Screenshot_20261231_.jpg",
+      "kkultem_group": "stockup"
     },
     {
       "id": "ilyang-lutein-astaxanthin-60",
@@ -8969,7 +9068,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://eomisae.co.kr/files/attach/images/138/680/190/218/fad7edb8ed0d71c1a52ceeded8037cb8.jpg"
+      "image_url": "https://eomisae.co.kr/files/attach/images/138/680/190/218/fad7edb8ed0d71c1a52ceeded8037cb8.jpg",
+      "kkultem_group": "stockup"
     },
     {
       "id": "lactofit-gold-140-plus-30",
