@@ -215,6 +215,9 @@
   .search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
   .search-clear { position: absolute; right: 7px; width: 28px; height: 28px; border: 0; border-radius: 50%; background: #e8ecf2; color: #566270; font-size: 13px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; font-family: inherit; }
   .search-clear[hidden] { display: none; }
+  .tabs { display: flex; gap: 8px; margin: 2px 0 14px; }
+  .tab { flex: 1; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 12px; background: #f6f8fb; color: #4e5968; font-size: 13.5px; font-weight: 800; font-family: inherit; cursor: pointer; }
+  .tab--on { background: var(--brand); border-color: var(--brand); color: #fff; }
   .search-meta { font-size: 12.5px; color: var(--muted); margin: 2px 2px 12px; }
   .search-meta b { color: var(--ink2); }
   .section-divider { display: flex; align-items: center; gap: 8px; margin: 22px 0 12px; font-size: 13px; font-weight: 800; color: #566270; letter-spacing: -.3px; }
@@ -256,7 +259,10 @@
   var FONT = '-apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif';
 
   var app = document.getElementById('app');
-  var state = { data: null, chart: null, showPast: false, query: '', trendCache: {} };
+  var state = { data: null, chart: null, showPast: false, query: '', tab: 'all', trendCache: {} };
+  function isKkultem(d) {
+    return /생활용품|주방용품|가전|디지털|가구|인테리어|욕실|청소|수납/.test(d.category || '');
+  }
   try { state.query = new URLSearchParams(window.location.search).get('q') || ''; } catch (e) { state.query = ''; }
 
   /* ---------- helpers ---------- */
@@ -577,11 +583,11 @@
         }
       }
     } else {
-      var shown = state.showPast ? past : active;
+      var shown = state.showPast ? past : (state.tab === 'kkultem' ? active.filter(isKkultem) : active);
       visible = shown;
       if (!shown.length) {
-        html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : '아직 등록된 딜이 없어요')
-          + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
+        html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : state.tab === 'kkultem' ? '지금은 꿀템 딜이 없어요' : '아직 등록된 딜이 없어요')
+          + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : state.tab === 'kkultem' ? '생활용품·살림템 딜이 올라오면 이곳에 모입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
       } else {
         html += '<ul class="list">' + shown.map(cardHtml).join('') + '</ul>';
       }
@@ -626,6 +632,10 @@
       + '<button type="button" id="search-clear" class="search-clear" aria-label="검색어 지우기"'
       + (state.query ? '' : ' hidden') + '>✕</button>'
       + '</div></div>';
+    html += '<div class="tabs" role="tablist">'
+      + '<button type="button" class="tab' + (state.tab === 'all' ? ' tab--on' : '') + '" data-tab="all">오늘의 핫딜 ' + active.length + '</button>'
+      + '<button type="button" class="tab' + (state.tab === 'kkultem' ? ' tab--on' : '') + '" data-tab="kkultem">꿀템 추천 ' + active.filter(isKkultem).length + '</button>'
+      + '</div>';
     html += '<div id="deal-results" aria-live="polite"></div>';
 
     app.innerHTML = html;
@@ -1169,6 +1179,15 @@
       e.preventDefault();
       state.query = '';
       syncQueryUrl();
+      renderList('');
+      return;
+    }
+
+    var tabBtn = t.closest('[data-tab]');
+    if (tabBtn) {
+      e.preventDefault();
+      state.tab = tabBtn.getAttribute('data-tab');
+      state.showPast = false;
       renderList('');
       return;
     }

@@ -9702,7 +9702,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T21:06:37+09:00",
    "source_checked_at": "2026-12-31 21:06",
@@ -9712,7 +9712,8 @@
     "views": 320,
     "posted": "13시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "sangju-gotgam-1kg"
   },
   {
    "id": "ppomppu-759892",
@@ -9781,7 +9782,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T21:06:37+09:00",
    "source_checked_at": "2026-12-31 21:06",
@@ -9791,7 +9792,8 @@
     "views": 1872,
     "posted": "12-30"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "vegibam-hobak-goguma-2kg"
   },
   {
    "id": "eomisae-218422096",
@@ -9938,7 +9940,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T05:07:52+09:00",
    "source_checked_at": "2027-01-01 05:07",
@@ -9948,7 +9950,8 @@
     "views": 195,
     "posted": "4시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "byeolmi-chon-kkakdugi-3kg"
   },
   {
    "id": "ppomppu-759927",
@@ -10094,7 +10097,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T05:07:52+09:00",
    "source_checked_at": "2027-01-01 05:07",
@@ -10104,7 +10107,8 @@
     "views": 172,
     "posted": "4시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "nutsgreen-dark-choco-72-gift"
   },
   {
    "id": "ppomppu-759930",
@@ -10251,7 +10255,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T10:34:53+09:00",
    "source_checked_at": "2027-01-01 10:34",
@@ -10261,7 +10265,8 @@
     "views": 1985,
     "posted": "12-31"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "philips-airfryer-3000-na342"
   },
   {
    "id": "eomisae-218489381",
