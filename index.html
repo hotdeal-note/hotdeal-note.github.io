@@ -20,7 +20,11 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="핫딜노트">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://hotdeal-note.github.io/share/home.png">
+<meta property="og:image:alt" content="오늘의 핫딜 어제는 얼마였을까?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hotdeal-note.github.io/share/home.png">
+<meta name="twitter:image:alt" content="오늘의 핫딜 어제는 얼마였을까?">
 <meta name="twitter:title" content="오늘의 핫딜·꿀템 추천 | 가격 비교·시세 - 핫딜노트">
 <meta name="twitter:description" content="쿠팡·네이버쇼핑·토스쇼핑·G마켓 등의 핫딜과 생활용품 꿀템을 찾아보세요. 확인한 상품 가격, 단위 가격, 지난 핫딜 시세를 비교해 구매에 참고할 수 있습니다.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"핫딜노트","alternateName":"Hotdeal Note","url":"https://hotdeal-note.github.io/","inLanguage":"ko"}</script>
@@ -500,7 +504,13 @@
     var ogImage = document.head.querySelector('meta[property="og:image"]');
     if (image && (/^https?:\/\//i.test(image) || /^\/?downloads\//.test(image))) {
       setMeta('og:image', new URL(image, SEO_BASE + '/').href, true);
-    } else if (ogImage) ogImage.remove();
+     } else {
+      setMeta('og:image', 'https://hotdeal-note.github.io/share/home.png', true);
+    }
+    setMeta('twitter:image', ogImage.content, false);
+    var imageAlt = ogImage.content === 'https://hotdeal-note.github.io/share/home.png' ? '오늘의 핫딜 어제는 얼마였을까?' : deal.title;
+    setMeta('og:image:alt', imageAlt, true);
+    setMeta('twitter:image:alt', imageAlt, false);
   }
 
   function findByParam(id) {

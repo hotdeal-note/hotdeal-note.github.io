@@ -23,7 +23,11 @@
 <meta property="og:title" content="생수 1L당 가격 계산기와 식품 단가 비교 | 핫딜노트">
 <meta property="og:description" content="배송비 포함 금액과 한 병 용량, 병 수로 생수 1L당 가격을 계산하고 식품 100g당 가격 비교 방법을 확인하세요.">
 <meta property="og:url" content="https://hotdeal-note.github.io/guide/food-deals/">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://hotdeal-note.github.io/share/food-deals.png">
+<meta property="og:image:alt" content="생수 한 병, 얼마면 저렴할까?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hotdeal-note.github.io/share/food-deals.png">
+<meta name="twitter:image:alt" content="생수 한 병, 얼마면 저렴할까?">
 <meta name="twitter:title" content="생수 1L당 가격 계산기와 식품 단가 비교 | 핫딜노트">
 <meta name="twitter:description" content="배송비 포함 금액과 한 병 용량, 병 수로 생수 1L당 가격을 계산하고 식품 100g당 가격 비교 방법을 확인하세요.">
 <style>
@@ -31,12 +35,22 @@
 #calc{display:grid;gap:10px}#calc label{display:flex;justify-content:space-between;align-items:center}
 #calc input{width:42%;padding:10px;font-size:16px;border:1px solid #8993ad;border-radius:8px}
 #calc output{font-weight:bold;color:#312e81}
+
+#offers{display:grid;gap:14px}
+.offer{padding:16px;border:1px solid #dce1ec;border-radius:16px;word-break:keep-all;overflow-wrap:anywhere}
+.offer h3{font-size:17px;line-height:1.45;margin:0;color:#192235}
+.offer .numbers{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;margin:8px 0}
+.offer strong{font-size:23px;letter-spacing:-.7px}
+.offer b{color:#4134ae;font-size:16px}
+.offer small{display:block;color:#505d70;font-size:13px;line-height:1.6}
+.offer a{display:block;text-decoration:none;text-align:center;background:#4338ad;color:white;border-radius:10px;font-size:15px;font-weight:700;padding:10px;margin-top:12px;min-height:44px}
+.offer a:hover{background:#30258c}
 </style>
 </head>
 <body>
 <header><a href="/">핫딜노트</a><nav aria-label="핫딜 목록"><a href="/">오늘의 핫딜</a><a href="/?tab=kkultem">꿀템 추천</a><a href="/?past=1">지난 핫딜</a></nav></header>
 <main><article>
-<h1>생수 1L당 가격 계산기와 식품 단가 비교</h1>
+<h1>생수 가격 비교</h1>
 <section aria-labelledby="current">
 <h2 id="current">생수 진행 상품</h2>
 <div id="offers" aria-live="polite">진행 상품은 오늘의 핫딜에서 확인하세요.</div>
@@ -91,8 +105,28 @@ fetch('/deals.json', {cache:'no-store'}).then(r => {
     if (!(price > 0 && Number.isFinite(price))) continue;
     const link = document.createElement('a');
     link.href = '/?id=' + encodeURIComponent(d.id);
-    link.textContent = [d.title,price.toLocaleString('ko-KR')+'원',d.unit_price,d.shipping,(d.updated_at||'').slice(0,10),d.affiliate_status==='affiliate'?'제휴':'', '조건 확인'].filter(Boolean).join(' · ');
-    items.append(link, document.createElement('br'));
+    const card = document.createElement('div');
+    card.className = 'offer';
+    const add = (parent, tag, value) => {
+      const el = document.createElement(tag);
+      el.textContent = value;
+      parent.append(el);
+      return el;
+    };
+    add(card, 'h3', d.title);
+    const numbers = add(card, 'div', '');
+    numbers.className = 'numbers';
+    add(numbers, 'strong', price.toLocaleString('ko-KR') + '원');
+    const parts = String(d.unit_price || '').split(' · ');
+    const unit = parts.find(part => part.includes('당'));
+    if (unit) add(numbers, 'b', unit);
+    const details = parts.filter(v => v && v !== unit && !d.title.includes(v));
+    add(card, 'small', [...details, d.shipping, d.affiliate_status === 'affiliate' ? '제휴' : ''].filter(Boolean).join(' · '));
+    add(card, 'small', [d.updated_at && d.updated_at.slice(0, 10) + ' 기준', '쿠폰·최종 가격 확인 필요'].filter(Boolean).join(' · '));
+    link.textContent = '상품 상세 및 구매 조건 보기 →';
+    link.setAttribute('aria-label', d.title + ' 상세 및 구매 조건 보기');
+    card.append(link);
+    items.append(card);
   }
   offers.replaceChildren(items.childElementCount ? items : '현재 확인된 생수 딜이 없습니다. 아래 계산기로 다른 판매처의 가격을 비교해 보세요.');
 }).catch(() => { offers.textContent = '진행 상품을 불러오지 못했습니다.'; });
