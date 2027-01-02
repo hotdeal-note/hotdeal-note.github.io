@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T01:55:00+09:00",
+  "updated_at": "2027-01-02T11:55:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,40 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "dealraide-ilui-shower-towel",
+      "title": "딜라이드일루이 샤워타월",
+      "mall": "카카오쇼핑",
+      "category": "생활용품",
+      "price": 15700,
+      "unit_price": "샤워타월 1개 · 15,700원",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2027-01-02T11:55:00+09:00",
+      "updated_at": "2027-01-02T11:55:00+09:00",
+      "affiliate_url": "https://store.kakao.com/hoodist/products/828843841",
+      "affiliate_label": "카카오쇼핑에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573657&page=1",
+      "source_note": "딜바다 기준 · 2027-01-02 수집 가격 대조",
+      "reasons": [
+        "카카오 판매 · 조회 2,171회",
+        "무료배송 표기 · 15,700원",
+        "구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 15700,
+          "note": "발행"
+        }
+      ],
+      "image_url": "http://cdn.dealbada.com/data/editor/2701/4b36036f18f68300ac22749d4a000d90_1798791331_4172.jpg",
+      "primary_tab": "kkultem",
+      "recommend_reason": "샤워할 때 등까지 시원하게 닦고 싶은 사람한테 매일 쓰는 욕실템이야"
+    },
     {
       "id": "allstandard-tissue-3ply-30m-30roll-2pack",
       "title": "올스탠다드 무형광 3겹 화장지 30m 30롤 2팩",
@@ -38,7 +72,9 @@
           "note": "11번가 할인 모음가 확인"
         }
       ],
-      "image_url": ""
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "화장지는 떨어지면 바로 불편해서, 10m당 단가 보고 쟁여두기 좋은 생필품이야"
     },
     {
       "id": "soom-black-tissue-3ply-30m-30roll-2pack",
@@ -70,7 +106,9 @@
           "note": "11번가 쇼킹딜 할인 모음가 확인"
         }
       ],
-      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/6379997227/B.jpg?100000000"
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/6379997227/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "천연펄프 3겹에 10m당 단가가 낮아 집에 쌓아두기 좋은 화장지야"
     },
     {
       "id": "jalpulrineun-tissue-3ply-27m-30roll-2pack",
@@ -102,7 +140,9 @@
           "note": "11번가 할인 모음가 확인"
         }
       ],
-      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/7923534333/B.jpg?140000000"
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/7923534333/B.jpg?140000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "27m 60롤 구성이라 롤당 가격으로 비교해 쟁이기 좋은 화장지야"
     },
     {
       "id": "cold-jokbal-400g-3",
@@ -134,7 +174,8 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/b9516663-06a3-4d0a-b7fb-60d80a9fc3e9_Screenshot_20261231_.jpg"
+      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/b9516663-06a3-4d0a-b7fb-60d80a9fc3e9_Screenshot_20261231_.jpg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "refresh-maekbanseok-squid-1kg",
@@ -200,7 +241,8 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "image_url": "https://cdn.dealbada.com/data/editor/2612/ceafa4068e6327e9bc502de2c0c51438_1798592866_8163.jpg"
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/ceafa4068e6327e9bc502de2c0c51438_1798592866_8163.jpg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "chungjungone-jjajang-powder-80g-4",
@@ -235,7 +277,9 @@
       "avg_30d": 7416,
       "avg_label": "가격추적 평균가",
       "image_url": "https://eomisae.co.kr/files/attach/images/836685/017/368/218/245779481ab6c527c51cc171a3e0927c.jpg",
-      "kkultem_group": "stockup"
+      "kkultem_group": "stockup",
+      "primary_tab": "kkultem",
+      "recommend_reason": "짜장 먹고 싶을 때 분말만 있으면 바로 만들 수 있어 찬장에 두기 좋아"
     },
     {
       "id": "hbaf-caramel-cheese-popcorn-80g-4",
@@ -270,7 +314,9 @@
       "avg_30d": 5315,
       "avg_label": "가격추적 평균가",
       "image_url": "https://eomisae.co.kr/files/attach/images/836685/051/337/218/d8c635582374945b080a8036042f6f1f.jpg",
-      "kkultem_group": "stockup"
+      "kkultem_group": "stockup",
+      "primary_tab": "kkultem",
+      "recommend_reason": "영화 볼 때나 간식 땡길 때 한 봉씩 꺼내기 좋은 팝콘이야"
     },
     {
       "id": "adidas-fullfinger-glove",
@@ -302,7 +348,9 @@
           "note": "커뮤니티 핫딜가"
         }
       ],
-      "image_url": "https://cdn.dealbada.com/data/editor/2612/ce853979ff30f04b1beaabf74621a3ad_1798603225_4546.jpeg"
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/ce853979ff30f04b1beaabf74621a3ad_1798603225_4546.jpeg",
+      "primary_tab": "kkultem",
+      "recommend_reason": "겨울 러닝·산책 때 손 시린 사람한테 바로 쓰는 방한 장갑이야"
     },
     {
       "id": "beksul-hotteok-mix-400g-2",
@@ -8778,7 +8826,9 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://cdn.dealbada.com/data/editor/2612/c567ae546b3b1d82d66e4a78792807e6_1798697912_0632.jpeg"
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/c567ae546b3b1d82d66e4a78792807e6_1798697912_0632.jpeg",
+      "primary_tab": "kkultem",
+      "recommend_reason": "7.2L 대용량이라 가족용 냉동식품 한 번에 돌리기 좋은 에어프라이어야"
     },
     {
       "id": "sangju-gotgam-1kg",
@@ -8809,7 +8859,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/158dc813-4709-4ee8-87cd-93201929ba40_Screenshot_20261231_.jpg"
+      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/158dc813-4709-4ee8-87cd-93201929ba40_Screenshot_20261231_.jpg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "byeolmi-chon-kkakdugi-3kg",
@@ -8840,7 +8891,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/taca/ai/ZjQyNmFj/QU9GM1ljdW5QVm5xdDJNdWt6eU5RSTNVWkhTMkRkdnpkZitvNDNKNVFEWmI.png"
+      "image_url": "https://shopping.toss.im/live/taca/ai/ZjQyNmFj/QU9GM1ljdW5QVm5xdDJNdWt6eU5RSTNVWkhTMkRkdnpkZitvNDNKNVFEWmI.png",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "nutsgreen-dark-choco-72-gift",
@@ -8871,7 +8923,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/temp/2026-09-30/bb940b8f-c9f1-4b03-81c7-1fd8d86d574a.jpeg"
+      "image_url": "https://shopping.toss.im/live/temp/2026-09-30/bb940b8f-c9f1-4b03-81c7-1fd8d86d574a.jpeg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "vegibam-hobak-goguma-2kg",
@@ -8902,7 +8955,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://cdn.dealbada.com/data/editor/2612/0e4115db74f9c23c7c72e8b51f5aa861_1798635493_1299.jpeg"
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/0e4115db74f9c23c7c72e8b51f5aa861_1798635493_1299.jpeg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "baeksansu-2l-12",
@@ -8936,7 +8990,9 @@
         }
       ],
       "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/d9a57912-dae9-4b42-be62-b55bbe95929e_Screenshot_20261231_.jpg",
-      "kkultem_group": "stockup"
+      "kkultem_group": "stockup",
+      "primary_tab": "kkultem",
+      "recommend_reason": "생수는 떨어지기 전에 2L 12병으로 쟁여두면 배송 걱정 없이 마실 수 있어"
     },
     {
       "id": "ilyang-lutein-astaxanthin-60",
@@ -8969,7 +9025,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/temp/2026-12-22/5c1fa3bb-ead8-4740-a60e-e24064ac7ade.jpeg"
+      "image_url": "https://shopping.toss.im/live/temp/2026-12-22/5c1fa3bb-ead8-4740-a60e-e24064ac7ade.jpeg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "yuhan-dangcare-ntop-30x12",
@@ -9002,7 +9059,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://shopping.toss.im/live/taca/ai/MjZkOWQ4/V0piekJ1UVJiUkVQS2NUdXpHdVIwc1laR3o3bHM3VGh3NVJ0c1dPVWxrND0.png"
+      "image_url": "https://shopping.toss.im/live/taca/ai/MjZkOWQ4/V0piekJ1UVJiUkVQS2NUdXpHdVIwc1laR3o3bHM3VGh3NVJ0c1dPVWxrND0.png",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "bornier-wholegrain-mustard-210g-2",
@@ -9035,7 +9093,8 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://eomisae.co.kr/files/attach/images/836685/217/465/218/d0bc4b64de752356293fe2cae31182ee.jpg"
+      "image_url": "https://eomisae.co.kr/files/attach/images/836685/217/465/218/d0bc4b64de752356293fe2cae31182ee.jpg",
+      "primary_tab": "hotdeal"
     },
     {
       "id": "couque-choco-cake-121g-2",
@@ -9069,7 +9128,9 @@
         }
       ],
       "image_url": "https://eomisae.co.kr/files/attach/images/138/680/190/218/fad7edb8ed0d71c1a52ceeded8037cb8.jpg",
-      "kkultem_group": "stockup"
+      "kkultem_group": "stockup",
+      "primary_tab": "kkultem",
+      "recommend_reason": "커피랑 같이 먹기 좋은 초코케이크라 간식 서랍에 넣어두기 좋아"
     },
     {
       "id": "lactofit-gold-140-plus-30",
@@ -9102,7 +9163,8 @@
         }
       ],
       "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2027/0101/d3b4f9c1-2e8d-46ff-81a6-0eacbf74ff9f_2027-01-01092122.png",
-      "avg_30d": 26900
+      "avg_30d": 26900,
+      "primary_tab": "hotdeal"
     },
     {
       "id": "ds-wireless-arcade-game-64g",
@@ -9134,7 +9196,9 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2027/0101/6d57baa8-422b-42fc-b881-fd3e4bed7647_3ca03ee08fad458f588b.jpg"
+      "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2027/0101/6d57baa8-422b-42fc-b881-fd3e4bed7647_3ca03ee08fad458f588b.jpg",
+      "primary_tab": "kkultem",
+      "recommend_reason": "HDMI로 TV에 연결해 옛날 게임 바로 할 수 있어 집콕용으로 좋아"
     },
     {
       "id": "maniker-cajun-chicken-tender-1kg-2",
@@ -9167,7 +9231,8 @@
         }
       ],
       "image_url": "",
-      "avg_30d": 19610
+      "avg_30d": 19610,
+      "primary_tab": "hotdeal"
     },
     {
       "id": "busa-apple-5kg",
@@ -9200,7 +9265,8 @@
         }
       ],
       "image_url": "http://cdn.dealbada.com/data/editor/2612/33ca9d0ce94d05f059b3c08c9cd307aa_1798680983_4869.png",
-      "avg_30d": 9990
+      "avg_30d": 9990,
+      "primary_tab": "hotdeal"
     },
     {
       "id": "soopsoop-low-sugar-rice-soup-15",
