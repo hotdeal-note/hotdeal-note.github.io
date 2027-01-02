@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-03T00:18:00+09:00",
+ "updated_at": "2027-01-03T00:41:00+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -12556,6 +12556,47 @@
    },
    "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
    "hold_reason": "2027-01-03 00:18 VM 탐지기 queue 검수: 뽐뿌 원글 403으로 구매 링크 추출 불가(11번가 표기·추천 3건·조회 1,122). 가격 26,460원·바나나/딸기 옵션 구성·재고·무료배송·제휴 링크 미검증, 11번가는 링크프라이스 승인 대기라 제휴 변환 불가 후순위. 미검증 발행 금지로 보류"
+  },
+  {
+   "id": "eomisae-218710425",
+   "source": "eomisae",
+   "source_name": "어미새",
+   "category": "커뮤니티",
+   "title": "진라면 매운맛 컵 65g, 12개",
+   "product_url": "https://eomisae.co.kr/rt/218710425",
+   "image_url": "",
+   "price": 8080,
+   "effective_price": 8080,
+   "list_price": null,
+   "price_note": "커뮤니티 제목 표기 가격",
+   "market_low": null,
+   "market_low_mall": "",
+   "market_low_title": "",
+   "market_low_link": "",
+   "market_source": "",
+   "market_ref": "",
+   "history_lowest": 8080,
+   "is_new_low": false,
+   "score": null,
+   "reasons": [
+    "어미새 신규 글",
+    "진매소컵 싸네요"
+   ],
+   "deadline": "",
+   "sold_rate": null,
+   "status": "pending",
+   "needs_pickle_review": true,
+   "collected_at": "2027-01-03T00:40:51+09:00",
+   "source_checked_at": "2027-01-03 00:40",
+   "community": {
+    "recommendations": 0,
+    "comments": 0,
+    "views": null,
+    "posted": "Sun, 03 Jan 2027 00:36:38 +0900"
+   },
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "first_seen_epoch": 1798904448,
+   "hold_reason": "2027-01-03 00:41 VM 탐지기 queue 검수: 어미새 원글 구매 링크가 링크프라이스 경유 쿠팡 타인 제휴 링크(link.coupang.com)라 2027-01-02 규칙대로 직링크 추출 없이 배제. 순수 상품 직링크가 없어 가격 8,080원·재고·옵션·배송비·제휴 링크 미검증이므로 발행 보류"
   }
  ]
 }
