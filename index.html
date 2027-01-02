@@ -296,6 +296,26 @@
   .fallback-intro { background: #fff; border-radius: var(--radius); padding: 16px; margin: 12px 0; }
   .fallback-intro h2 { margin: 0 0 7px; font-size: 16px; }
   .meta { flex-wrap: wrap; }
+
+  .picks {color:#183b38;overflow-wrap:anywhere}
+  .picks nav {display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}
+  .picks nav a,.pick-guide {color:#11685b;background:#ecf8f4;border-radius:18px;padding:9px 12px;font-size:13px;font-weight:700;display:inline-block}
+  .picks section {scroll-margin-top:150px;margin:24px 0}
+  .picks h2 {font-size:19px;margin:0 0 12px}
+  .pick-grid {display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr))}
+  .pick {display:grid;grid-template-columns:30% 1fr;align-items:start;gap:14px;padding:16px;background:white;border:1px solid #dbe7e4;border-radius:18px;color:inherit}
+  .pick:hover,.pick:focus-visible {border-color:#0c8977}
+  .pick img,.pick-art {width:100%;aspect-ratio:1;object-fit:contain;border-radius:12px;background:white}
+  .pick-art {display:grid;place-items:center;font-size:30px;color:#217468}
+  .pick strong,.pick small,.pick b,.pick span {display:block}
+  .pick strong {font-size:17px;line-height:1.45;letter-spacing:-.04em}
+  .pick span {font-size:14px;margin:8px 0}
+  .pick small {font-size:12px;color:#526663;line-height:1.6}
+  .pick b {margin:10px 0 3px;font-size:16px}
+  .pick .pick-action {color:#086e5c;font-weight:700;margin-bottom:0}
+  .picks .spot {padding:16px;background:#133f39;border-radius:22px;color:white}
+  .spot .pick {background:#effaf3;color:#143b35}
+  .pick-guide {margin-top:10px}
 </style>
 </head>
 <body>
@@ -696,6 +716,65 @@
 
   /* ---------- list ---------- */
 
+
+  function pickInfo(d) {
+    var title = d.title || '';
+    var rules = [
+      [/화장지|두루마리/, '욕실 채우기', '롤 길이가 다를 땐 10m당 가격으로 비교해요'],
+      [/생수|백산수|삼다수/, '마실 물 준비', '한 번에 들여놓을 물의 양을 비교해 보세요'],
+      [/에어프라이어/, '주방에서', '여러 인분을 한 번에 조리할 때 용량을 확인해요'],
+      [/풀핑거.*러닝장갑/, '외출 준비', '쌀쌀한 아침 러닝에 손끝까지 감싸는 장갑'],
+      [/HDMI.*레트로 게임기/, '집에서 즐기기', 'TV에 연결해 즐기는 레트로 게임'],
+      [/팝콘|케이크|과자/, '간식 시간', '영화 볼 때 곁들이는 간식'],
+      [/짜장 분말/, '주방에서', '바쁜 날 밥에 곁들일 짜장 소스 만들기']
+    ];
+    var rule = rules.find(function (r) { return r[0].test(title); });
+    return [rule ? rule[1] : d.category || '생활 속 발견',
+      d.recommend_reason || (rule ? rule[2] : d.unit_price || title)];
+  }
+
+  function pickCard(d) {
+    var price = dealPrice(d);
+    var reason = pickInfo(d)[1];
+    var date = (d.updated_at || d.published_at || '').slice(0,10);
+    return '<a class="pick" href="?tab=kkultem&amp;id=' + encodeURIComponent(d.id) + '" data-deal="' + esc(d.id) + '">'
+      + (d.image_url ? '<img src="' + esc(d.image_url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="pick-art">' + esc(d.title.charAt(0)) + '</div>')
+      + '<div><strong>' + esc(reason) + '</strong>'
+      + (reason === d.title ? '' : '<span>' + esc(d.title) + '</span>')
+      + '<b>' + (price === null ? '가격 확인 필요' : comma(price) + '원') + '</b>'
+      + (d.unit_price && reason !== d.unit_price ? '<small>' + esc(d.unit_price) + '</small>' : '')
+      + '<small>' + esc([d.mall,d.shipping,date && date + ' 기준'].filter(Boolean).join(' · ')) + '</small>'
+      + '<span class="pick-action">상품 정보·구매 →</span></div></a>';
+  }
+
+  function picksHtml(items) {
+    var featured = items.filter(function (d) { return d.recommend_reason; }).slice(0,2);
+    if (!featured.length) featured = items.slice(0,1);
+    var groups = new Map();
+    items.forEach(function (d) {
+      if (featured.includes(d)) return;
+      var name = pickInfo(d)[0];
+      if (!groups.has(name)) groups.set(name, []);
+      groups.get(name).push(d);
+    });
+    function section(name, list, id) {
+      return '<section ' + (id ? 'id="' + id + '"' : 'class="spot"') + '><h2>' + esc(name)
+        + '</h2><div class="pick-grid">' + list.map(pickCard).join('') + '</div></section>';
+    }
+    var html = section('지금 발견할 만한 꿀템', featured, '');
+    var links = '', body = '';
+    groups.forEach(function (list, name) {
+      var id = 'pick-' + items.indexOf(list[0]);
+      links += '<a href="#' + id + '">' + esc(name) + ' ↓</a>';
+      body += section(name, list, id);
+    });
+    if (items.some(function(d){return /화장지|두루마리/.test(d.title);}))
+      html += '<a class="pick-guide" href="/guide/household-deals/#calc">화장지 10m당 가격 계산하기 ↗</a> ';
+    if (items.some(function(d){return /생수|백산수|삼다수/.test(d.title);}))
+      html += '<a class="pick-guide" href="/guide/food-deals/#calc">생수 1L당 가격 계산하기 ↗</a>';
+    return '<div class="picks">' + html + (links ? '<nav aria-label="용도별 추천">' + links + '</nav>' : '') + body + '</div>';
+  }
+
   function cardHtml(deal) {
     var price = dealPrice(deal);
     var ended = !isActive(deal);
@@ -782,7 +861,7 @@
         html += '<div class="state"><b>' + (state.showPast ? '지난 딜이 없어요' : state.tab === 'kkultem' ? '지금은 꿀템 딜이 없어요' : '아직 등록된 딜이 없어요')
           + '</b>' + (state.showPast ? '종료된 딜이 이곳에 쌓입니다.' : state.tab === 'kkultem' ? '생활용품·식품 꿀템 딜이 올라오면 이곳에 모입니다.' : '오늘의 핫딜을 찾는 대로 이곳에 올라옵니다.') + '</div>';
       } else {
-        html += '<ul class="list">' + shown.map(cardHtml).join('') + '</ul>';
+        html += !state.showPast && state.tab === 'kkultem' ? picksHtml(shown) : '<ul class="list">' + shown.map(cardHtml).join('') + '</ul>';
       }
       if (past.length) {
         html += '<a class="past-toggle" href="' + (state.showPast ? (state.tab === 'kkultem' ? '/?tab=kkultem' : '/') : '/?past=1') + '" data-past-toggle>'
@@ -812,7 +891,7 @@
     html += '<div class="top__row"><h1 class="top__title">' + (state.showPast ? '지난 핫딜 가격 기록' : state.tab === 'kkultem' ? '핫딜노트 · 꿀템 추천' : '핫딜노트 · 오늘의 핫딜') + '</h1></div>';
     html += '<p class="top__sub">' + (latest ? dots(latest) + ' 기준 · ' : '')
       + '전체 진행 상품 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
-    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '생활용품·가전과 자주 사는 묶음 상품을 추천 점수순으로 모았습니다.' : '최근 등록한 핫딜부터 가격과 할인 조건을 확인하세요.') + '</p>';
+    html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '오늘은 뭐가 필요하세요? 쓰임새별로 골라보세요.' : '최근 등록한 핫딜부터 가격과 할인 조건을 확인하세요.') + '</p>';
     html += '</header>';
 
     if (notice) html += '<p class="notice">' + esc(notice) + '</p>';
