@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T23:23:34+09:00",
+ "updated_at": "2027-01-03T00:18:00+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -12237,7 +12237,8 @@
     "views": 3021,
     "posted": "Sat, 02 Jan 2027 11:54:48 GMT"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "hold_reason": "2027-01-02 23:37 VM 탐지기 queue 검수: 뽐뿌 원글 403으로 구매 링크 추출 불가(CJ온스타일 표기·추천 3건, 제휴 변환 불가 몰이라 후순위). 숙박 날짜·옵션·재고·취소 조건 미검증이라 발행 보류"
   },
   {
    "id": "dealbada-573655",
@@ -12394,6 +12395,167 @@
     "posted": "23시간전"
    },
    "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+  },
+  {
+   "id": "ppomppu-760168",
+   "source": "ppomppu",
+   "source_name": "뽐뿌 게시판",
+   "category": "커뮤니티",
+   "title": "G마켓] 남성 스케쳐스 슬립인스 아치핏 슬립온",
+   "product_url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760168",
+   "image_url": "",
+   "price": 86070,
+   "effective_price": 86070,
+   "list_price": null,
+   "price_note": "커뮤니티 제목 표기 가격 (무료배송 표기)",
+   "market_low": null,
+   "market_low_mall": "",
+   "market_low_title": "",
+   "market_low_link": "",
+   "market_source": "",
+   "market_ref": "",
+   "history_lowest": 86070,
+   "is_new_low": false,
+   "score": null,
+   "reasons": [
+    "뽐뿌 게시판 커뮤니티 추천 5건",
+    "무료배송 표기 · 86,070원",
+    "슬립인스 아치핏 조합 9만정도면 필구라고 봐서 1일 걸을 일 많아 급하게 구매했는데 생각보다 엄청 편하네요가격은 6천원 더 내림 ㅠ 전 92,020원 구매했네요디자인은 호..."
+   ],
+   "deadline": "",
+   "sold_rate": null,
+   "status": "pending",
+   "needs_pickle_review": true,
+   "collected_at": "2027-01-02T23:35:46+09:00",
+   "source_checked_at": "2027-01-02 23:35",
+   "community": {
+    "recommendations": 5,
+    "comments": 0,
+    "views": 1381,
+    "posted": "Sat, 02 Jan 2027 14:08:01 GMT"
+   },
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "hold_reason": "2027-01-02 23:37 VM 탐지기 queue 검수: 뽐뿌 원글 403으로 구매 링크 추출 불가(G마켓 표기·추천 5건). 가격 86,070원·사이즈 옵션·재고·배송비·제휴 링크 미검증이라 발행 보류"
+  },
+  {
+   "id": "eomisae-218702272",
+   "source": "eomisae",
+   "source_name": "어미새",
+   "category": "커뮤니티",
+   "title": "오리온 초코파이 48P",
+   "product_url": "https://eomisae.co.kr/rt/218702272",
+   "image_url": "",
+   "price": 12900,
+   "effective_price": 12900,
+   "list_price": null,
+   "price_note": "커뮤니티 제목 표기 가격",
+   "market_low": null,
+   "market_low_mall": "",
+   "market_low_title": "",
+   "market_low_link": "",
+   "market_source": "",
+   "market_ref": "",
+   "history_lowest": 12900,
+   "is_new_low": false,
+   "score": null,
+   "reasons": [
+    "어미새 신규 글"
+   ],
+   "deadline": "",
+   "sold_rate": null,
+   "status": "published",
+   "needs_pickle_review": true,
+   "collected_at": "2027-01-02T23:35:46+09:00",
+   "source_checked_at": "2027-01-02 23:35",
+   "community": {
+    "recommendations": 0,
+    "comments": 0,
+    "views": null,
+    "posted": "Sat, 02 Jan 2027 23:24:17 +0900"
+   },
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "orion-chocopie-48p-1872g"
+  },
+  {
+   "id": "eomisae-218702675",
+   "source": "eomisae",
+   "source_name": "어미새",
+   "category": "커뮤니티",
+   "title": "국내산 전라도 파김치 2kg",
+   "product_url": "https://eomisae.co.kr/rt/218702675",
+   "image_url": "",
+   "price": 11020,
+   "effective_price": 11020,
+   "list_price": null,
+   "price_note": "커뮤니티 제목 표기 가격",
+   "market_low": null,
+   "market_low_mall": "",
+   "market_low_title": "",
+   "market_low_link": "",
+   "market_source": "",
+   "market_ref": "",
+   "history_lowest": 11020,
+   "is_new_low": false,
+   "score": null,
+   "reasons": [
+    "어미새 신규 글",
+    "재료 모두 국산입니다. 전에 행사가에 먹었는데 괜찮았어서 같은가격에 또 구매하면서 올려봅니다."
+   ],
+   "deadline": "",
+   "sold_rate": null,
+   "status": "pending",
+   "needs_pickle_review": true,
+   "collected_at": "2027-01-02T23:35:46+09:00",
+   "source_checked_at": "2027-01-02 23:35",
+   "community": {
+    "recommendations": 0,
+    "comments": 0,
+    "views": null,
+    "posted": "Sat, 02 Jan 2027 23:28:27 +0900"
+   },
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "hold_reason": "2027-01-02 23:37 VM 탐지기 queue 검수: 어미새 원글에서 G마켓 순수 직링크(goodscode=4742482277) 확인, 타인 링크프라이스 링크는 배제. 다만 상품페이지 크롤이 2026-12-30 기준 12,160원 쿠폰가라 큐 가격 11,020원(중복쿠폰 조건 추정)을 현재가로 확정 못 함. 재고·쿠폰 조건 재확인 전 발행 보류"
+  },
+  {
+   "id": "ppomppu-760167",
+   "source": "ppomppu",
+   "source_name": "뽐뿌 게시판",
+   "category": "커뮤니티",
+   "title": "빙그레 바나나맛/딸기맛 우유 120ml 48팩",
+   "product_url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760167",
+   "image_url": "",
+   "price": 26460,
+   "effective_price": 26460,
+   "list_price": null,
+   "price_note": "커뮤니티 제목 표기 가격 (무료배송 표기)",
+   "market_low": null,
+   "market_low_mall": "",
+   "market_low_title": "",
+   "market_low_link": "",
+   "market_source": "",
+   "market_ref": "",
+   "history_lowest": 26460,
+   "is_new_low": false,
+   "score": null,
+   "reasons": [
+    "11번가 판매 · 커뮤니티 추천 3건",
+    "무료배송 표기 · 26,460원",
+    "바나나 24 + 딸기 24로 반반 담을 수있습니다작은 팩입니다"
+   ],
+   "deadline": "",
+   "sold_rate": null,
+   "status": "pending",
+   "needs_pickle_review": true,
+   "collected_at": "2027-01-03T00:15:46+09:00",
+   "source_checked_at": "2027-01-03 00:15",
+   "community": {
+    "recommendations": 3,
+    "comments": 0,
+    "views": 1122,
+    "posted": "Sat, 02 Jan 2027 14:00:25 GMT"
+   },
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "hold_reason": "2027-01-03 00:18 VM 탐지기 queue 검수: 뽐뿌 원글 403으로 구매 링크 추출 불가(11번가 표기·추천 3건·조회 1,122). 가격 26,460원·바나나/딸기 옵션 구성·재고·무료배송·제휴 링크 미검증, 11번가는 링크프라이스 승인 대기라 제휴 변환 불가 후순위. 미검증 발행 금지로 보류"
   }
  ]
 }

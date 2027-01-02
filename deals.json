@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T21:12:07+09:00",
+  "updated_at": "2027-01-03T00:20:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -809,7 +809,7 @@
       "unit_price": "1개 21,230원 · 쿠폰 적용가 표기",
       "shipping": "무료배송 표기",
       "score": 78,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T20:40:00+09:00",
       "updated_at": "2026-12-31T20:40:00+09:00",
       "affiliate_url": "https://brand.naver.com/adidasfitness/products/12972725785",
@@ -832,7 +832,9 @@
       ],
       "image_url": "https://cdn.dealbada.com/data/editor/2612/ce853979ff30f04b1beaabf74621a3ad_1798603225_4546.jpeg",
       "primary_tab": "kkultem",
-      "recommend_reason": "겨울 러닝·산책 때 손 시린 사람한테 바로 쓰는 방한 장갑이야"
+      "recommend_reason": "겨울 러닝·산책 때 손 시린 사람한테 바로 쓰는 방한 장갑이야",
+      "ended_at": "2027-01-03T00:20:00+09:00",
+      "end_reason": "활성 상한(40건) 유지 위해 오래된 딜 교체"
     },
     {
       "id": "beksul-hotteok-mix-400g-2",
@@ -9993,6 +9995,39 @@
       "primary_tab": "kkultem",
       "recommend_reason": "배수구 청소할 때 거름망이랑 스크래퍼가 같이 있어 편해",
       "kkultem_group": "stockup"
+    },
+    {
+      "id": "orion-chocopie-48p-1872g",
+      "title": "오리온 초코파이 48P 1,872g (1박스)",
+      "mall": "G마켓",
+      "category": "식품/간식",
+      "price": 14900,
+      "unit_price": "48개입 · 개당 약 310원 (10g당 80원)",
+      "shipping": "스타배송 · 1.5만원 이상 무료배송 (단품은 배송비 별도 확인)",
+      "score": 82,
+      "status": "active",
+      "published_at": "2027-01-02T23:37:48+09:00",
+      "updated_at": "2027-01-03T00:20:00+09:00",
+      "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4938095930",
+      "affiliate_label": "G마켓에서 구매하기",
+      "affiliate_provider": "linkprice",
+      "affiliate_status": "affiliate",
+      "source_url": "https://eomisae.co.kr/rt/218702272",
+      "source_note": "VM 탐지기 queue 후보 검수 2027-01-02 23:37, 2027-01-03 00:18 G마켓 상품페이지 재확인: 14,900원·기존가 22,900원·34% 할인 (커뮤니티 표기 12,900원과 달라 현재가로 수정), 타인 링크 배제하고 순수 직링크를 링크프라이스로 변환",
+      "reasons": [
+        "48개입 14,900원 · 개당 약 310원, 기존가 22,900원 대비 34% 할인 (G마켓 상품페이지 확인)",
+        "스타배송 도착보장 표기 · 1.5만원 이상 무료배송이라 단품(14,900원)은 배송비 별도 확인",
+        "구매 전 최종 가격과 쿠폰 적용 여부를 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-03",
+          "price": 14900,
+          "note": "발행 (상품페이지 현재가 확인)"
+        }
+      ],
+      "image_url": "https://gdimg.gmarket.co.kr/4938095930/still/600?ver=1797308701",
+      "primary_tab": "hotdeal"
     }
   ]
 }
