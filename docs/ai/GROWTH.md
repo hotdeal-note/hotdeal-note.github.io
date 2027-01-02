@@ -239,3 +239,17 @@ Pinterest 준비 규칙: 공개 판매처 사진을 무단 복제하지 않고 �
 - RSS 자동 게시: Pinterest 웹사이트 소유 확인 완료 보고. 현재 사이트 RSS 미연결. 피드 검증 후 기존 수동 핀을 중복 자동 게시하지 않도록 신규 소재만 연결. 네이버 서치어드바이저 사이트맵 제출 완료 및 다음 검색등록 검토 중이라는 운영 보고. Bing 실제 등록, 검색 색인 및 유입 미확인.
 - HDN-20270102-306 측정: 메인·가이드 3곳 GA4 태그 소스 확인. 계정의 인증된 조회 권한 부재로 05:35/06:51 방문자·클릭을 확인하지 못했다. [GA4 데이터 처리](https://support.google.com/analytics/answer/11198161) 지연 가능; 테스트 접속과 실제 외부 방문을 구분한다. 공개 문서에는 계정 정보/비공개 집계값을 기록하지 않는다.
 - 추가 후보(미실행): [프리오](https://www.free5.co.kr/guide) 1회 사이트 소개 및 [Telegram 공개 채널](https://telegram.org/faq_channels/)·[Bot API](https://core.telegram.org/bots/api)의 구독형 자동 배포, [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) 저부담 예약 게시. 신규 등록·연결·게시 범위를 확인 후 시험. [BAND 개발자 정책](https://developers.band.us/develop/policy/notice)의 비상업적 사용 및 광고성 정보 제한으로 BAND API 자동 홍보는 제외. 유입 효과는 모두 미확인.
+
+
+### HDN-20270102-303/305 품목 확대와 추천 탭 사용성 (2027-01-02 12:23 KST)
+
+- 상태: 상품 확대 진행 / 추천 UX 완료. 담당 Muse·Pickle(판매 가능한 품목 확보 및 확인), Codex(전용 UI), Dot(성과·교차 검수). 우선순위: 높음. 운영자 요청에 따라 신규 유입 채널 추가보다 우선 상품 공급과 구매 UX 개선을 진행했다.
+- [7174f57](https://github.com/hotdeal-note/hotdeal-note.github.io/commit/7174f57) 샤워타월 1건, [13a9595](https://github.com/hotdeal-note/hotdeal-note.github.io/commit/13a9595) 신규 검증 11건과 이전 미반영 3건 발행. 공개 데이터 총 230건, 활성 **37(핫딜 19, 꿀템 18)**, 오전 22 대비 +15, 활성 ID 중복 0, 꿀템 추천 이유 누락 0. Muse 공개 화면 및 Pickle 교차 확인. 직링크의 제휴 수익은 없으며 구매 실적은 미확인. 생수 4건·키친타월 3건 현재 구매 후보 확보. 백산수 2L×12병은 [dd2a707](https://github.com/hotdeal-note/hotdeal-note.github.io/commit/dd2a707)에서 L당 420원 병기, 저장소 재확인 완료. 실제 판매처 가격·조건은 변동될 수 있다.
+- [PR #11](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/11) 꿀템 추천을 용도별 그룹·추천 이유 우선·상단 발견형 추천·계산기 링크 중심 화면으로 구분. 공개 화면에서 밑줄 과다, 빈 이미지, CTA 불명확을 발견하여 [PR #12](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/12)로 전용 카드 가독성, 44px 버튼, 이미지 대체 표시 개선. 독립 실제 화면 검수에서 상단 흰 글씨-흰 배경 문제 발견, [PR #13](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/13) 배포 후 실제 색상 대비 및 320/375/1024px 확인 PASS. 검색·상세·지난 딜 유지. 추천 탭: https://hotdeal-note.github.io/?tab=kkultem.
+- 이미지 QC: 일부 추정 URL(생수 3건·키친타월 1건)이 실제 브라우저에서 표시되지 않아 검증되지 않은 값을 제거하고 대체 표시 적용. 12:23 KST 저장소 활성 37건 중 이미지 미지정 8건. 확인된 공식·허용 이미지로만 보완하며 추정 URL을 재사용하지 않는다. 실제 화면 재확인 예정.
+- 후속: 목표 40~60건까지 검증 완료 상품만 확대, 신규·종료·순증 분리. 생수 정보 콘텐츠는 가이드와 실제 구매 가능 조건 재검증 후 발행 준비. 1/9 품목 다양성·발행 속도 평가.
+
+### HDN-20270102-307 프리오 및 구독 채널 준비성 (2027-01-02 12:23 KST)
+
+- 프리오: 운영자 승인 후 기존 공개 [핫딜노트 소개 게시물](https://www.free5.co.kr/mysite/812779)이 있음을 Muse가 비로그인 상태에서 확인하고 사이트 연결 정상 검증. 중복 게시 없이 유지. 검색·실제 유입 미확인; 계정 접근 가능 시 free5.co.kr referral 유입 구분.
+- Telegram: 채널 생성보다 실제 알림 가치 검증 우선. [수집 워크플로](https://github.com/hotdeal-note/hotdeal-note.github.io/blob/main/.github/workflows/collect-hotdeals.yml)의 30분 스케줄과 별개로 실제 연속 5회 실행 간격은 5h27, 8h02, 8h28, 5h56(실행 간격이지 개별 딜 판매처→알림 지연은 아님). [GitHub 스케줄 안내](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)도 지연 가능성을 명시. 기존 배치에서 검증 딜의 최초 관측·판매처 확인·공개 시각·30분 뒤 구매 가능 여부를 기록하여 7일 간 가치와 속도를 검토한다. 실제 채널 개설은 보류. 향후 승인 시 성공 Pages 배포 이벤트를 사용하고 신규 또는 의미 있게 개선된 검증 활성 딜만 중복 없이 알림. '실시간' 약속과 실제 발행 알림을 구분한다.
