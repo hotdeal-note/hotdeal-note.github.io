@@ -227,3 +227,15 @@ Pinterest 준비 규칙: 공개 판매처 사진을 무단 복제하지 않고 �
 - [생활용품 가이드](https://hotdeal-note.github.io/guide/household-deals/) 표시 가격: 올스탠다드 30m 60롤 16,830원(93.5원/10m), 숨 소프트 블랙 30m 60롤 17,600원(97.8원/10m), 잘풀리는집 27m 60롤 18,900원(116.7원/10m). 모두 일반 구매 링크, 결제 쿠폰 조건 미확인 안내 포함. 현재 가격은 변경될 수 있으며 제휴 수익 실적 아님.
 - 구매 경로 복구 **완료**. 운영·외부 유입 실험은 진행 지속. 후속으로 공식 제휴 링크 가능한 화장지·키친타월 확보와 대표 이미지 보완, 재고·가격 및 링크 유지, 실제 방문·판매처 클릭 검증. 키친타월 활성 0건.
 - 활성 20 → 23건, 꿀템 3 → 10건: 새 화장지 3종과 기존 검증 묶음 4종의 별도 쟁여템 분류. 신규 발행과 카테고리 재분류를 구분한다. 이러한 상품 수는 방문자/구매 수가 아니다.
+
+
+### HDN-20270102-304/305 진행 결과 및 첫 외부 홍보 (2027-01-02 11:12 KST)
+
+- [PR #6](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/6) 생수·화장지 검색용 계산기와 IndexNow, [PR #7](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/7) 재통지 방지 개선. 첫 가이드 2건 IndexNow 접수 HTTP 200 보고. [네이버 공식 안내](https://searchadvisor.naver.com/guide/indexnow-about)에 따라 접수 성공은 색인/실제 유입과 별개다. 네이버·다음·Bing 공개 검색 표본에 가이드가 거의 노출되지 않았으나, site: 검색을 공식 색인 결과로 간주하지 않는다.
+- [PR #8](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/8)·[PR #9](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/9): 네 개 정적 공유 이미지 및 상품 카드 정보 계층화, 320/375px 등 공개 화면의 버튼·가격·단가 가독성 검증 완료. 이후 검수는 가로 넘침뿐 아니라 실제 구매자 관점에서 비교·구매 CTA·현재 구매 가능 경로를 확인한다.
+- [PR #10](https://github.com/hotdeal-note/hotdeal-note.github.io/pull/10) 오늘의 핫딜과 꿀템 추천 목록을 목적별 분리. 공개 활성 22건 기준 핫딜 13·꿀템 9·중복 0·누락 0 확인. 기존 상품별 명시 분류(primary_tab, recommend_reason)는 운영 갱신에서 보완 예정. 단순 카테고리만으로 분류하지 않는다.
+- 03:04 및 09:00 자동 수집으로 후보 12건 신규, 09:00 기준 대기 74건. 공개 활성 22건과 후보 건수는 별개. 일반 화장지 3건은 10:53 KST 실판매 가격·랜딩 재검증 PASS.
+- Pinterest: 운영자의 진행 승인 아래 첫 공개 핀 [한 롤 275원이 251원보다 싼 이유](https://kr.pinterest.com/pin/1098245059174893054/) 발행 보고(11:10 KST 전후). 실제 랜딩 URL은 [생활용품 가이드](https://hotdeal-note.github.io/guide/household-deals/?utm_source=pinterest&utm_medium=social&utm_campaign=unit_price&utm_content=tissue_length). Pickle 11:11 비로그인 HTTP 조회에서 핀과 랜딩 200, 제목·UTM 정상 확인. 카드의 과거 기록 설명은 운영자 측 확인 보고이며 외부 브라우저 이미지 재검증은 미확인. 중복 재게시 없이 유지하고 이후는 가격 고정 없는 계산법 중심으로 준비한다.
+- RSS 자동 게시: Pinterest 웹사이트 소유 확인 완료 보고. 현재 사이트 RSS 미연결. 피드 검증 후 기존 수동 핀을 중복 자동 게시하지 않도록 신규 소재만 연결. 네이버 서치어드바이저 사이트맵 제출 완료 및 다음 검색등록 검토 중이라는 운영 보고. Bing 실제 등록, 검색 색인 및 유입 미확인.
+- HDN-20270102-306 측정: 메인·가이드 3곳 GA4 태그 소스 확인. 계정의 인증된 조회 권한 부재로 05:35/06:51 방문자·클릭을 확인하지 못했다. [GA4 데이터 처리](https://support.google.com/analytics/answer/11198161) 지연 가능; 테스트 접속과 실제 외부 방문을 구분한다. 공개 문서에는 계정 정보/비공개 집계값을 기록하지 않는다.
+- 추가 후보(미실행): [프리오](https://www.free5.co.kr/guide) 1회 사이트 소개 및 [Telegram 공개 채널](https://telegram.org/faq_channels/)·[Bot API](https://core.telegram.org/bots/api)의 구독형 자동 배포, [Meta Business Suite](https://www.facebook.com/business/tools/meta-business-suite) 저부담 예약 게시. 신규 등록·연결·게시 범위를 확인 후 시험. [BAND 개발자 정책](https://developers.band.us/develop/policy/notice)의 비상업적 사용 및 광고성 정보 제한으로 BAND API 자동 홍보는 제외. 유입 효과는 모두 미확인.
