@@ -150,7 +150,7 @@
       "score": 84,
       "status": "active",
       "published_at": "2027-01-02T12:15:00+09:00",
-      "updated_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:21:00+09:00",
       "affiliate_url": "https://m.11st.co.kr/products/ma/9013796176",
       "affiliate_label": "11번가에서 구매하기",
       "affiliate_provider": null,
@@ -169,7 +169,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9013796176/B.jpg?100000000",
+      "image_url": "",
       "primary_tab": "kkultem",
       "recommend_reason": "한 장씩 뽑아 쓰는 키친타월이라 주방에서 쓰기 편해",
       "kkultem_group": "stockup"
@@ -220,7 +220,7 @@
       "score": 82,
       "status": "active",
       "published_at": "2027-01-02T12:15:00+09:00",
-      "updated_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:21:00+09:00",
       "affiliate_url": "https://m.11st.co.kr/products/ma/9161216200",
       "affiliate_label": "11번가에서 구매하기",
       "affiliate_provider": null,
@@ -239,7 +239,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9161216200/B.jpg?100000000",
+      "image_url": "",
       "primary_tab": "kkultem",
       "recommend_reason": "풀무원샘물 2L 12병 무라벨이라 집에 쟁여두기 좋아",
       "kkultem_group": "stockup"
@@ -255,7 +255,7 @@
       "score": 85,
       "status": "active",
       "published_at": "2027-01-02T12:15:00+09:00",
-      "updated_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:21:00+09:00",
       "affiliate_url": "https://m.11st.co.kr/products/ma/9060177709",
       "affiliate_label": "11번가에서 구매하기",
       "affiliate_provider": null,
@@ -274,7 +274,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9060177709/B.jpg?100000000",
+      "image_url": "",
       "primary_tab": "kkultem",
       "recommend_reason": "무라벨 생수 2L 12병이라 쟁여두고 마시기 편해",
       "kkultem_group": "stockup"
@@ -290,7 +290,7 @@
       "score": 88,
       "status": "active",
       "published_at": "2027-01-02T12:15:00+09:00",
-      "updated_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:21:00+09:00",
       "affiliate_url": "https://m.11st.co.kr/products/ma/9290972451",
       "affiliate_label": "11번가에서 구매하기",
       "affiliate_provider": null,
@@ -309,7 +309,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9290972451/B.jpg?100000000",
+      "image_url": "",
       "primary_tab": "kkultem",
       "recommend_reason": "생수는 떨어지기 전에 2L 12병으로 쟁여두면 배송 걱정 없이 마실 수 있어",
       "kkultem_group": "stockup"
@@ -357,7 +357,7 @@
       "score": 86,
       "status": "active",
       "published_at": "2027-01-02T12:15:00+09:00",
-      "updated_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:21:00+09:00",
       "affiliate_url": "https://store.ohou.se/goods/3942620",
       "affiliate_label": "오늘의집에서 구매하기",
       "affiliate_provider": null,
@@ -375,7 +375,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "",
+      "image_url": "https://prs.ohousecdn.com/apne2/any/uploads/feed/image/v1-497382857281600.jpg",
       "primary_tab": "hotdeal"
     },
     {
@@ -9431,12 +9431,12 @@
       "mall": "G마켓",
       "category": "식품/생수",
       "price": 10080,
-      "unit_price": "2L 12병 · 병당 840원",
+      "unit_price": "2L 12병 · 병당 840원 · L당 420원",
       "shipping": "무료배송 표기",
       "score": 88,
       "status": "active",
       "published_at": "2027-01-01T17:39:08+09:00",
-      "updated_at": "2027-01-01T17:39:08+09:00",
+      "updated_at": "2027-01-02T12:21:00+09:00",
       "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4468826702",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_provider": "linkprice",
