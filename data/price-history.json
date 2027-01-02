@@ -6820,5 +6820,59 @@
   "lowest_price": 32640,
   "last_price": 32640,
   "observations": 1
+ },
+ "etoland-9707753": {
+  "title": "호두 1/4태 1kg 26년산",
+  "source": "etoland",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "lowest_price": 11970,
+  "last_price": 11970,
+  "observations": 1
+ },
+ "ppomppu-760124": {
+  "title": "듀록 삼겹살 500g 2팩",
+  "source": "ppomppu",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "lowest_price": 10900,
+  "last_price": 10900,
+  "observations": 1
+ },
+ "dealbada-573654": {
+  "title": "LG전자 FHD 모니터 24MS500",
+  "source": "dealbada",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "lowest_price": 122280,
+  "last_price": 122280,
+  "observations": 1
+ },
+ "eomisae-218651253": {
+  "title": "스카치브라이트 베이직 삼중양면 다목적 수세미 8개입",
+  "source": "eomisae",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "lowest_price": 5990,
+  "last_price": 5990,
+  "observations": 1
+ },
+ "etoland-9706861": {
+  "title": "푸드앳홈 냉동 블루베리 실속형, 1kg, 4팩",
+  "source": "etoland",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "lowest_price": 24786,
+  "last_price": 24786,
+  "observations": 1
+ },
+ "ppomppu-760123": {
+  "title": "투데이즈 트레이닝복 남여공용",
+  "source": "ppomppu",
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02",
+  "lowest_price": 5900,
+  "last_price": 5900,
+  "observations": 1
  }
 }
