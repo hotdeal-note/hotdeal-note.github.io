@@ -10703,7 +10703,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T03:04:20+09:00",
    "source_checked_at": "2027-01-02 03:04",
@@ -10713,7 +10713,7 @@
     "views": 135,
     "posted": "2시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "타인 쉐어/제휴 링크만 있어 배제 규칙(2027-01-02)으로 제외"
   },
   {
    "id": "dealbada-573648",
@@ -10781,7 +10781,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T03:04:20+09:00",
    "source_checked_at": "2027-01-02 03:04",
@@ -10791,7 +10791,7 @@
     "views": null,
     "posted": "Sat, 02 Jan 2027 02:57:00 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "타인 쉐어/제휴 링크만 있어 배제 규칙(2027-01-02)으로 제외"
   },
   {
    "id": "ppomppu-760077",
@@ -10860,7 +10860,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T03:04:20+09:00",
    "source_checked_at": "2027-01-02 03:04",
@@ -10870,7 +10870,7 @@
     "views": 116,
     "posted": "2시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "타인 쉐어/제휴 링크만 있어 배제 규칙(2027-01-02)으로 제외"
   },
   {
    "id": "etoland-9706871",
@@ -10899,7 +10899,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T09:00:33+09:00",
    "source_checked_at": "2027-01-02 09:00",
@@ -10909,7 +10909,7 @@
     "views": 187,
     "posted": "8시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "타인 쉐어/제휴 링크만 있어 배제 규칙(2027-01-02)으로 제외"
   },
   {
    "id": "ppomppu-760073",
@@ -11056,7 +11056,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T09:00:33+09:00",
    "source_checked_at": "2027-01-02 09:00",
@@ -11066,7 +11066,7 @@
     "views": 213,
     "posted": "8시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "타인 쉐어/제휴 링크만 있어 배제 규칙(2027-01-02)으로 제외"
   },
   {
    "id": "ppomppu-760076",

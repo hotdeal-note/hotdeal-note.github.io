@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T12:15:00+09:00",
+  "updated_at": "2027-01-02T12:45:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -9372,11 +9372,11 @@
       "score": 83,
       "status": "active",
       "published_at": "2027-01-01T12:44:05+09:00",
-      "updated_at": "2027-01-01T12:44:05+09:00",
-      "affiliate_url": "https://toss.shopping/t/2679076941",
+      "updated_at": "2027-01-02T12:45:00+09:00",
+      "affiliate_url": "https://toss.shopping/_m/lbuZVBL6",
       "affiliate_label": "토스쇼핑에서 구매하기",
-      "affiliate_provider": null,
-      "affiliate_status": "direct",
+      "affiliate_provider": "toss_sharelink",
+      "affiliate_status": "affiliate",
       "source_url": "https://etoland.co.kr/b/hotdeal/view/%EC%84%A0%EC%B0%A9%EC%88%9C%ED%8A%B9%EA%B0%80-%EB%84%9B%EC%B8%A0%EA%B7%B8%EB%A6%B0-%EB%AC%B4%EC%84%A4%ED%83%95-%EB%8B%A4%ED%81%AC-%EC%B4%88%EC%BD%9C%EB%A6%BF-72-16%EA%B5%AC-%EC%84%A0%EB%AC%BC%EC%84%B8%ED%8A%B8-84-8g-1%EA%B0%9C-9704280",
       "source_note": "커뮤니티 핫딜 수집, 상품 페이지 제목 대조·품절 표기 없음",
       "reasons": [
