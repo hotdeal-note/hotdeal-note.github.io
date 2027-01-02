@@ -9431,7 +9431,7 @@
       "mall": "G마켓",
       "category": "식품/생수",
       "price": 10080,
-      "unit_price": "2L 12병 · 병당 840원 · L당 420원",
+      "unit_price": "2L 12병 · L당 420원 · 병당 840원",
       "shipping": "무료배송 표기",
       "score": 88,
       "status": "active",
@@ -9731,7 +9731,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "http://cdn.dealbada.com/data/editor/2612/33ca9d0ce94d05f059b3c08c9cd307aa_1798680983_4869.png",
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/33ca9d0ce94d05f059b3c08c9cd307aa_1798680983_4869.png",
       "avg_30d": 9990,
       "primary_tab": "hotdeal"
     },
