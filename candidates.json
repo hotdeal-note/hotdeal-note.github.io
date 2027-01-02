@@ -10305,7 +10305,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T10:34:53+09:00",
    "source_checked_at": "2027-01-01 10:34",
@@ -10315,7 +10315,8 @@
     "views": null,
     "posted": "Fri, 01 Jan 2027 10:09:26 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "원글 404"
   },
   {
    "id": "etoland-9704252",
@@ -11017,7 +11018,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T09:00:33+09:00",
    "source_checked_at": "2027-01-02 09:00",
@@ -11027,7 +11028,8 @@
     "views": null,
     "posted": "Sat, 02 Jan 2027 09:00:14 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "원글 404"
   },
   {
    "id": "etoland-9706963",
@@ -11135,7 +11137,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T15:58:15+09:00",
    "source_checked_at": "2027-01-02 15:58",
@@ -11145,7 +11147,8 @@
     "views": 246,
     "posted": "7시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "타인 쉐어/제휴 링크만 있어 배제 (2027-01-02 규칙)"
   },
   {
    "id": "ppomppu-760124",
@@ -11214,7 +11217,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T15:58:16+09:00",
    "source_checked_at": "2027-01-02 15:58",
@@ -11224,7 +11227,8 @@
     "views": 2249,
     "posted": "01-01"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "타인 쿠팡 제휴 링크만 있어 배제"
   },
   {
    "id": "eomisae-218651253",
@@ -11252,7 +11256,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T15:58:16+09:00",
    "source_checked_at": "2027-01-02 15:58",
@@ -11262,7 +11266,8 @@
     "views": null,
     "posted": "Sat, 02 Jan 2027 15:27:54 +0900"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "타인 쿠팡 제휴 링크만 있어 배제"
   },
   {
    "id": "etoland-9706861",
@@ -11291,7 +11296,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "rejected",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T15:58:15+09:00",
    "source_checked_at": "2027-01-02 15:58",
@@ -11301,7 +11306,8 @@
     "views": 283,
     "posted": "15시간전"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "reject_reason": "타인 토스 쉐어링크만 있어 배제"
   },
   {
    "id": "ppomppu-760123",
