@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T12:45:00+09:00",
+  "updated_at": "2027-01-02T12:57:08+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -620,9 +620,9 @@
       "unit_price": "400g내외 3팩 16,060원 · 팩당 약 5,353원",
       "shipping": "무료배송 표기",
       "score": 85,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T20:40:00+09:00",
-      "updated_at": "2026-12-31T20:40:00+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
       "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4095339131",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_provider": "linkprice",
@@ -642,7 +642,9 @@
         }
       ],
       "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/b9516663-06a3-4d0a-b7fb-60d80a9fc3e9_Screenshot_20261231_.jpg",
-      "primary_tab": "hotdeal"
+      "primary_tab": "hotdeal",
+      "ended_at": "2027-01-02T12:57:08+09:00",
+      "end_reason": "활성 상한 조정 · 오래된 딜 정리"
     },
     {
       "id": "refresh-maekbanseok-squid-1kg",
@@ -687,9 +689,9 @@
       "unit_price": "총 1.5kg 6팩 9,990원 · 팩당 약 1,665원",
       "shipping": "네이버 멤버십 무료배송 표기",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2026-12-31T20:40:00+09:00",
-      "updated_at": "2026-12-31T20:40:00+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
       "affiliate_url": "https://brand.naver.com/meatjang/products/13888505669",
       "affiliate_label": "네이버쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -709,7 +711,9 @@
         }
       ],
       "image_url": "https://cdn.dealbada.com/data/editor/2612/ceafa4068e6327e9bc502de2c0c51438_1798592866_8163.jpg",
-      "primary_tab": "hotdeal"
+      "primary_tab": "hotdeal",
+      "ended_at": "2027-01-02T12:57:08+09:00",
+      "end_reason": "활성 상한 조정 · 오래된 딜 정리"
     },
     {
       "id": "chungjungone-jjajang-powder-80g-4",
@@ -9306,9 +9310,9 @@
       "unit_price": "1kg",
       "shipping": "무료배송 표기",
       "score": 88,
-      "status": "active",
+      "status": "ended",
       "published_at": "2027-01-01T12:44:05+09:00",
-      "updated_at": "2027-01-01T12:44:05+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
       "affiliate_url": "https://lase.kr/click.php?m=gmarket&a=A100713414&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D2290492085",
       "affiliate_label": "G마켓에서 구매하기",
       "affiliate_provider": "linkprice",
@@ -9327,7 +9331,9 @@
         }
       ],
       "image_url": "https://btcdn.etoland.co.kr/static/media/hotdeal/2026/1231/158dc813-4709-4ee8-87cd-93201929ba40_Screenshot_20261231_.jpg",
-      "primary_tab": "hotdeal"
+      "primary_tab": "hotdeal",
+      "ended_at": "2027-01-02T12:57:08+09:00",
+      "end_reason": "활성 상한 조정 · 오래된 딜 정리"
     },
     {
       "id": "byeolmi-chon-kkakdugi-3kg",
@@ -9766,6 +9772,216 @@
         }
       ],
       "image_url": ""
+    },
+    {
+      "id": "ogong-sticker-remover-250ml",
+      "title": "오공 스티커 제거제 250ml 1개",
+      "mall": "쿠팡",
+      "category": "생활용품",
+      "price": 3430,
+      "unit_price": "250ml 1개 3,430원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 87,
+      "status": "active",
+      "published_at": "2027-01-02T12:57:08+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
+      "affiliate_url": "https://link.coupang.com/a/jYwkR4H7AW",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": "coupang_partners",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.coupang.com/vp/products/8341574995?vendorItemId=3151838448",
+      "source_note": "쿠팡파트너스 간편링크 발급 화면 가격 확인 2027-01-02",
+      "reasons": [
+        "250ml 3,430원 · 평소 기록가 4,890원보다 내려온 가격 (2027-01-02 확인)",
+        "가격표·스티커 자국 지울 때 하나 있으면 편해",
+        "구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 3430,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "스티커 자국 지울 때 하나 있으면 대청소가 훨씬 수월해",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "comet-kitchen-towel-100-3",
+      "title": "코멧 뽑아쓰는 천연펄프 3겹 키친타올 100매 3개입",
+      "mall": "쿠팡",
+      "category": "생활용품",
+      "price": 2780,
+      "unit_price": "100매 3개입 · 매당 9.3원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-02T12:57:08+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
+      "affiliate_url": "https://link.coupang.com/a/jYwlNF88aG",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": "coupang_partners",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.coupang.com/vp/products/7365893104",
+      "source_note": "쿠팡파트너스 간편링크 발급 화면 가격 확인 2027-01-02",
+      "reasons": [
+        "100매 3개입 2,780원 · 매당 9.3원",
+        "평소 기록가 3,320원보다 낮은 가격 (2027-01-02 확인)",
+        "대용량 묶음이 부담스러우면 소포장으로 먼저 써보기 좋아"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 2780,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "뽑아쓰는 타입이라 주방에서 한 장씩 바로 쓰기 편해",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "thankyou-wipes-cap-100-20",
+      "title": "땡큐 물티슈 캡형 100매 20개",
+      "mall": "쿠팡",
+      "category": "생활용품",
+      "price": 13990,
+      "unit_price": "100매 20팩 · 100매당 700원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-02T12:57:08+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
+      "affiliate_url": "https://link.coupang.com/a/jYwmCq6izI",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": "coupang_partners",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.coupang.com/vp/products/9151574357",
+      "source_note": "쿠팡파트너스 간편링크 발급 화면 가격 확인 2027-01-02",
+      "reasons": [
+        "100매 20팩 13,990원 · 100매당 700원",
+        "기존 관측 물티슈(100매당 약 1,257원)보다 단가가 낮아",
+        "캡형이라 마르지 않게 오래 쓰기 좋아"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 13990,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "물티슈는 쟁여두면 청소·식탁 닦을 때 계속 쓰게 돼",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "soom-signature-tissue-4ply-60",
+      "title": "숨 시그니처 화장지 4겹 30m 30개입 2개",
+      "mall": "쿠팡",
+      "category": "생활용품",
+      "price": 24990,
+      "unit_price": "30m 60롤 · 10m당 139원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 85,
+      "status": "active",
+      "published_at": "2027-01-02T12:57:08+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
+      "affiliate_url": "https://link.coupang.com/a/jYwnHGb5TE",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": "coupang_partners",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.coupang.com/vp/products/8962814859?vendorItemId=82192306526",
+      "source_note": "쿠팡파트너스 간편링크 발급 화면 가격 확인 2027-01-02",
+      "reasons": [
+        "4겹 30m 60롤 24,990원 · 10m당 139원",
+        "3겹보다 도톰한 4겹이라 사용감이 달라",
+        "단가만 보면 3겹 제품이 더 싸니 두께 선호로 골라줘"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 24990,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "도톰한 4겹을 선호하면 60롤 묶음으로 쟁여두기 좋아",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "moisture-remover-blackcherry-280-27",
+      "title": "습기제거제 블랙체리향 280g 27개",
+      "mall": "쿠팡",
+      "category": "생활용품",
+      "price": 17520,
+      "unit_price": "280g 27개 · 개당 649원 (와우할인가 개당 319원)",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-02T12:57:08+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
+      "affiliate_url": "https://link.coupang.com/a/jYwoNREwjA",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": "coupang_partners",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.coupang.com/vp/products/8721919917?vendorItemId=92330227550",
+      "source_note": "쿠팡파트너스 간편링크 발급 화면 가격 확인 2027-01-02",
+      "reasons": [
+        "280g 27개 17,520원 · 개당 649원",
+        "와우할인가 8,620원 표기 · 와우 회원 조건에서 개당 319원",
+        "구매 전 본인 계정 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 17520,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "옷장·신발장 곳곳에 넣어두는 소모품이라 묶음이 편해",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "holypick-drain-trap-scraper",
+      "title": "홀리픽 배수구 트랩 거름망+스크래퍼",
+      "mall": "쿠팡",
+      "category": "생활용품",
+      "price": 6000,
+      "unit_price": "거름망+스크래퍼 세트 6,000원",
+      "shipping": "쿠팡 배송 조건 확인",
+      "score": 85,
+      "status": "active",
+      "published_at": "2027-01-02T12:57:08+09:00",
+      "updated_at": "2027-01-02T12:57:08+09:00",
+      "affiliate_url": "https://link.coupang.com/a/jYwpNo8vhA",
+      "affiliate_label": "쿠팡에서 구매하기",
+      "affiliate_provider": "coupang_partners",
+      "affiliate_status": "affiliate",
+      "source_url": "https://www.coupang.com/vp/products/8642408019?itemId=25081553977",
+      "source_note": "쿠팡파트너스 간편링크 발급 화면 가격 확인 2027-01-02",
+      "reasons": [
+        "거름망+스크래퍼 세트 6,000원 (2027-01-02 확인)",
+        "배수구 머리카락·이물질 거르는 용도",
+        "구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 6000,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "kkultem",
+      "recommend_reason": "배수구 청소할 때 거름망이랑 스크래퍼가 같이 있어 편해",
+      "kkultem_group": "stockup"
     }
   ]
 }
