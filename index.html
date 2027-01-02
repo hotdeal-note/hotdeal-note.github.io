@@ -351,6 +351,13 @@
 <script>
 (function () {
   'use strict';
+  // Only a successful seller price check may set price_checked_at.
+  function dateLabels(d) {
+    return [['등록 정보 갱신일', d.updated_at], ['판매가 확인일', d.price_checked_at]]
+      .filter(function (pair) { return /^\d{4}-\d{2}-\d{2}(?:T| |$)/.test(pair[1]); })
+      .map(function (pair) { return pair[0] + ' ' + pair[1].slice(0, 10); }).join(' · ');
+  }
+
 
   var DISCLOSURE = '※ 이 링크를 통해 구매 시 일정액의 수수료를 제공받을 수 있습니다.';
   /* 대가성 고지는 실제 제휴 링크(affiliate_provider 기록 또는 affiliate 상태)일 때만 표시 */
@@ -737,7 +744,6 @@
   function pickCard(d) {
     var price = dealPrice(d);
     var reason = pickInfo(d)[1];
-    var date = (d.updated_at || d.published_at || '').slice(0,10);
     return '<a class="pick" href="?tab=kkultem&amp;id=' + encodeURIComponent(d.id) + '" data-deal="' + esc(d.id) + '">'
       + '<div class="pick-art" aria-hidden="true">' + esc((d.title || '꿀').trim().charAt(0))
       + (d.image_url ? '<img src="' + esc(d.image_url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth>10 &amp;&amp; this.naturalHeight>10)this.className=&#39;ready&#39;" onerror="this.remove()">' : '')
@@ -746,7 +752,7 @@
       + (reason === d.title ? '' : '<span>' + esc(d.title) + '</span>')
       + '<b>' + (price === null ? '가격 확인 필요' : comma(price) + '원') + '</b>'
       + (d.unit_price && reason !== d.unit_price ? '<small>' + esc(d.unit_price) + '</small>' : '')
-      + '<small>' + esc([d.mall,d.shipping,date && date + ' 기준'].filter(Boolean).join(' · ')) + '</small>'
+      + '<small>' + esc([d.mall,d.shipping,dateLabels(d)].filter(Boolean).join(' · ')) + '</small>'
       + '<span class="pick-action">상품 정보·구매 →</span></div></a>';
   }
 
@@ -809,6 +815,7 @@
       html += '<span class="card__off card__off--muted">타사 최저 ' + won(deal.danawa_low) + '</span>';
     }
     html += '</div>';
+    if (!ended && dateLabels(deal)) html += '<p class="card__unit">' + esc(dateLabels(deal)) + '</p>';
     if (!ended && deal.deadline) html += '<p class="card__dead">' + esc(deal.deadline) + '</p>';
     if (!ended && isKkultem(deal) && deal.recommend_reason) {
       html += '<p class="card__unit">추천 이유 · ' + esc(deal.recommend_reason) + '</p>';
@@ -892,7 +899,7 @@
     var html = '';
     html += '<header class="top">';
     html += '<div class="top__row"><h1 class="top__title">' + (state.showPast ? '지난 핫딜 가격 기록' : state.tab === 'kkultem' ? '핫딜노트 · 꿀템 추천' : '핫딜노트 · 오늘의 핫딜') + '</h1></div>';
-    html += '<p class="top__sub">' + (latest ? dots(latest) + ' 기준 · ' : '')
+    html += '<p class="top__sub">' + (latest ? '최근 등록 정보 갱신일 ' + dots(latest) + ' · ' : '')
       + '전체 진행 상품 <b>' + active.length + '</b>건 · 지난 딜 ' + past.length + '건</p>';
     html += '<p class="intro-copy">' + (state.showPast ? '종료된 할인가는 과거 가격 참고용입니다.' : state.tab === 'kkultem' ? '오늘은 뭐가 필요하세요? 쓰임새별로 골라보세요.' : '최근 등록한 핫딜부터 가격과 할인 조건을 확인하세요.') + '</p>';
     html += '</header>';
@@ -1036,7 +1043,7 @@
     if (chartable) {
       html += '<section class="sect">';
       html += '<div class="sect__head"><h2 class="sect__t">' + (lineMode ? '일별 최저가 추이' : '가격 비교 · 시세 추이') + '</h2>'
-        + '<span class="sect__s">' + dots(dealDate(deal)) + ' 기준</span></div>';
+        + '<span class="sect__s">' + esc(dateLabels(deal)) + '</span></div>';
       html += '<div class="chartbox"><canvas id="priceChart" role="img" aria-label="가격 비교 그래프"></canvas></div>';
       html += '<p class="note">' + (lineMode
         ? '그래프를 터치하거나 마우스를 올리면 날짜별 가격이 보여요.'
