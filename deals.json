@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T11:55:00+09:00",
+  "updated_at": "2027-01-02T12:15:00+09:00",
   "site": {
     "title": "실시간 핫딜 시세",
     "tagline": "오늘의 온라인핫딜 최저가 비교",
@@ -8,6 +8,473 @@
     "pending_note": "구매 링크를 준비하고 있어요. 준비되는 대로 이 자리에서 바로 구매하실 수 있습니다."
   },
   "deals": [
+    {
+      "id": "quadlock-mag-case",
+      "title": "쿼드락 MAG 케이스 시리즈",
+      "mall": "네이버 스마트스토어",
+      "category": "가전/디지털",
+      "price": 39000,
+      "unit_price": "케이스 1개 · 39,000원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://smartstore.naver.com/quadlock_kr/products/13968313089",
+      "affiliate_label": "네이버 스마트스토어에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573640&page=1",
+      "source_note": "Pickle 실판매 검수 2027-01-02 01:32~01:44 · 303 발행 추천",
+      "reasons": [
+        "쿼드락 공식 스마트스토어 39,000원 · 무료배송",
+        "쿠폰 적용 시 38,000원 표기 · 기종별 옵션 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 39000,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/7c1dc9f94542b1b9e83a42480fe019ab_1798619494_0987.jpg",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "aldicom-plus-4box-20",
+      "title": "알디콤 숙취해소제 PLUS 2+2(4박스·20포)",
+      "mall": "알디콤 공식몰",
+      "category": "건강식품",
+      "price": 35600,
+      "unit_price": "20포 · 포당 1,780원",
+      "shipping": "30,000원 이상 무료배송 표기",
+      "score": 83,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://aldicom.com/product/detail.html?product_no=537&cate_no=1&display_group=14",
+      "affiliate_label": "알디콤 공식몰에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573651&page=1",
+      "source_note": "Pickle 실판매 검수 2027-01-02 01:32~01:44 · 303 발행 추천 · 회원 전용 ~1/13",
+      "reasons": [
+        "알디콤 공식몰 2+2 4박스 35,600원 · 포당 1,780원",
+        "회원 전용 행사(~1/13)라 구매 전 조건을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 35600,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/5f886eba1532f66f4718aa181467634c_1798715335_7211.jpeg",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "megamart-beef-jjimgalbi-2kg",
+      "title": "호주산 냉장 소 찜갈비 100g (2kg 주문)",
+      "mall": "메가마트",
+      "category": "식품/신선",
+      "price": 39800,
+      "unit_price": "2kg · 100g당 1,990원(행사카드)",
+      "shipping": "무료배송 표기(2kg 기준)",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://www.megamart.com/product/09005266",
+      "affiliate_label": "메가마트에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759947",
+      "source_note": "Pickle 실판매 검수 2027-01-02 01:32~01:44 · 303 발행 추천",
+      "reasons": [
+        "메가마트 행사카드 100g당 1,990원 · 2kg 39,800원 무료배송",
+        "행사카드가 아니면 100g당 2,190원이니 카드 조건을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 39800,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "jalpulrineun-kitchen-towel-130-12x2",
+      "title": "잘풀리는집 3겹 키친타월 130매 12롤 2개",
+      "mall": "11번가",
+      "category": "생활용품",
+      "price": 22900,
+      "unit_price": "130매 24롤 · 매당 7.3원",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/5487096411",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/5487096411",
+      "source_note": "Pickle 11번가 직접 확인 2027-01-02 11:47~11:59 · 쿠폰 상세 미열람",
+      "reasons": [
+        "11번가 22,900원 · 무료배송",
+        "매당 7.34원 · 12롤 2묶음이라 오래 써",
+        "쿠폰 조건은 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 22900,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/5487096411/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "키친타월 24롤 묶음이라 한 번 사두면 한동안 걱정 없어",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "clear-kitchen-towel-100-9",
+      "title": "클리어 한장씩 쏙쏙 3겹 키친타올 100매 9팩",
+      "mall": "11번가",
+      "category": "생활용품",
+      "price": 7570,
+      "unit_price": "100매 9팩 · 매당 8.4원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/9013796176",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/9013796176",
+      "source_note": "Pickle 11번가 직접 확인 2027-01-02 11:47~11:59 · 쿠폰 상세 미열람",
+      "reasons": [
+        "11번가 7,570원 · 무료배송",
+        "매당 8.41원 · 한 장씩 뽑아 쓰는 타입",
+        "쿠폰 조건은 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 7570,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9013796176/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "한 장씩 뽑아 쓰는 키친타월이라 주방에서 쓰기 편해",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "allchallenge-kitchen-towel-140-12",
+      "title": "올챌린지 롤 키친타올 3겹 140매 12롤",
+      "mall": "11번가",
+      "category": "생활용품",
+      "price": 10970,
+      "unit_price": "140매 12롤 · 매당 6.5원",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/7648492903",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/7648492903",
+      "source_note": "Pickle 11번가 직접 확인 2027-01-02 11:47~11:59 · 쿠폰 상세 미열람",
+      "reasons": [
+        "11번가 10,970원 · 무료배송",
+        "매당 6.53원으로 이번 키친타월 3건 중 단가가 가장 낮아",
+        "쿠폰 조건은 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 10970,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/7648492903/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "키친타월은 떨어지면 바로 불편해서 매당 단가 보고 쟁여두기 좋아",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "pulmuone-water-2l-12",
+      "title": "풀무원샘물 생수 2L×12병 무라벨",
+      "mall": "11번가",
+      "category": "식품/생수",
+      "price": 7300,
+      "unit_price": "2L 12병 · L당 304원",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/9161216200",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/9161216200",
+      "source_note": "Pickle 11번가 직접 확인 2027-01-02 11:47~11:59 · 쿠폰 상세 미열람",
+      "reasons": [
+        "11번가 7,300원 · 무료배송",
+        "L당 304.17원 · 풀무원샘물 무라벨",
+        "쿠폰 조건은 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 7300,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9161216200/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "풀무원샘물 2L 12병 무라벨이라 집에 쟁여두기 좋아",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "gaya-gwater-2l-12",
+      "title": "웅진식품 가야G워터 무라벨 2L×12병",
+      "mall": "11번가",
+      "category": "식품/생수",
+      "price": 6100,
+      "unit_price": "2L 12병 · L당 254원",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/9060177709",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/9060177709",
+      "source_note": "Pickle 11번가 직접 확인 2027-01-02 11:47~11:59 · 쿠폰 상세 미열람",
+      "reasons": [
+        "11번가 6,100원 · 무료배송",
+        "L당 254.17원 · 무라벨이라 분리배출이 편해",
+        "쿠폰 조건은 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 6100,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9060177709/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "무라벨 생수 2L 12병이라 쟁여두고 마시기 편해",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "crystal-water-2l-12",
+      "title": "크리스탈 샘물 생수 무라벨 2L 12병",
+      "mall": "11번가",
+      "category": "식품/생수",
+      "price": 5610,
+      "unit_price": "2L 12병 · L당 234원",
+      "shipping": "무료배송 표기",
+      "score": 88,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.11st.co.kr/products/ma/9290972451",
+      "affiliate_label": "11번가에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://m.11st.co.kr/products/ma/9290972451",
+      "source_note": "Pickle 11번가 직접 확인 2027-01-02 11:47~11:59 · 쿠폰 상세 미열람",
+      "reasons": [
+        "11번가 5,610원 · 무료배송",
+        "L당 233.75원으로 이번 생수 3건 중 단가가 가장 낮아",
+        "쿠폰 조건은 확인되지 않아 구매 전 최종 가격을 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 5610,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.011st.com/11dims/resize/300x300/quality/75/11src/product/9290972451/B.jpg?100000000",
+      "primary_tab": "kkultem",
+      "recommend_reason": "생수는 떨어지기 전에 2L 12병으로 쟁여두면 배송 걱정 없이 마실 수 있어",
+      "kkultem_group": "stockup"
+    },
+    {
+      "id": "desawa-milktea-stick-20",
+      "title": "데자와 밀크티 스틱 20개입(+굿즈)",
+      "mall": "네이버 브랜드스토어",
+      "category": "식품/음료",
+      "price": 7150,
+      "unit_price": "20개입 · 개당 358원",
+      "shipping": "무료배송 표기",
+      "score": 82,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://m.brand.naver.com/donga-otsuka/products/13746296559",
+      "affiliate_label": "네이버 브랜드스토어에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://eomisae.co.kr/rt/217851430",
+      "source_note": "Pickle 실판매 검수 2027-01-02 11:47~11:59",
+      "reasons": [
+        "동아오츠카 네이버 브랜드 7,150원 · 무료배송",
+        "쿠폰 적용 시 7,000원 표기 · 굿즈 포함 구성"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 7150,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "imsil-saecheongmu-10kg",
+      "title": "26년산 임실농협 행복드림 새청무 특등급 10kg",
+      "mall": "오늘의집",
+      "category": "식품/농산물",
+      "price": 32400,
+      "unit_price": "10kg · kg당 3,240원",
+      "shipping": "무료배송 표기",
+      "score": 86,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://store.ohou.se/goods/3942620",
+      "affiliate_label": "오늘의집에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759227",
+      "source_note": "Pickle 실판매 검수 2027-01-02 11:47~11:59",
+      "reasons": [
+        "오늘의집 32,400원 · 무료배송",
+        "쿠폰 적용 시 29,160원 표기 · 쿠폰 조건은 페이지에서 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 32400,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "puma-lycra-underwear-option01",
+      "title": "푸마 라이크라 흡한속건 속옷(옵션01)",
+      "mall": "패션플러스",
+      "category": "패션",
+      "price": 6320,
+      "unit_price": "속옷 옵션01 · 6,320원",
+      "shipping": "배송비 3,000원",
+      "score": 80,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://www.fashionplus.co.kr/goods/detail/374307426",
+      "affiliate_label": "패션플러스에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573618&page=1",
+      "source_note": "Pickle 실판매 검수 2027-01-02 11:47~11:59 · 배송비 정정",
+      "reasons": [
+        "패션플러스 6,320원",
+        "무료배송이 아니라 배송비 3,000원이 붙으니 합계 9,320원으로 봐 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 6320,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/0260811f5c9e4c088ec944425351f6b6_1798509992_8622.jpg",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "nike-airmax90-cn8490-100",
+      "title": "나이키 남성 에어맥스 90 CN8490-100",
+      "mall": "CJ온스타일",
+      "category": "패션",
+      "price": 95400,
+      "unit_price": "운동화 1켤레 · 95,400원",
+      "shipping": "무료배송 표기",
+      "score": 85,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://item.cjonstyle.com/nfront/item/61361139",
+      "affiliate_label": "CJ온스타일에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759724",
+      "source_note": "Pickle 실판매 검수 2027-01-02 11:47~11:59",
+      "reasons": [
+        "CJ온스타일 95,400원 · 무료배송",
+        "로그인 혜택 적용 시 86,100원 표기 · 혜택 조건은 페이지에서 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 95400,
+          "note": "발행"
+        }
+      ],
+      "image_url": "",
+      "primary_tab": "hotdeal"
+    },
+    {
+      "id": "lumena-fan-stand-3z",
+      "title": "루메나 탁상용 무선 선풍기 FAN STAND 3Z",
+      "mall": "루메나 공식몰",
+      "category": "가전/디지털",
+      "price": 29900,
+      "unit_price": "선풍기 1대 · 29,900원",
+      "shipping": "무료배송 표기",
+      "score": 84,
+      "status": "active",
+      "published_at": "2027-01-02T12:15:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
+      "affiliate_url": "https://lumena.co.kr/product/타임딜-루메나-탁상용-무선-선풍기-fan-stand-3z/471/category/235/display/1/",
+      "affiliate_label": "루메나 공식몰에서 구매하기",
+      "affiliate_provider": null,
+      "affiliate_status": "direct",
+      "source_url": "https://www.dealbada.com/bbs/board.php?bo_table=deal_domestic&wr_id=573648&page=1",
+      "source_note": "Pickle 실판매 검수 2027-01-02 11:47~11:59 · 타임딜이라 발행 전 재확인 대상",
+      "reasons": [
+        "루메나 공식몰 타임딜 29,900원 · 무료배송",
+        "타임딜 상품이라 구매 전 최종 가격을 한 번 확인해 주세요"
+      ],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 29900,
+          "note": "발행"
+        }
+      ],
+      "image_url": "https://cdn.dealbada.com/data/editor/2612/8d3ba05568a17cfdb87d81f7a3490bf4_1798693803_7228.jpg",
+      "primary_tab": "kkultem",
+      "recommend_reason": "책상 위에서 선 없이 쓰는 탁상 선풍기라 자리 옮기며 쓰기 편해"
+    },
     {
       "id": "dealraide-ilui-shower-towel",
       "title": "딜라이드일루이 샤워타월",
@@ -19,7 +486,7 @@
       "score": 82,
       "status": "active",
       "published_at": "2027-01-02T11:55:00+09:00",
-      "updated_at": "2027-01-02T11:55:00+09:00",
+      "updated_at": "2027-01-02T12:15:00+09:00",
       "affiliate_url": "https://store.kakao.com/hoodist/products/828843841",
       "affiliate_label": "카카오쇼핑에서 구매하기",
       "affiliate_provider": null,
@@ -38,7 +505,7 @@
           "note": "발행"
         }
       ],
-      "image_url": "http://cdn.dealbada.com/data/editor/2701/4b36036f18f68300ac22749d4a000d90_1798791331_4172.jpg",
+      "image_url": "https://cdn.dealbada.com/data/editor/2701/4b36036f18f68300ac22749d4a000d90_1798791331_4172.jpg",
       "primary_tab": "kkultem",
       "recommend_reason": "샤워할 때 등까지 시원하게 닦고 싶은 사람한테 매일 쓰는 욕실템이야"
     },

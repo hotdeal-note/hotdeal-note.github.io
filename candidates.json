@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2027-01-02T09:00:33+09:00",
+ "updated_at": "2027-01-02T12:15:00+09:00",
  "candidates": [
   {
    "id": "ppomppu-757834",
@@ -7127,7 +7127,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-28T11:19:51+09:00",
    "source_checked_at": "2026-12-28 11:19",
@@ -7137,7 +7137,8 @@
     "views": 799,
     "posted": "Mon, 28 Dec 2026 01:25:05 GMT"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "imsil-saecheongmu-10kg"
   },
   {
    "id": "dealbada-573587",
@@ -7841,7 +7842,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-29T12:56:54+09:00",
    "source_checked_at": "2026-12-29 12:56",
@@ -7851,7 +7852,8 @@
     "views": 1123,
     "posted": "11:06"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "puma-lycra-underwear-option01"
   },
   {
    "id": "eomisae-218085557",
@@ -8948,7 +8950,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-30T18:12:24+09:00",
    "source_checked_at": "2026-12-30 18:12",
@@ -8958,7 +8960,8 @@
     "views": 2359,
     "posted": "Wed, 30 Dec 2026 08:20:46 GMT"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "nike-airmax90-cn8490-100"
   },
   {
    "id": "etoland-9701672",
@@ -9545,7 +9548,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2026-12-31T12:34:01+09:00",
    "source_checked_at": "2026-12-31 12:34",
@@ -9555,7 +9558,8 @@
     "views": 1922,
     "posted": "12-30"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "quadlock-mag-case"
   },
   {
    "id": "eomisae-218368017",
@@ -10023,7 +10027,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T05:07:52+09:00",
    "source_checked_at": "2027-01-01 05:07",
@@ -10033,7 +10037,8 @@
     "views": 3467,
     "posted": "12-31"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "aldicom-plus-4box-20"
   },
   {
    "id": "eomisae-218465217",
@@ -10221,7 +10226,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-01T10:34:53+09:00",
    "source_checked_at": "2027-01-01 10:34",
@@ -10231,7 +10236,8 @@
     "views": 1130,
     "posted": "Fri, 01 Jan 2027 00:25:58 GMT"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "megamart-beef-jjimgalbi-2kg"
   },
   {
    "id": "dealbada-573649",
@@ -10736,7 +10742,7 @@
    ],
    "deadline": "",
    "sold_rate": null,
-   "status": "pending",
+   "status": "published",
    "needs_pickle_review": true,
    "collected_at": "2027-01-02T03:04:20+09:00",
    "source_checked_at": "2027-01-02 03:04",
@@ -10746,7 +10752,8 @@
     "views": 2184,
     "posted": "12-31"
    },
-   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요."
+   "review_note": "클라우드(GitHub Actions) 수집: 커뮤니티 추천·가격만 확인했고 다나와 대조는 하지 않았습니다. 피클이 최종 검수해 주세요.",
+   "deal_id": "lumena-fan-stand-3z"
   },
   {
    "id": "eomisae-218597768",
