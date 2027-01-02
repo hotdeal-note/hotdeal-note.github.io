@@ -303,16 +303,17 @@
   .picks section {scroll-margin-top:150px;margin:24px 0}
   .picks h2 {font-size:19px;margin:0 0 12px}
   .pick-grid {display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr))}
-  .pick {display:grid;grid-template-columns:30% 1fr;align-items:start;gap:14px;padding:16px;background:white;border:1px solid #dbe7e4;border-radius:18px;color:inherit}
+  .picks a.pick {text-decoration:none;display:grid;grid-template-columns:30% 1fr;align-items:start;gap:14px;padding:16px;background:white;border:1px solid #dbe7e4;border-radius:18px;color:inherit}
   .pick:hover,.pick:focus-visible {border-color:#0c8977}
-  .pick img,.pick-art {width:100%;aspect-ratio:1;object-fit:contain;border-radius:12px;background:white}
-  .pick-art {display:grid;place-items:center;font-size:30px;color:#217468}
+  .pick-art {position:relative;display:grid;align-self:start;place-items:center;aspect-ratio:1;overflow:hidden;border-radius:14px;background:linear-gradient(145deg,#c8f3de,#b1dfe9);color:#104d49;font-size:28px;font-weight:800}
+  .pick-art img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:white;opacity:0}
+  .pick-art img.ready {opacity:1}
   .pick strong,.pick small,.pick b,.pick span {display:block}
   .pick strong {font-size:17px;line-height:1.45;letter-spacing:-.04em}
-  .pick span {font-size:14px;margin:8px 0}
+  .pick span {font-size:14px;line-height:1.5;color:#425655;margin:8px 0}
   .pick small {font-size:12px;color:#526663;line-height:1.6}
-  .pick b {margin:10px 0 3px;font-size:16px}
-  .pick .pick-action {color:#086e5c;font-weight:700;margin-bottom:0}
+  .pick b {margin:12px 0 3px;font-size:20px;color:#102d2b}
+  .pick .pick-action {display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 14px;background:#09695b;color:white;border-radius:12px;font-weight:700;margin:14px 0 0}
   .picks .spot {padding:16px;background:#133f39;border-radius:22px;color:white}
   .spot .pick {background:#effaf3;color:#143b35}
   .pick-guide {margin-top:10px}
@@ -738,7 +739,9 @@
     var reason = pickInfo(d)[1];
     var date = (d.updated_at || d.published_at || '').slice(0,10);
     return '<a class="pick" href="?tab=kkultem&amp;id=' + encodeURIComponent(d.id) + '" data-deal="' + esc(d.id) + '">'
-      + (d.image_url ? '<img src="' + esc(d.image_url) + '" alt="" loading="lazy" referrerpolicy="no-referrer">' : '<div class="pick-art">' + esc(d.title.charAt(0)) + '</div>')
+      + '<div class="pick-art" aria-hidden="true">' + esc((d.title || '꿀').trim().charAt(0))
+      + (d.image_url ? '<img src="' + esc(d.image_url) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth>10 &amp;&amp; this.naturalHeight>10)this.className=&#39;ready&#39;" onerror="this.remove()">' : '')
+      + '</div>'
       + '<div><strong>' + esc(reason) + '</strong>'
       + (reason === d.title ? '' : '<span>' + esc(d.title) + '</span>')
       + '<b>' + (price === null ? '가격 확인 필요' : comma(price) + '원') + '</b>'
